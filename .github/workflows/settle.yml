@@ -3,7 +3,7 @@ name: Settle bets
 # sends WON/LOST notifications to ntfy and updates MyBets.md.
 on:
   schedule:
-    - cron: '7,37 * * * *'
+    - cron: '*/30 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
