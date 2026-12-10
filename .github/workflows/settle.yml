@@ -5,6 +5,10 @@ on:
   schedule:
     - cron: '*/30 * * * *'
   workflow_dispatch:
+    inputs:
+      test_notify:
+        description: 'Send a test notification'
+        default: '0'
 permissions:
   contents: write
 concurrency:
@@ -22,3 +26,4 @@ jobs:
         run: chmod +x bin/scout-cloud && ./bin/scout-cloud --cloud
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TEST_NOTIFY: ${{ github.event.inputs.test_notify }}
