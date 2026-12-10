@@ -1,1 +1,51 @@
-[]
+[
+  {
+    "id": "E2|20261210|Leicester|Sheffield Weds|G:HOME to Score in Both Halves::No",
+    "div": "E2",
+    "home": "Leicester",
+    "away": "Sheffield Weds",
+    "kickoff": "2026-12-10T20:00:00Z",
+    "odds": 1.6,
+    "stake": 25,
+    "p": 0.653142123121937,
+    "placed": "10/12/26 22:29",
+    "paper": true,
+    "market": "G:HOME to Score in Both Halves::No",
+    "label": "Leicester to Score in Both Halves: No",
+    "group": "Goals",
+    "units": 1,
+    "rank": 1
+  },
+  {
+    "id": "E2|20261210|Leicester|Sheffield Weds|G:Over/Under Total Goals 3.5::Under 3.5",
+    "div": "E2",
+    "home": "Leicester",
+    "away": "Sheffield Weds",
+    "kickoff": "2026-12-10T20:00:00Z",
+    "odds": 1.57,
+    "stake": 13,
+    "p": 0.6387364083709528,
+    "placed": "10/12/26 22:42",
+    "paper": true,
+    "market": "G:Over/Under Total Goals 3.5::Under 3.5",
+    "label": "Over/Under Total Goals 3.5: Under 3.5",
+    "group": "Goals",
+    "units": 0.52
+  },
+  {
+    "id": "E2|20261210|Leicester|Sheffield Weds|G:Over/Under Total Goals First Half 1.5::Under 1.5",
+    "div": "E2",
+    "home": "Leicester",
+    "away": "Sheffield Weds",
+    "kickoff": "2026-12-10T20:00:00Z",
+    "odds": 1.57,
+    "stake": 13,
+    "p": 0.6255558664096307,
+    "placed": "10/12/26 22:42",
+    "paper": true,
+    "market": "G:Over/Under Total Goals First Half 1.5::Under 1.5",
+    "label": "Over/Under Total Goals First Half 1.5: Under 1.5",
+    "group": "Goals",
+    "units": 0.52
+  }
+]
