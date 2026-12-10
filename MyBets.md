@@ -1,6 +1,6 @@
 # Fluni's Bet Scout - My bets
 
-_Updated Thu 10 Dec 11:01pm NZ_
+_Updated Thu 10 Dec 11:06pm NZ_
 
 ## Real bets
 
@@ -19,6 +19,6 @@ _No bets yet._
 | # | Bet | Match | Odds | Stake | Result |
 |---|---|---|---|---|---|
 | #1 | Leicester to Score in Both Halves: No | Leicester v Sheffield Weds<br>Fri 11 Dec 9:00am | 1.60 | $25 | ⏳ Pending |
-| – | Over/Under Total Goals 3.5: Under 3.5 | Leicester v Sheffield Weds<br>Fri 11 Dec 9:00am | 1.57 | $13 | ⏳ Pending |
-| – | Over/Under Total Goals First Half 1.5: Under 1.5 | Leicester v Sheffield Weds<br>Fri 11 Dec 9:00am | 1.57 | $13 | ⏳ Pending |
+| #2 | Over/Under Total Goals 3.5: Under 3.5 | Leicester v Sheffield Weds<br>Fri 11 Dec 9:00am | 1.57 | $13 | ⏳ Pending |
+| #3 | Over/Under Total Goals First Half 1.5: Under 1.5 | Leicester v Sheffield Weds<br>Fri 11 Dec 9:00am | 1.57 | $13 | ⏳ Pending |
 
