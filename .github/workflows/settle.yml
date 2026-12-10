@@ -1,5 +1,5 @@
 name: Settle bets
-# Checks ESPN for finished games every 30 minutes, settles your bets,
+# Checks ESPN for your games, settles each bet the moment it's decided (every minute while a game is on),
 # sends WON/LOST notifications to ntfy and updates MyBets.md.
 on:
   schedule:
@@ -17,7 +17,7 @@ concurrency:
 jobs:
   settle:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with:
@@ -27,3 +27,4 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TEST_NOTIFY: ${{ github.event.inputs.test_notify }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
