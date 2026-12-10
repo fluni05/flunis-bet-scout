@@ -1,0 +1,24 @@
+name: Settle bets
+# Checks ESPN for finished games every 30 minutes, settles your bets,
+# sends WON/LOST notifications to ntfy and updates MyBets.md.
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: settle
+  cancel-in-progress: false
+jobs:
+  settle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: bin
+      - name: Settle finished bets
+        run: chmod +x bin/scout-cloud && ./bin/scout-cloud --cloud
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
