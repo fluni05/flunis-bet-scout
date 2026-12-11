@@ -8,7 +8,7 @@
    "dist": "1100m",
    "time": "12:25pm",
    "jump": "2026-12-12T12:25:00+13:00",
-   "cond": "",
+   "cond": "Soft 6",
    "info": "$65,000 NZD • 2YO SW+P • True | 8mm Rain Last 24 Hours | 16mm Rain Last 7 Days | 4mm Irrigation Applied Last 24 Hours",
    "url": "https://www.betcha.co.nz/racing/te-rapa/f5c6395d-8610-4fa5-802e-029d39165597",
    "tips": [
@@ -566,30 +566,38 @@
     }
    ],
    "places": 3,
-   "updated": "2026-12-11T16:28:17.3344293+13:00",
+   "updated": "2026-12-11T16:30:06.9990283+13:00",
    "head": [
-    "Betslip",
-    "Home",
-    "Racing",
-    "Sports",
-    "In Play",
-    "Promotions",
-    "Fri 11 Dec - 4:27pm",
-    "Racing",
-    "Today's Racing",
-    "Filter Form",
-    "Horse Racing",
-    "Greyhound Racing",
-    "Harness Racing",
-    "Futures",
-    "Racing Extras",
-    "Featured",
-    "NBA",
     "AUS vs NZ",
     "NFL",
     "EPL",
     "CTF",
-    "NBL"
+    "NBL",
+    "Fury v AJ",
+    "A-League",
+    "Big Bash",
+    "PDC Darts",
+    "UFC 335",
+    "NHL",
+    "The Playbook",
+    "Live Chat",
+    "Help",
+    "chevron_right",
+    "Te Rapa",
+    "keyboard_arrow_down",
+    "Soft 6",
+    "Quaddie",
+    "Early Quaddie",
+    "play_circle",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
    ]
   },
   {
@@ -598,7 +606,7 @@
    "dist": "1200m",
    "time": "1:00pm",
    "jump": "2026-12-12T13:00:00+13:00",
-   "cond": "",
+   "cond": "Soft 6",
    "info": "$30,000 NZD • MDN 3YO • True | 8mm Rain Last 24 Hours | 16mm Rain Last 7 Days | 4mm Irrigation Applied Last 24 Hours",
    "url": "https://www.betcha.co.nz/racing/te-rapa/e9dd94c2-c5c2-4c31-9da1-fdd11cc8d9bb",
    "tips": [
@@ -705,11 +713,12 @@
       }
      },
      "scratched": false,
-     "p": 0.16265690102918132,
-     "p_place": 0.502399999999974,
+     "p": 0.16497435112174202,
+     "p_place": 0.5091999999999732,
      "why": [
       "money coming: firmed from $7.00 to $6.00",
       "ran 2nd last start",
+      "soft track: 0 wins, 3 placings from 5 runs",
       "rated 54, above this field's average",
       "Betcha tipster has it 2nd"
      ]
@@ -811,8 +820,8 @@
       }
      },
      "scratched": false,
-     "p": 0.33734880047325,
-     "p_place": 0.7307999999999488,
+     "p": 0.34215516899456916,
+     "p_place": 0.7366666666666148,
      "why": [
       "Betcha favourite at $2.30",
       "money coming: firmed from $4.80 to $2.30",
@@ -916,8 +925,8 @@
       }
      },
      "scratched": false,
-     "p": 0.012949775497288277,
-     "p_place": 0.07199999999999994,
+     "p": 0.013134277096881935,
+     "p_place": 0.07340000000000005,
      "why": [
       "drifting from $21.00 (less money on it)",
       "unraced, judged on trials and the betting"
@@ -1020,8 +1029,8 @@
       }
      },
      "scratched": false,
-     "p": 0.1029805785071146,
-     "p_place": 0.36333333333332263,
+     "p": 0.09263688102919417,
+     "p_place": 0.3383666666666587,
      "why": [
       "drifting from $4.80 (less money on it)",
       "rated 54, above this field's average",
@@ -1125,8 +1134,8 @@
       }
      },
      "scratched": false,
-     "p": 0.2252098711276116,
-     "p_place": 0.6030666666666296,
+     "p": 0.2284185430830464,
+     "p_place": 0.6105999999999621,
      "why": [
       "ran 2nd last start",
       "Betcha tipster's top pick"
@@ -1229,8 +1238,8 @@
       }
      },
      "scratched": false,
-     "p": 0.0651949153517375,
-     "p_place": 0.2628333333333337,
+     "p": 0.0657391790613269,
+     "p_place": 0.2667999999999999,
      "why": [
       "drifting from $7.00 (less money on it)"
      ]
@@ -1332,8 +1341,8 @@
       }
      },
      "scratched": false,
-     "p": 0.026255048234504454,
-     "p_place": 0.1297333333333366,
+     "p": 0.024577151480874276,
+     "p_place": 0.12320000000000281,
      "why": [
       "drifting from $11.00 (less money on it)",
       "first run back from a spell"
@@ -1436,8 +1445,8 @@
       }
      },
      "scratched": false,
-     "p": 0.031932528178358205,
-     "p_place": 0.15293333333333695,
+     "p": 0.03238748606772165,
+     "p_place": 0.15523333333333683,
      "why": [
       "drifting from $11.00 (less money on it)"
      ]
@@ -1539,8 +1548,8 @@
       }
      },
      "scratched": false,
-     "p": 0.01416931132888868,
-     "p_place": 0.07633333333333364,
+     "p": 0.014371188234466538,
+     "p_place": 0.07806666666666703,
      "why": [
       "drifting from $27.00 (less money on it)",
       "unraced, judged on trials and the betting"
@@ -1643,8 +1652,8 @@
       }
      },
      "scratched": false,
-     "p": 0.021302270272065334,
-     "p_place": 0.10656666666666853,
+     "p": 0.021605773830176863,
+     "p_place": 0.10846666666666868,
      "why": [
       "drifting from $16.00 (less money on it)",
       "jockey Craig Grylls in form: 11 wins from last 50 rides",
@@ -1662,29 +1671,12 @@
       "Harry Along"
      ],
      "odds": 2.3,
-     "chance": 0.33734880047325,
+     "chance": 0.34215516899456916,
      "stake": 10,
      "why": [
       "Betcha favourite at $2.30",
       "money coming: firmed from $4.80 to $2.30",
       "unraced, judged on trials and the betting"
-     ]
-    },
-    {
-     "kind": "Place",
-     "horses": [
-      4
-     ],
-     "names": [
-      "Billecart"
-     ],
-     "odds": 2,
-     "chance": 0.36333333333332263,
-     "stake": 10,
-     "why": [
-      "36% chance to run top 3 by my numbers",
-      "rated 54, above this field's average",
-      "Betcha tipster has it 3rd"
      ]
     },
     {
@@ -1699,42 +1691,50 @@
       "Blueprint Supreme",
       "Capital Express"
      ],
-     "odds": 1.4513916544981151,
-     "odds_hi": 3.128278493085558,
+     "odds": 1.4029684759828447,
+     "odds_hi": 3.0244352236055447,
      "est": true,
-     "chance": 0.4121999999999587,
+     "chance": 0.4265749999999571,
      "stake": 10,
      "why": [
-      "pays if any two of Harry Along, Blueprint Supreme and Capital Express run 1st and 2nd (41% by my numbers)",
+      "pays if any two of Harry Along, Blueprint Supreme and Capital Express run 1st and 2nd (43% by my numbers)",
       "3 combinations at $3.33 each; tote dividend so the payout is an estimate"
      ]
     }
    ],
    "places": 3,
-   "updated": "2026-12-11T16:28:17.3344293+13:00",
+   "updated": "2026-12-11T16:30:06.9990283+13:00",
    "head": [
-    "Betslip",
-    "Home",
-    "Racing",
-    "Sports",
-    "In Play",
-    "Promotions",
-    "Fri 11 Dec - 4:27pm",
-    "Racing",
-    "Today's Racing",
-    "Filter Form",
-    "Horse Racing",
-    "Greyhound Racing",
-    "Harness Racing",
-    "Futures",
-    "Racing Extras",
-    "Featured",
-    "NBA",
     "AUS vs NZ",
     "NFL",
     "EPL",
     "CTF",
-    "NBL"
+    "NBL",
+    "Fury v AJ",
+    "A-League",
+    "Big Bash",
+    "PDC Darts",
+    "UFC 335",
+    "NHL",
+    "The Playbook",
+    "Live Chat",
+    "Help",
+    "chevron_right",
+    "Te Rapa",
+    "keyboard_arrow_down",
+    "Soft 6",
+    "Quaddie",
+    "Early Quaddie",
+    "play_circle",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
    ]
   },
   {
@@ -1743,7 +1743,7 @@
    "dist": "1200m",
    "time": "1:35pm",
    "jump": "2026-12-12T13:35:00+13:00",
-   "cond": "",
+   "cond": "Soft 6",
    "info": "$65,000 NZD • Rating 75 Benchmark* • True | 8mm Rain Last 24 Hours | 16mm Rain Last 7 Days | 4mm Irrigation Applied Last 24 Hours",
    "url": "https://www.betcha.co.nz/racing/te-rapa/35cb435f-8341-4f80-b32c-287ff2753123",
    "tips": [
@@ -1850,9 +1850,10 @@
       }
      },
      "scratched": false,
-     "p": 0.1415521646355584,
-     "p_place": 0.41806666666664993,
+     "p": 0.14431709098637477,
+     "p_place": 0.42716666666664893,
      "why": [
+      "soft track: 2 wins, 2 placings from 6 runs",
       "has won at this track (1 from 1)",
       "won over this distance (1 from 10)",
       "Betcha tipster's top pick"
@@ -1955,10 +1956,11 @@
       }
      },
      "scratched": false,
-     "p": 0.14915242969815692,
-     "p_place": 0.4402999999999808,
+     "p": 0.14626565276585618,
+     "p_place": 0.43639999999998125,
      "why": [
       "ran 1st last start",
+      "soft track: 2 wins, 3 placings from 9 runs",
       "has won at this track (1 from 2)",
       "won over this distance (2 from 7)"
      ]
@@ -2060,8 +2062,8 @@
       }
      },
      "scratched": false,
-     "p": 0.02465022955701542,
-     "p_place": 0.10716666666666821,
+     "p": 0.021575678958128473,
+     "p_place": 0.09716666666666754,
      "why": [
       "first run back from a spell",
       "has won at this track (2 from 17)",
@@ -2165,8 +2167,8 @@
       }
      },
      "scratched": false,
-     "p": 0.0412201904773344,
-     "p_place": 0.16690000000000502,
+     "p": 0.03632257536030153,
+     "p_place": 0.152433333333338,
      "why": [
       "has won at this track (1 from 7)",
       "won over this distance (1 from 5)"
@@ -2269,10 +2271,11 @@
       }
      },
      "scratched": false,
-     "p": 0.14935498827211818,
-     "p_place": 0.4249999999999825,
+     "p": 0.15227232651108225,
+     "p_place": 0.43109999999998183,
      "why": [
       "first run back from a spell",
+      "soft track: 1 wins, 1 placings from 3 runs",
       "won over this distance (2 from 5)",
       "Betcha tipster has it 3rd"
      ]
@@ -2374,11 +2377,12 @@
       }
      },
      "scratched": false,
-     "p": 0.23027724320304077,
-     "p_place": 0.5679333333333001,
+     "p": 0.23693722923544697,
+     "p_place": 0.5822666666666318,
      "why": [
       "Betcha favourite at $3.50",
       "ran 1st last start",
+      "soft track: 1 wins, 5 placings from 6 runs",
       "won over this distance (1 from 5)",
       "Betcha tipster has it 2nd"
      ]
@@ -2480,10 +2484,11 @@
       }
      },
      "scratched": false,
-     "p": 0.08931770329488131,
-     "p_place": 0.30099999999999616,
+     "p": 0.08896214798181148,
+     "p_place": 0.3018333333333294,
      "why": [
       "first run back from a spell",
+      "soft track: 1 wins, 2 placings from 5 runs",
       "has won at this track (1 from 3)",
       "won over this distance (2 from 4)"
      ]
@@ -2585,10 +2590,11 @@
       }
      },
      "scratched": false,
-     "p": 0.12863211451090162,
-     "p_place": 0.3958999999999857,
+     "p": 0.1311446746253167,
+     "p_place": 0.4041999999999848,
      "why": [
       "first run back from a spell",
+      "soft track: 1 wins, 1 placings from 3 runs",
       "jockey Craig Grylls in form: 11 wins from last 50 rides"
      ]
     },
@@ -2689,8 +2695,8 @@
       }
      },
      "scratched": false,
-     "p": 0.045842936350992826,
-     "p_place": 0.17773333333333874,
+     "p": 0.04220262357568167,
+     "p_place": 0.16743333333333835,
      "why": [
       "ran 1st last start",
       "has won at this track (1 from 3)",
@@ -2708,11 +2714,12 @@
       "Cosmic Dream"
      ],
      "odds": 3.5,
-     "chance": 0.23027724320304077,
+     "chance": 0.23693722923544697,
      "stake": 10,
      "why": [
       "Betcha favourite at $3.50",
       "ran 1st last start",
+      "soft track: 1 wins, 5 placings from 6 runs",
       "won over this distance (1 from 5)",
       "Betcha tipster has it 2nd"
      ]
@@ -2729,10 +2736,10 @@
       "Little Black Dress",
       "Argo"
      ],
-     "odds": 3.4177347087633567,
-     "odds_hi": 5.423280423280581,
+     "odds": 3.246239113222686,
+     "odds_hi": 5.444887118194047,
      "est": true,
-     "chance": 0.20987499999998097,
+     "chance": 0.2149499999999804,
      "stake": 10,
      "why": [
       "pays if any two of Cosmic Dream, Little Black Dress and Argo run 1st and 2nd (21% by my numbers)",
@@ -2741,30 +2748,38 @@
     }
    ],
    "places": 3,
-   "updated": "2026-12-11T16:28:17.3344293+13:00",
+   "updated": "2026-12-11T16:30:06.9990283+13:00",
    "head": [
-    "Betslip",
-    "Home",
-    "Racing",
-    "Sports",
-    "In Play",
-    "Promotions",
-    "Fri 11 Dec - 4:27pm",
-    "Racing",
-    "Today's Racing",
-    "Filter Form",
-    "Horse Racing",
-    "Greyhound Racing",
-    "Harness Racing",
-    "Futures",
-    "Racing Extras",
-    "Featured",
-    "NBA",
     "AUS vs NZ",
     "NFL",
     "EPL",
     "CTF",
-    "NBL"
+    "NBL",
+    "Fury v AJ",
+    "A-League",
+    "Big Bash",
+    "PDC Darts",
+    "UFC 335",
+    "NHL",
+    "The Playbook",
+    "Live Chat",
+    "Help",
+    "chevron_right",
+    "Te Rapa",
+    "keyboard_arrow_down",
+    "Soft 6",
+    "Quaddie",
+    "Early Quaddie",
+    "play_circle",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
    ]
   },
   {
@@ -2773,7 +2788,7 @@
    "dist": "2200m",
    "time": "2:09pm",
    "jump": "2026-12-12T14:09:00+13:00",
-   "cond": "",
+   "cond": "Soft 6",
    "info": "$70,000 NZD • Rating 65 Benchmark* • True | 8mm Rain Last 24 Hours | 16mm Rain Last 7 Days | 4mm Irrigation Applied Last 24 Hours",
    "url": "https://www.betcha.co.nz/racing/te-rapa/40c76190-1a53-4650-b948-0c279c7d76c6",
    "tips": [
@@ -2880,10 +2895,11 @@
       }
      },
      "scratched": false,
-     "p": 0.0701762764687769,
-     "p_place": 0.21820000000000528,
+     "p": 0.07040230105954103,
+     "p_place": 0.21826666666667194,
      "why": [
       "ran 1st last start",
+      "soft track: 0 wins, 2 placings from 3 runs",
       "won over this distance (1 from 2)",
       "Betcha tipster's top pick"
      ]
@@ -2985,8 +3001,8 @@
       }
      },
      "scratched": false,
-     "p": 0.1100108506094936,
-     "p_place": 0.31089999999999507,
+     "p": 0.09725853579619609,
+     "p_place": 0.2819333333333316,
      "why": [
       "money coming: firmed from $9.00 to $8.00",
       "ran 2nd last start"
@@ -3089,10 +3105,11 @@
       }
      },
      "scratched": false,
-     "p": 0.05262122466206155,
-     "p_place": 0.17536666666667386,
+     "p": 0.058600699294911004,
+     "p_place": 0.1922000000000075,
      "why": [
       "ran 1st last start",
+      "soft track: 1 wins, 1 placings from 3 runs",
       "Betcha tipster has it 3rd"
      ]
     },
@@ -3193,9 +3210,10 @@
       }
      },
      "scratched": false,
-     "p": 0.0583372713274525,
-     "p_place": 0.19180000000000758,
+     "p": 0.06346794269309106,
+     "p_place": 0.2050666666666734,
      "why": [
+      "soft track: 1 wins, 5 placings from 10 runs",
       "Betcha tipster has it 2nd"
      ]
     },
@@ -3296,9 +3314,10 @@
       }
      },
      "scratched": false,
-     "p": 0.12108123392894828,
-     "p_place": 0.3288999999999931,
+     "p": 0.13483998187603363,
+     "p_place": 0.35516666666665686,
      "why": [
+      "soft track: 1 wins, 1 placings from 3 runs",
       "has won at this track (1 from 2)",
       "won over this distance (1 from 1)"
      ]
@@ -3400,9 +3419,11 @@
       }
      },
      "scratched": false,
-     "p": 0.025112680087824354,
-     "p_place": 0.0924333333333334,
-     "why": null
+     "p": 0.026381596079607505,
+     "p_place": 0.09586666666666703,
+     "why": [
+      "soft track: 0 wins, 1 placings from 2 runs"
+     ]
     },
     {
      "no": 8,
@@ -3501,8 +3522,8 @@
       }
      },
      "scratched": false,
-     "p": 0.15493171501898473,
-     "p_place": 0.38739999999998664,
+     "p": 0.15353750750555423,
+     "p_place": 0.3845333333333203,
      "why": [
       "Betcha favourite at $5.00",
       "rated 64, above this field's average"
@@ -3605,8 +3626,8 @@
       }
      },
      "scratched": false,
-     "p": 0.026188216297099092,
-     "p_place": 0.09816666666666735,
+     "p": 0.02572068688139644,
+     "p_place": 0.09693333333333387,
      "why": [
       "has won at this track (1 from 7)",
       "won over this distance (1 from 3)"
@@ -3709,8 +3730,8 @@
       }
      },
      "scratched": false,
-     "p": 0.16144686197139532,
-     "p_place": 0.4081333333333177,
+     "p": 0.15539492938766633,
+     "p_place": 0.39673333333331895,
      "why": [
       "Betcha favourite at $5.00",
       "jockey Michael McNab in form: 17 wins from last 50 rides"
@@ -3813,8 +3834,8 @@
       }
      },
      "scratched": false,
-     "p": 0.046191871926253916,
-     "p_place": 0.15216666666667186,
+     "p": 0.04282395309423578,
+     "p_place": 0.14380000000000437,
      "why": null
     },
     {
@@ -3914,8 +3935,8 @@
       }
      },
      "scratched": false,
-     "p": 0.020146990261481805,
-     "p_place": 0.08086666666666634,
+     "p": 0.019505217451402417,
+     "p_place": 0.07839999999999957,
      "why": null
     },
     {
@@ -4015,8 +4036,8 @@
       }
      },
      "scratched": false,
-     "p": 0.04446138435417528,
-     "p_place": 0.15396666666667203,
+     "p": 0.04205232989530938,
+     "p_place": 0.14723333333333805,
      "why": null
     },
     {
@@ -4116,8 +4137,8 @@
       }
      },
      "scratched": false,
-     "p": 0.038574254750291526,
-     "p_place": 0.13950000000000395,
+     "p": 0.039522843692019194,
+     "p_place": 0.14240000000000425,
      "why": null
     },
     {
@@ -4217,9 +4238,10 @@
       }
      },
      "scratched": false,
-     "p": 0.019984122601582027,
-     "p_place": 0.07793333333333291,
+     "p": 0.020993898247280533,
+     "p_place": 0.08109999999999967,
      "why": [
+      "soft track: 0 wins, 4 placings from 8 runs",
       "won over this distance (1 from 2)"
      ]
     },
@@ -4320,8 +4342,8 @@
       }
      },
      "scratched": false,
-     "p": 0.01031559439312347,
-     "p_place": 0.04676666666666643,
+     "p": 0.010282572958607785,
+     "p_place": 0.047066666666666424,
      "why": [
       "drifting from $41.00 (less money on it)"
      ]
@@ -4423,8 +4445,8 @@
       }
      },
      "scratched": false,
-     "p": 0.04041945134105546,
-     "p_place": 0.13750000000000376,
+     "p": 0.039215004087147565,
+     "p_place": 0.13330000000000336,
      "why": [
       "ran 3rd last start"
      ]
@@ -4440,7 +4462,7 @@
       "Fly Zenno"
      ],
      "odds": 5,
-     "chance": 0.16144686197139532,
+     "chance": 0.15539492938766633,
      "stake": 10,
      "why": [
       "Betcha favourite at $5.00",
@@ -4456,40 +4478,48 @@
       "Fly Zenno"
      ],
      "odds": 2.1,
-     "chance": 0.4081333333333177,
+     "chance": 0.39673333333331895,
      "stake": 10,
      "why": [
-      "41% chance to run top 3 by my numbers",
+      "40% chance to run top 3 by my numbers",
       "Betcha favourite at $5.00",
       "jockey Michael McNab in form: 17 wins from last 50 rides"
      ]
     }
    ],
    "places": 3,
-   "updated": "2026-12-11T16:28:17.3344293+13:00",
+   "updated": "2026-12-11T16:30:06.9990283+13:00",
    "head": [
-    "Betslip",
-    "Home",
-    "Racing",
-    "Sports",
-    "In Play",
-    "Promotions",
-    "Fri 11 Dec - 4:27pm",
-    "Racing",
-    "Today's Racing",
-    "Filter Form",
-    "Horse Racing",
-    "Greyhound Racing",
-    "Harness Racing",
-    "Futures",
-    "Racing Extras",
-    "Featured",
-    "NBA",
     "AUS vs NZ",
     "NFL",
     "EPL",
     "CTF",
-    "NBL"
+    "NBL",
+    "Fury v AJ",
+    "A-League",
+    "Big Bash",
+    "PDC Darts",
+    "UFC 335",
+    "NHL",
+    "The Playbook",
+    "Live Chat",
+    "Help",
+    "chevron_right",
+    "Te Rapa",
+    "keyboard_arrow_down",
+    "Soft 6",
+    "Quaddie",
+    "Early Quaddie",
+    "play_circle",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
    ]
   },
   {
@@ -4498,7 +4528,7 @@
    "dist": "1400m",
    "time": "2:52pm",
    "jump": "2026-12-12T14:52:00+13:00",
-   "cond": "",
+   "cond": "Soft 6",
    "info": "$65,000 NZD • Rating 65 Benchmark* • True | 8mm Rain Last 24 Hours | 16mm Rain Last 7 Days | 4mm Irrigation Applied Last 24 Hours",
    "url": "https://www.betcha.co.nz/racing/te-rapa/b3bdb5f4-cebb-4033-a35b-f930ba18d08e",
    "tips": [
@@ -4605,8 +4635,8 @@
       }
      },
      "scratched": false,
-     "p": 0.03485994568754497,
-     "p_place": 0.122766666666669,
+     "p": 0.03595700926025,
+     "p_place": 0.1254333333333359,
      "why": [
       "won over this distance (1 from 6)"
      ]
@@ -4708,14 +4738,14 @@
       }
      },
      "scratched": false,
-     "p": 0.13238026152348648,
-     "p_place": 0.3456666666666579,
+     "p": 0.14141008958006973,
+     "p_place": 0.3613666666666562,
      "why": [
       "money coming: firmed from $8.00 to $7.00",
       "ran 3rd last start",
+      "soft track: 0 wins, 1 placings from 2 runs",
       "has won at this track (1 from 4)",
-      "won over this distance (1 from 3)",
-      "Betcha tipster has it 3rd"
+      "won over this distance (1 from 3)"
      ]
     },
     {
@@ -4815,8 +4845,8 @@
       }
      },
      "scratched": false,
-     "p": 0.022202864952704744,
-     "p_place": 0.08599999999999965,
+     "p": 0.02135331267440801,
+     "p_place": 0.08259999999999966,
      "why": [
       "first run back from a spell"
      ]
@@ -4918,8 +4948,8 @@
       }
      },
      "scratched": false,
-     "p": 0.07351345008326426,
-     "p_place": 0.2221666666666715,
+     "p": 0.0745115345342599,
+     "p_place": 0.22433333333333794,
      "why": [
       "money coming: firmed from $12.00 to $11.00",
       "ran 3rd last start"
@@ -5022,8 +5052,8 @@
       }
      },
      "scratched": false,
-     "p": 0.04792803765170555,
-     "p_place": 0.15836666666667246,
+     "p": 0.04829620048192757,
+     "p_place": 0.15733333333333904,
      "why": [
       "Betcha tipster's top pick"
      ]
@@ -5125,8 +5155,8 @@
       }
      },
      "scratched": false,
-     "p": 0.029960627613708008,
-     "p_place": 0.11006666666666796,
+     "p": 0.029921041741598813,
+     "p_place": 0.10813333333333441,
      "why": [
       "won over this distance (1 from 9)"
      ]
@@ -5228,8 +5258,8 @@
       }
      },
      "scratched": false,
-     "p": 0.09465367437920263,
-     "p_place": 0.26796666666666646,
+     "p": 0.09593877745245635,
+     "p_place": 0.26986666666666626,
      "why": [
       "Betcha tipster has it 2nd"
      ]
@@ -5331,8 +5361,8 @@
       }
      },
      "scratched": false,
-     "p": 0.0376063084935955,
-     "p_place": 0.12630000000000266,
+     "p": 0.037895184184059155,
+     "p_place": 0.12683333333333605,
      "why": null
     },
     {
@@ -5432,9 +5462,10 @@
       }
      },
      "scratched": false,
-     "p": 0.03019918328568624,
-     "p_place": 0.10290000000000063,
+     "p": 0.03225910845414202,
+     "p_place": 0.10920000000000099,
      "why": [
+      "soft track: 0 wins, 2 placings from 4 runs",
       "won over this distance (2 from 7)"
      ]
     },
@@ -5535,9 +5566,11 @@
       }
      },
      "scratched": false,
-     "p": 0.04315856017895215,
-     "p_place": 0.14020000000000404,
-     "why": null
+     "p": 0.04610246112838861,
+     "p_place": 0.1479333333333381,
+     "why": [
+      "soft track: 0 wins, 2 placings from 4 runs"
+     ]
     },
     {
      "no": 11,
@@ -5636,8 +5669,8 @@
       }
      },
      "scratched": false,
-     "p": 0.025783153988298443,
-     "p_place": 0.09520000000000012,
+     "p": 0.024796608456490114,
+     "p_place": 0.09039999999999986,
      "why": [
       "ran 1st last start",
       "won over this distance (2 from 4)"
@@ -5740,8 +5773,8 @@
       }
      },
      "scratched": false,
-     "p": 0.07629945089800048,
-     "p_place": 0.2272000000000043,
+     "p": 0.0768855508754527,
+     "p_place": 0.22926666666667073,
      "why": [
       "has won at this track (1 from 1)",
       "jockey Craig Grylls in form: 11 wins from last 50 rides"
@@ -5844,8 +5877,8 @@
       }
      },
      "scratched": false,
-     "p": 0.023755139721414107,
-     "p_place": 0.0914666666666667,
+     "p": 0.02284619247003131,
+     "p_place": 0.08623333333333325,
      "why": null
     },
     {
@@ -5945,9 +5978,10 @@
       }
      },
      "scratched": false,
-     "p": 0.03005451785160706,
-     "p_place": 0.10560000000000092,
+     "p": 0.03181023277498474,
+     "p_place": 0.11260000000000131,
      "why": [
+      "soft track: 2 wins, 7 placings from 19 runs",
       "won over this distance (1 from 14)"
      ]
     },
@@ -6048,8 +6082,8 @@
       }
      },
      "scratched": false,
-     "p": 0.06768438895637491,
-     "p_place": 0.20970000000000621,
+     "p": 0.06860333285189313,
+     "p_place": 0.2075333333333398,
      "why": [
       "ran 1st last start"
      ]
@@ -6151,8 +6185,8 @@
       }
      },
      "scratched": false,
-     "p": 0.197174372456281,
-     "p_place": 0.4617333333333118,
+     "p": 0.1772522806460786,
+     "p_place": 0.42989999999998196,
      "why": [
       "Betcha favourite at $3.70",
       "jockey Michael McNab in form: 16 wins from last 50 rides"
@@ -6255,8 +6289,8 @@
       }
      },
      "scratched": false,
-     "p": 0.015765881800785152,
-     "p_place": 0.06056666666666634,
+     "p": 0.01597993353504298,
+     "p_place": 0.061733333333333,
      "why": null
     },
     {
@@ -6356,10 +6390,11 @@
       }
      },
      "scratched": false,
-     "p": 0.017020180477388312,
-     "p_place": 0.06613333333333297,
+     "p": 0.018181148898466427,
+     "p_place": 0.06929999999999963,
      "why": [
       "ran 1st last start",
+      "soft track: 0 wins, 3 placings from 6 runs",
       "won over this distance (1 from 11)"
      ]
     }
@@ -6374,39 +6409,67 @@
       "Stromlinien"
      ],
      "odds": 3.7,
-     "chance": 0.197174372456281,
+     "chance": 0.1772522806460786,
      "stake": 10,
      "why": [
       "Betcha favourite at $3.70",
       "jockey Michael McNab in form: 16 wins from last 50 rides"
      ]
+    },
+    {
+     "kind": "Place",
+     "horses": [
+      2
+     ],
+     "names": [
+      "Magic Carpet"
+     ],
+     "odds": 2.35,
+     "chance": 0.3613666666666562,
+     "stake": 10,
+     "why": [
+      "36% chance to run top 3 by my numbers",
+      "money coming: firmed from $8.00 to $7.00",
+      "ran 3rd last start",
+      "soft track: 0 wins, 1 placings from 2 runs",
+      "has won at this track (1 from 4)",
+      "won over this distance (1 from 3)"
+     ]
     }
    ],
    "places": 3,
-   "updated": "2026-12-11T16:28:17.3344293+13:00",
+   "updated": "2026-12-11T16:30:06.9990283+13:00",
    "head": [
-    "Betslip",
-    "Home",
-    "Racing",
-    "Sports",
-    "In Play",
-    "Promotions",
-    "Fri 11 Dec - 4:27pm",
-    "Racing",
-    "Today's Racing",
-    "Filter Form",
-    "Horse Racing",
-    "Greyhound Racing",
-    "Harness Racing",
-    "Futures",
-    "Racing Extras",
-    "Featured",
-    "NBA",
     "AUS vs NZ",
     "NFL",
     "EPL",
     "CTF",
-    "NBL"
+    "NBL",
+    "Fury v AJ",
+    "A-League",
+    "Big Bash",
+    "PDC Darts",
+    "UFC 335",
+    "NHL",
+    "The Playbook",
+    "Live Chat",
+    "Help",
+    "chevron_right",
+    "Te Rapa",
+    "keyboard_arrow_down",
+    "Soft 6",
+    "Quaddie",
+    "Early Quaddie",
+    "play_circle",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
    ]
   },
   {
@@ -6415,7 +6478,7 @@
    "dist": "1600m",
    "time": "3:28pm",
    "jump": "2026-12-12T15:28:00+13:00",
-   "cond": "",
+   "cond": "Soft 6",
    "info": "$175,000 NZD • WFA F\u0026M • True | 8mm Rain Last 24 Hours | 16mm Rain Last 7 Days | 4mm Irrigation Applied Last 24 Hours",
    "url": "https://www.betcha.co.nz/racing/te-rapa/c2694781-9d6d-42a2-aeb6-5db89b8e7761",
    "tips": [
@@ -6522,10 +6585,11 @@
       }
      },
      "scratched": false,
-     "p": 0.1749578615908046,
-     "p_place": 0.465999999999978,
+     "p": 0.1756227134918949,
+     "p_place": 0.46829999999997773,
      "why": [
       "ran 2nd last start",
+      "soft track: 2 wins, 3 placings from 10 runs",
       "has won at this track (1 from 7)",
       "won over this distance (1 from 6)",
       "rated 111, above this field's average"
@@ -6628,14 +6692,14 @@
       }
      },
      "scratched": false,
-     "p": 0.1957035582460897,
-     "p_place": 0.5003999999999742,
+     "p": 0.2026120897196251,
+     "p_place": 0.5130333333333061,
      "why": [
       "Betcha favourite at $4.20",
       "ran 3rd last start",
+      "soft track: 0 wins, 5 placings from 9 runs",
       "won over this distance (1 from 10)",
-      "rated 103, above this field's average",
-      "Betcha tipster has it 3rd"
+      "rated 103, above this field's average"
      ]
     },
     {
@@ -6735,14 +6799,14 @@
       }
      },
      "scratched": false,
-     "p": 0.10722849314903429,
-     "p_place": 0.33043333333332625,
+     "p": 0.10330747852464402,
+     "p_place": 0.3220666666666605,
      "why": [
       "money coming: firmed from $11.00 to $8.50",
       "ran 1st last start",
+      "soft track: 2 wins, 4 placings from 8 runs",
       "has won at this track (1 from 4)",
-      "rated 99, above this field's average",
-      "Betcha tipster has it 2nd"
+      "rated 99, above this field's average"
      ]
     },
     {
@@ -6842,8 +6906,8 @@
       }
      },
      "scratched": false,
-     "p": 0.15190703196113192,
-     "p_place": 0.41393333333331706,
+     "p": 0.1463522612432457,
+     "p_place": 0.40483333333331806,
      "why": [
       "ran 3rd last start",
       "has won at this track (5 from 5)",
@@ -6949,10 +7013,11 @@
       }
      },
      "scratched": false,
-     "p": 0.1650766515235158,
-     "p_place": 0.44853333333331324,
+     "p": 0.16761298861933904,
+     "p_place": 0.4536333333333127,
      "why": [
       "money coming: firmed from $7.50 to $4.60",
+      "soft track: 3 wins, 2 placings from 10 runs",
       "rated 95, above this field's average"
      ]
     },
@@ -7053,8 +7118,8 @@
       }
      },
      "scratched": false,
-     "p": 0.01603071625818564,
-     "p_place": 0.07283333333333317,
+     "p": 0.01563277691959032,
+     "p_place": 0.07206666666666643,
      "why": [
       "won over this distance (2 from 14)"
      ]
@@ -7156,10 +7221,11 @@
       }
      },
      "scratched": false,
-     "p": 0.027486987424045997,
-     "p_place": 0.1136000000000018,
+     "p": 0.027909314053600278,
+     "p_place": 0.11506666666666854,
      "why": [
       "drifting from $17.00 (less money on it)",
+      "soft track: 5 wins, 3 placings from 16 runs",
       "won over this distance (4 from 15)"
      ]
     },
@@ -7260,8 +7326,8 @@
       }
      },
      "scratched": false,
-     "p": 0.022154670588922485,
-     "p_place": 0.09520000000000042,
+     "p": 0.02073098480221635,
+     "p_place": 0.0907666666666668,
      "why": [
       "drifting from $23.00 (less money on it)",
       "has won at this track (2 from 3)",
@@ -7365,10 +7431,11 @@
       }
      },
      "scratched": false,
-     "p": 0.05742811843793475,
-     "p_place": 0.20680000000000615,
+     "p": 0.06116096054735185,
+     "p_place": 0.21836666666667193,
      "why": [
       "ran 1st last start",
+      "soft track: 2 wins, 5 placings from 11 runs",
       "won over this distance (2 from 9)"
      ]
     },
@@ -7469,10 +7536,11 @@
       }
      },
      "scratched": false,
-     "p": 0.026744447117537727,
-     "p_place": 0.11580000000000197,
+     "p": 0.02715536491060811,
+     "p_place": 0.11686666666666878,
      "why": [
       "drifting from $17.00 (less money on it)",
+      "soft track: 2 wins, 2 placings from 8 runs",
       "won over this distance (3 from 9)"
      ]
     },
@@ -7573,8 +7641,8 @@
       }
      },
      "scratched": false,
-     "p": 0.03181028921250185,
-     "p_place": 0.12686666666666943,
+     "p": 0.029592991500143623,
+     "p_place": 0.11990000000000228,
      "why": [
       "drifting from $17.00 (less money on it)",
       "ran 3rd last start",
@@ -7679,8 +7747,8 @@
       }
      },
      "scratched": false,
-     "p": 0.016888388190639817,
-     "p_place": 0.07529999999999978,
+     "p": 0.01615030713556375,
+     "p_place": 0.07259999999999969,
      "why": [
       "drifting from $23.00 (less money on it)",
       "won over this distance (1 from 4)"
@@ -7783,8 +7851,8 @@
       }
      },
      "scratched": false,
-     "p": 0.006582786299655364,
-     "p_place": 0.03429999999999983,
+     "p": 0.0061597685321770615,
+     "p_place": 0.03249999999999985,
      "why": [
       "drifting from $61.00 (less money on it)",
       "has won at this track (2 from 5)"
@@ -7801,14 +7869,14 @@
       "Qali Al Farrasha"
      ],
      "odds": 4.2,
-     "chance": 0.1957035582460897,
+     "chance": 0.2026120897196251,
      "stake": 10,
      "why": [
       "Betcha favourite at $4.20",
       "ran 3rd last start",
+      "soft track: 0 wins, 5 placings from 9 runs",
       "won over this distance (1 from 10)",
-      "rated 103, above this field's average",
-      "Betcha tipster has it 3rd"
+      "rated 103, above this field's average"
      ]
     },
     {
@@ -7820,11 +7888,12 @@
       "Jaarffi"
      ],
      "odds": 2,
-     "chance": 0.465999999999978,
+     "chance": 0.46829999999997773,
      "stake": 10,
      "why": [
       "47% chance to run top 3 by my numbers",
       "ran 2nd last start",
+      "soft track: 2 wins, 3 placings from 10 runs",
       "has won at this track (1 from 7)",
       "won over this distance (1 from 6)",
       "rated 111, above this field's average"
@@ -7842,42 +7911,50 @@
       "Jaarffi",
       "Special Sakura"
      ],
-     "odds": 3.5846994535521155,
-     "odds_hi": 4.226259502641611,
+     "odds": 3.4252297410194164,
+     "odds_hi": 4.147698533131206,
      "est": true,
-     "chance": 0.21299999999998062,
+     "chance": 0.2221749999999796,
      "stake": 10,
      "why": [
-      "pays if any two of Qali Al Farrasha, Jaarffi and Special Sakura run 1st and 2nd (21% by my numbers)",
+      "pays if any two of Qali Al Farrasha, Jaarffi and Special Sakura run 1st and 2nd (22% by my numbers)",
       "3 combinations at $3.33 each; tote dividend so the payout is an estimate"
      ]
     }
    ],
    "places": 3,
-   "updated": "2026-12-11T16:28:17.3344293+13:00",
+   "updated": "2026-12-11T16:30:06.9990283+13:00",
    "head": [
-    "Betslip",
-    "Home",
-    "Racing",
-    "Sports",
-    "In Play",
-    "Promotions",
-    "Fri 11 Dec - 4:28pm",
-    "Racing",
-    "Today's Racing",
-    "Filter Form",
-    "Horse Racing",
-    "Greyhound Racing",
-    "Harness Racing",
-    "Futures",
-    "Racing Extras",
-    "Featured",
-    "NBA",
     "AUS vs NZ",
     "NFL",
     "EPL",
     "CTF",
-    "NBL"
+    "NBL",
+    "Fury v AJ",
+    "A-League",
+    "Big Bash",
+    "PDC Darts",
+    "UFC 335",
+    "NHL",
+    "The Playbook",
+    "Live Chat",
+    "Help",
+    "chevron_right",
+    "Te Rapa",
+    "keyboard_arrow_down",
+    "Soft 6",
+    "Quaddie",
+    "Early Quaddie",
+    "play_circle",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
    ]
   },
   {
@@ -7886,7 +7963,7 @@
    "dist": "1400m",
    "time": "4:02pm",
    "jump": "2026-12-12T16:02:00+13:00",
-   "cond": "",
+   "cond": "Soft 6",
    "info": "$120,000 NZD • OPN HCP • True | 8mm Rain Last 24 Hours | 16mm Rain Last 7 Days | 4mm Irrigation Applied Last 24 Hours",
    "url": "https://www.betcha.co.nz/racing/te-rapa/d6492556-4929-4429-89be-c6962b58d99a",
    "tips": [
@@ -7993,8 +8070,8 @@
       }
      },
      "scratched": false,
-     "p": 0.10391898886995157,
-     "p_place": 0.3241999999999936,
+     "p": 0.10055160042474322,
+     "p_place": 0.3197999999999941,
      "why": [
       "has won at this track (2 from 7)",
       "won over this distance (5 from 13)",
@@ -8099,8 +8176,8 @@
       }
      },
      "scratched": false,
-     "p": 0.014390577703333367,
-     "p_place": 0.06769999999999964,
+     "p": 0.012772180666517762,
+     "p_place": 0.06156666666666634,
      "why": [
       "has won at this track (1 from 6)",
       "rated 93, above this field's average"
@@ -8203,9 +8280,10 @@
       }
      },
      "scratched": false,
-     "p": 0.024409067647231844,
-     "p_place": 0.10250000000000112,
+     "p": 0.02444008481999946,
+     "p_place": 0.10426666666666798,
      "why": [
+      "soft track: 5 wins, 5 placings from 19 runs",
       "has won at this track (1 from 9)",
       "won over this distance (3 from 19)",
       "rated 92, above this field's average"
@@ -8308,8 +8386,8 @@
       }
      },
      "scratched": false,
-     "p": 0.08362128552669612,
-     "p_place": 0.281366666666665,
+     "p": 0.0782590248474832,
+     "p_place": 0.27213333333333267,
      "why": [
       "has won at this track (1 from 3)",
       "rated 93, above this field's average"
@@ -8412,8 +8490,8 @@
       }
      },
      "scratched": false,
-     "p": 0.1293090350158273,
-     "p_place": 0.37966666666665416,
+     "p": 0.12511890811882434,
+     "p_place": 0.3740999999999881,
      "why": [
       "has won at this track (1 from 2)",
       "won over this distance (2 from 2)",
@@ -8518,10 +8596,11 @@
       }
      },
      "scratched": false,
-     "p": 0.17898791903066102,
-     "p_place": 0.46449999999997815,
+     "p": 0.1873875934350449,
+     "p_place": 0.48313333333330943,
      "why": [
       "money coming: firmed from $6.00 to $5.00",
+      "soft track: 1 wins, 3 placings from 6 runs",
       "won over this distance (1 from 3)",
       "Betcha tipster's top pick"
      ]
@@ -8623,9 +8702,10 @@
       }
      },
      "scratched": false,
-     "p": 0.040719025981135214,
-     "p_place": 0.15710000000000499,
+     "p": 0.04104479097982349,
+     "p_place": 0.1586000000000048,
      "why": [
+      "soft track: 3 wins, 3 placings from 11 runs",
       "has won at this track (1 from 3)",
       "won over this distance (1 from 7)"
      ]
@@ -8727,8 +8807,8 @@
       }
      },
      "scratched": false,
-     "p": 0.025452394259632912,
-     "p_place": 0.1059666666666679,
+     "p": 0.023426531525445028,
+     "p_place": 0.10106666666666751,
      "why": [
       "money coming: firmed from $31.00 to $26.00",
       "has won at this track (1 from 5)"
@@ -8831,8 +8911,8 @@
       }
      },
      "scratched": false,
-     "p": 0.037585323366551106,
-     "p_place": 0.143366666666671,
+     "p": 0.03517514394471458,
+     "p_place": 0.13533333333333689,
      "why": [
       "has won at this track (1 from 2)"
      ]
@@ -8934,10 +9014,11 @@
       }
      },
      "scratched": false,
-     "p": 0.24398705857755226,
-     "p_place": 0.5743666666666327,
+     "p": 0.2589602501615414,
+     "p_place": 0.6001666666666299,
      "why": [
       "Betcha favourite at $3.40",
+      "soft track: 0 wins, 3 placings from 4 runs",
       "jockey Michael McNab in form: 16 wins from last 50 rides",
       "Betcha tipster has it 2nd"
      ]
@@ -9039,8 +9120,8 @@
       }
      },
      "scratched": false,
-     "p": 0.019559027599972342,
-     "p_place": 0.0898000000000003,
+     "p": 0.018925237334537017,
+     "p_place": 0.0863000000000003,
      "why": [
       "has won at this track (1 from 3)",
       "won over this distance (2 from 5)"
@@ -9143,8 +9224,8 @@
       }
      },
      "scratched": false,
-     "p": 0.09806029642145486,
-     "p_place": 0.3094666666666619,
+     "p": 0.09393865374132554,
+     "p_place": 0.3035333333333292,
      "why": [
       "has won at this track (2 from 4)",
       "won over this distance (1 from 5)"
@@ -9161,10 +9242,11 @@
       "He Who Dares"
      ],
      "odds": 3.4,
-     "chance": 0.24398705857755226,
+     "chance": 0.2589602501615414,
      "stake": 10,
      "why": [
       "Betcha favourite at $3.40",
+      "soft track: 0 wins, 3 placings from 4 runs",
       "jockey Michael McNab in form: 16 wins from last 50 rides",
       "Betcha tipster has it 2nd"
      ]
@@ -9178,10 +9260,10 @@
       "Hinekaha"
      ],
      "odds": 2.4,
-     "chance": 0.37966666666665416,
+     "chance": 0.3740999999999881,
      "stake": 10,
      "why": [
-      "38% chance to run top 3 by my numbers",
+      "37% chance to run top 3 by my numbers",
       "has won at this track (1 from 2)",
       "won over this distance (2 from 2)",
       "rated 93, above this field's average",
@@ -9200,42 +9282,50 @@
       "Affirmative Action",
       "Hinekaha"
      ],
-     "odds": 2.757461118117046,
-     "odds_hi": 5.412541254125571,
+     "odds": 2.462462462462643,
+     "odds_hi": 5.396512010529939,
      "est": true,
-     "chance": 0.22019999999997983,
+     "chance": 0.23452499999997825,
      "stake": 10,
      "why": [
-      "pays if any two of He Who Dares, Affirmative Action and Hinekaha run 1st and 2nd (22% by my numbers)",
+      "pays if any two of He Who Dares, Affirmative Action and Hinekaha run 1st and 2nd (23% by my numbers)",
       "3 combinations at $3.33 each; tote dividend so the payout is an estimate"
      ]
     }
    ],
    "places": 3,
-   "updated": "2026-12-11T16:28:17.3344293+13:00",
+   "updated": "2026-12-11T16:30:06.9990283+13:00",
    "head": [
-    "Betslip",
-    "Home",
-    "Racing",
-    "Sports",
-    "In Play",
-    "Promotions",
-    "Fri 11 Dec - 4:28pm",
-    "Racing",
-    "Today's Racing",
-    "Filter Form",
-    "Horse Racing",
-    "Greyhound Racing",
-    "Harness Racing",
-    "Futures",
-    "Racing Extras",
-    "Featured",
-    "NBA",
     "AUS vs NZ",
     "NFL",
     "EPL",
     "CTF",
-    "NBL"
+    "NBL",
+    "Fury v AJ",
+    "A-League",
+    "Big Bash",
+    "PDC Darts",
+    "UFC 335",
+    "NHL",
+    "The Playbook",
+    "Live Chat",
+    "Help",
+    "chevron_right",
+    "Te Rapa",
+    "keyboard_arrow_down",
+    "Soft 6",
+    "Quaddie",
+    "Early Quaddie",
+    "play_circle",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
    ]
   },
   {
@@ -9244,7 +9334,7 @@
    "dist": "2400m",
    "time": "4:37pm",
    "jump": "2026-12-12T16:37:00+13:00",
-   "cond": "",
+   "cond": "Soft 6",
    "info": "$130,000 NZD • OPN HCP • True | 8mm Rain Last 24 Hours | 16mm Rain Last 7 Days | 4mm Irrigation Applied Last 24 Hours",
    "url": "https://www.betcha.co.nz/racing/te-rapa/787f599e-07c1-47a0-aa9f-6eacfd3d0d6f",
    "tips": [
@@ -9351,10 +9441,11 @@
       }
      },
      "scratched": false,
-     "p": 0.11243926617761428,
-     "p_place": 0.3165333333333278,
+     "p": 0.10829570600470029,
+     "p_place": 0.3069999999999955,
      "why": [
       "ran 2nd last start",
+      "soft track: 2 wins, 4 placings from 10 runs",
       "has won at this track (3 from 8)",
       "rated 100, above this field's average",
       "Betcha tipster's top pick"
@@ -9457,10 +9548,11 @@
       }
      },
      "scratched": false,
-     "p": 0.03991671992461216,
-     "p_place": 0.14183333333333753,
+     "p": 0.04259545537818162,
+     "p_place": 0.14853333333333818,
      "why": [
       "ran 2nd last start",
+      "soft track: 1 wins, 8 placings from 14 runs",
       "has won at this track (1 from 7)",
       "rated 94, above this field's average"
      ]
@@ -9562,11 +9654,12 @@
       }
      },
      "scratched": false,
-     "p": 0.07687669544847556,
-     "p_place": 0.24053333333333615,
+     "p": 0.07928620515988535,
+     "p_place": 0.2461000000000022,
      "why": [
       "drifting from $9.50 (less money on it)",
       "ran 1st last start",
+      "soft track: 1 wins, 5 placings from 11 runs",
       "has won at this track (1 from 9)",
       "rated 91, above this field's average"
      ]
@@ -9668,10 +9761,11 @@
       }
      },
      "scratched": false,
-     "p": 0.09304077411536964,
-     "p_place": 0.2778999999999987,
+     "p": 0.10011539254947444,
+     "p_place": 0.2923666666666638,
      "why": [
       "ran 3rd last start",
+      "soft track: 5 wins, 5 placings from 15 runs",
       "rated 88, above this field's average",
       "jockey Michael McNab in form: 16 wins from last 50 rides"
      ]
@@ -9773,8 +9867,8 @@
       }
      },
      "scratched": false,
-     "p": 0.22346283228772,
-     "p_place": 0.5038666666666405,
+     "p": 0.21397604144140567,
+     "p_place": 0.48899999999997545,
      "why": [
       "Betcha favourite at $4.20",
       "money coming: firmed from $6.00 to $4.20",
@@ -9879,8 +9973,8 @@
       }
      },
      "scratched": false,
-     "p": 0.03460018859403736,
-     "p_place": 0.12310000000000235,
+     "p": 0.032178914768720805,
+     "p_place": 0.11490000000000153,
      "why": [
       "has won at this track (1 from 6)",
       "won over this distance (2 from 3)"
@@ -9983,10 +10077,11 @@
       }
      },
      "scratched": false,
-     "p": 0.05492748858799175,
-     "p_place": 0.17820000000000705,
+     "p": 0.0591040555501479,
+     "p_place": 0.18956666666667402,
      "why": [
       "drifting from $9.50 (less money on it)",
+      "soft track: 3 wins, 3 placings from 9 runs",
       "has won at this track (1 from 1)"
      ]
     },
@@ -10087,9 +10182,11 @@
       }
      },
      "scratched": false,
-     "p": 0.03209674731317114,
-     "p_place": 0.11703333333333509,
-     "why": null
+     "p": 0.03321997740788724,
+     "p_place": 0.11983333333333535,
+     "why": [
+      "soft track: 1 wins, 4 placings from 9 runs"
+     ]
     },
     {
      "no": 9,
@@ -10188,8 +10285,8 @@
       }
      },
      "scratched": false,
-     "p": 0.03696429609736911,
-     "p_place": 0.1324333333333366,
+     "p": 0.03623062518966101,
+     "p_place": 0.13020000000000304,
      "why": [
       "ran 1st last start",
       "has won at this track (1 from 5)"
@@ -10292,10 +10389,11 @@
       }
      },
      "scratched": false,
-     "p": 0.05643600095987566,
-     "p_place": 0.18936666666667454,
+     "p": 0.05932670573147102,
+     "p_place": 0.19566666666667443,
      "why": [
-      "drifting from $9.50 (less money on it)"
+      "drifting from $9.50 (less money on it)",
+      "soft track: 4 wins, 2 placings from 10 runs"
      ]
     },
     {
@@ -10395,8 +10493,8 @@
       }
      },
      "scratched": false,
-     "p": 0.022922869822391157,
-     "p_place": 0.08749999999999994,
+     "p": 0.02175360925600456,
+     "p_place": 0.08329999999999982,
      "why": [
       "has won at this track (3 from 28)"
      ]
@@ -10498,8 +10596,8 @@
       }
      },
      "scratched": false,
-     "p": 0.062392388017626726,
-     "p_place": 0.20050000000000723,
+     "p": 0.06211274001156826,
+     "p_place": 0.1998000000000073,
      "why": [
       "ran 2nd last start"
      ]
@@ -10601,8 +10699,8 @@
       }
      },
      "scratched": false,
-     "p": 0.0966404859287983,
-     "p_place": 0.2897999999999974,
+     "p": 0.09620733502604915,
+     "p_place": 0.287233333333331,
      "why": [
       "has won at this track (1 from 3)",
       "won over this distance (1 from 3)",
@@ -10706,8 +10804,8 @@
       }
      },
      "scratched": false,
-     "p": 0.0502054835647213,
-     "p_place": 0.16873333333334015,
+     "p": 0.048780299840464406,
+     "p_place": 0.16463333333333974,
      "why": [
       "ran 1st last start",
       "has won at this track (2 from 5)"
@@ -10810,8 +10908,8 @@
       }
      },
      "scratched": false,
-     "p": 0.007077763160225971,
-     "p_place": 0.03266666666666651,
+     "p": 0.006816936684378079,
+     "p_place": 0.031866666666666515,
      "why": [
       "drifting from $61.00 (less money on it)",
       "ran 3rd last start"
@@ -10828,7 +10926,7 @@
       "Zuleika"
      ],
      "odds": 4.2,
-     "chance": 0.22346283228772,
+     "chance": 0.21397604144140567,
      "stake": 10,
      "why": [
       "Betcha favourite at $4.20",
@@ -10839,30 +10937,38 @@
     }
    ],
    "places": 3,
-   "updated": "2026-12-11T16:28:17.3344293+13:00",
+   "updated": "2026-12-11T16:30:06.9990283+13:00",
    "head": [
-    "Betslip",
-    "Home",
-    "Racing",
-    "Sports",
-    "In Play",
-    "Promotions",
-    "Fri 11 Dec - 4:28pm",
-    "Racing",
-    "Today's Racing",
-    "Filter Form",
-    "Horse Racing",
-    "Greyhound Racing",
-    "Harness Racing",
-    "Futures",
-    "Racing Extras",
-    "Featured",
-    "NBA",
     "AUS vs NZ",
     "NFL",
     "EPL",
     "CTF",
-    "NBL"
+    "NBL",
+    "Fury v AJ",
+    "A-League",
+    "Big Bash",
+    "PDC Darts",
+    "UFC 335",
+    "NHL",
+    "The Playbook",
+    "Live Chat",
+    "Help",
+    "chevron_right",
+    "Te Rapa",
+    "keyboard_arrow_down",
+    "Soft 6",
+    "Quaddie",
+    "Early Quaddie",
+    "play_circle",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
    ]
   },
   {
@@ -10871,7 +10977,7 @@
    "dist": "1500m",
    "time": "5:13pm",
    "jump": "2026-12-12T17:13:00+13:00",
-   "cond": "",
+   "cond": "Soft 6",
    "info": "$65,000 NZD • Rating 75 Benchmark* • True | 8mm Rain Last 24 Hours | 16mm Rain Last 7 Days | 4mm Irrigation Applied Last 24 Hours",
    "url": "https://www.betcha.co.nz/racing/te-rapa/ba45fdd1-cf27-46e1-91ed-8699eec54ced",
    "tips": [
@@ -10978,10 +11084,11 @@
       }
      },
      "scratched": false,
-     "p": 0.07118415011040949,
-     "p_place": 0.21976666666667177,
+     "p": 0.0729172056120827,
+     "p_place": 0.22460000000000457,
      "why": [
       "drifting from $8.50 (less money on it)",
+      "soft track: 1 wins, 0 placings from 2 runs",
       "has won at this track (1 from 1)",
       "won over this distance (1 from 1)",
       "rated 81, above this field's average"
@@ -11084,10 +11191,11 @@
       }
      },
      "scratched": false,
-     "p": 0.05912034460847977,
-     "p_place": 0.1898333333333409,
+     "p": 0.061748766215931575,
+     "p_place": 0.1951000000000074,
      "why": [
       "ran 2nd last start",
+      "soft track: 2 wins, 3 placings from 9 runs",
       "rated 76, above this field's average",
       "Betcha tipster's top pick"
      ]
@@ -11189,8 +11297,8 @@
       }
      },
      "scratched": false,
-     "p": 0.049923783052330375,
-     "p_place": 0.16926666666667353,
+     "p": 0.048241450246542035,
+     "p_place": 0.16430000000000639,
      "why": [
       "ran 2nd last start",
       "won over this distance (1 from 3)",
@@ -11294,10 +11402,11 @@
       }
      },
      "scratched": false,
-     "p": 0.07311132224685715,
-     "p_place": 0.22683333333333766,
+     "p": 0.07604609727692647,
+     "p_place": 0.23480000000000345,
      "why": [
       "money coming: firmed from $19.00 to $12.00",
+      "soft track: 2 wins, 4 placings from 10 runs",
       "has won at this track (1 from 5)"
      ]
     },
@@ -11398,8 +11507,8 @@
       }
      },
      "scratched": false,
-     "p": 0.0108207324969304,
-     "p_place": 0.04949999999999974,
+     "p": 0.010543593396987487,
+     "p_place": 0.048466666666666415,
      "why": [
       "drifting from $41.00 (less money on it)",
       "rated 77, above this field's average"
@@ -11502,8 +11611,8 @@
       }
      },
      "scratched": false,
-     "p": 0.22695689207488673,
-     "p_place": 0.5062666666666402,
+     "p": 0.21930889343189278,
+     "p_place": 0.4951333333333081,
      "why": [
       "Betcha favourite at $3.80",
       "money coming: firmed from $5.50 to $3.80",
@@ -11609,8 +11718,8 @@
       }
      },
      "scratched": false,
-     "p": 0.026138615604768857,
-     "p_place": 0.09596666666666695,
+     "p": 0.024840321280092267,
+     "p_place": 0.09163333333333332,
      "why": [
       "drifting from $23.00 (less money on it)",
       "ran 1st last start"
@@ -11713,10 +11822,11 @@
       }
      },
      "scratched": false,
-     "p": 0.04074915361613501,
-     "p_place": 0.13796666666667046,
+     "p": 0.044656037398840276,
+     "p_place": 0.14916666666667155,
      "why": [
       "drifting from $14.00 (less money on it)",
+      "soft track: 3 wins, 0 placings from 3 runs",
       "has won at this track (1 from 2)",
       "jockey Craig Grylls in form: 11 wins from last 50 rides"
      ]
@@ -11818,8 +11928,8 @@
       }
      },
      "scratched": false,
-     "p": 0.03453419464148393,
-     "p_place": 0.12213333333333559,
+     "p": 0.031218298933506083,
+     "p_place": 0.11140000000000119,
      "why": [
       "drifting from $14.00 (less money on it)",
       "ran 2nd last start",
@@ -11924,8 +12034,8 @@
       }
      },
      "scratched": false,
-     "p": 0.022854688666042414,
-     "p_place": 0.084,
+     "p": 0.022084530834279952,
+     "p_place": 0.08233333333333324,
      "why": [
       "drifting from $23.00 (less money on it)"
      ]
@@ -12027,8 +12137,8 @@
       }
      },
      "scratched": false,
-     "p": 0.02625469448208239,
-     "p_place": 0.09680000000000033,
+     "p": 0.022632779039157946,
+     "p_place": 0.08559999999999998,
      "why": [
       "has won at this track (2 from 2)"
      ]
@@ -12130,8 +12240,8 @@
       }
      },
      "scratched": false,
-     "p": 0.05783010753882253,
-     "p_place": 0.18626666666667455,
+     "p": 0.054275014162424765,
+     "p_place": 0.17823333333334107,
      "why": [
       "has won at this track (1 from 1)"
      ]
@@ -12233,10 +12343,11 @@
       }
      },
      "scratched": false,
-     "p": 0.05990967556298653,
-     "p_place": 0.19680000000000764,
+     "p": 0.06505452724823658,
+     "p_place": 0.20770000000000644,
      "why": [
-      "money coming: firmed from $11.00 to $10.00"
+      "money coming: firmed from $11.00 to $10.00",
+      "soft track: 1 wins, 1 placings from 3 runs"
      ]
     },
     {
@@ -12336,8 +12447,8 @@
       }
      },
      "scratched": false,
-     "p": 0.04478421277209687,
-     "p_place": 0.14890000000000486,
+     "p": 0.04474188684817009,
+     "p_place": 0.14886666666667153,
      "why": [
       "ran 1st last start",
       "Betcha tipster has it 3rd"
@@ -12440,10 +12551,11 @@
       }
      },
      "scratched": false,
-     "p": 0.14706202712460797,
-     "p_place": 0.38626666666665344,
+     "p": 0.15064241201085316,
+     "p_place": 0.39259999999998607,
      "why": [
       "ran 3rd last start",
+      "soft track: 0 wins, 1 placings from 2 runs",
       "has won at this track (1 from 1)",
       "jockey Michael McNab in form: 16 wins from last 50 rides"
      ]
@@ -12545,10 +12657,11 @@
       }
      },
      "scratched": false,
-     "p": 0.024053212210442335,
-     "p_place": 0.09103333333333335,
+     "p": 0.026359348568320843,
+     "p_place": 0.0979000000000004,
      "why": [
       "drifting from $16.00 (less money on it)",
+      "soft track: 2 wins, 1 placings from 4 runs",
       "won over this distance (1 from 1)"
      ]
     },
@@ -12649,8 +12762,8 @@
       }
      },
      "scratched": false,
-     "p": 0.024712193190637177,
-     "p_place": 0.09240000000000019,
+     "p": 0.024688837495754852,
+     "p_place": 0.09216666666666684,
      "why": null
     }
    ],
@@ -12664,7 +12777,7 @@
       "Solid Gold"
      ],
      "odds": 3.8,
-     "chance": 0.22695689207488673,
+     "chance": 0.21930889343189278,
      "stake": 10,
      "why": [
       "Betcha favourite at $3.80",
@@ -12683,47 +12796,56 @@
       "Stella Ma Bella"
      ],
      "odds": 2.1,
-     "chance": 0.38626666666665344,
+     "chance": 0.39259999999998607,
      "stake": 10,
      "why": [
       "39% chance to run top 3 by my numbers",
       "ran 3rd last start",
+      "soft track: 0 wins, 1 placings from 2 runs",
       "has won at this track (1 from 1)",
       "jockey Michael McNab in form: 16 wins from last 50 rides"
      ]
     }
    ],
    "places": 3,
-   "updated": "2026-12-11T16:28:17.3344293+13:00",
+   "updated": "2026-12-11T16:30:06.9990283+13:00",
    "head": [
-    "Betslip",
-    "Home",
-    "Racing",
-    "Sports",
-    "In Play",
-    "Promotions",
-    "Fri 11 Dec - 4:28pm",
-    "Racing",
-    "Today's Racing",
-    "Filter Form",
-    "Horse Racing",
-    "Greyhound Racing",
-    "Harness Racing",
-    "Futures",
-    "Racing Extras",
-    "Featured",
-    "NBA",
     "AUS vs NZ",
     "NFL",
     "EPL",
     "CTF",
-    "NBL"
+    "NBL",
+    "Fury v AJ",
+    "A-League",
+    "Big Bash",
+    "PDC Darts",
+    "UFC 335",
+    "NHL",
+    "The Playbook",
+    "Live Chat",
+    "Help",
+    "chevron_right",
+    "Te Rapa",
+    "keyboard_arrow_down",
+    "Soft 6",
+    "Quaddie",
+    "Early Quaddie",
+    "play_circle",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
    ]
   }
  ],
- "updated": "2026-12-11T16:28:17.3344293+13:00",
- "last_scan": "2026-12-11T16:28:17.3344293+13:00",
- "status": "Checked Betcha at 4:28pm",
+ "updated": "2026-12-11T16:30:06.9990283+13:00",
+ "last_scan": "2026-12-11T16:30:06.9990283+13:00",
+ "status": "Checked Betcha at 4:30pm",
  "stake": 10,
  "notify_min": 20,
  "sent": {},
