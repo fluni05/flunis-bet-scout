@@ -1,5 +1,9 @@
 {
   "bankroll": 500,
   "unit_pct": 5,
-  "site_url": "https://flunis-bet-scout.pages.dev"
+  "site_url": "https://flunis-bet-scout.pages.dev",
+  "min_odds": 1.5,
+  "max_odds": 1.9,
+  "notify_hour": 18,
+  "window_hours": 24
 }
