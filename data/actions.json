@@ -1,14 +1,18 @@
 [
  {
-  "id": "mxjfldruyd8ao",
-  "path": "/api/scan-now",
-  "body": {},
-  "at": 1797020476516
- },
- {
-  "id": "mxjflf3xqgws0",
-  "path": "/api/scan-now",
-  "body": {},
-  "at": 1797020478212
+  "id": "mxjfp849eiwn9",
+  "path": "/api/place",
+  "body": {
+   "id": "B1|20261212|Waregem|Standard|G:AWAY Total Corners 5.5::Under 5.5",
+   "home": "Waregem",
+   "away": "Standard",
+   "kickoff": "2026-12-12T19:45:00Z",
+   "p": 0.7244149962961568,
+   "odds": "1.5",
+   "stake": "50",
+   "paper": true,
+   "rank": 1
+  },
+  "at": 1797020655792
  }
 ]
