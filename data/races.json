@@ -8,7 +8,7 @@
    "dist": "1100m",
    "time": "12:25pm",
    "jump": "2026-12-12T12:25:00+13:00",
-   "cond": "Quaddie",
+   "cond": "",
    "info": "$65,000 NZD • 2YO SW+P • True | 8mm Rain Last 24 Hours | 16mm Rain Last 7 Days | 4mm Irrigation Applied Last 24 Hours",
    "url": "https://www.betcha.co.nz/racing/te-rapa/f5c6395d-8610-4fa5-802e-029d39165597",
    "tips": [
@@ -563,26 +563,10 @@
       "Betcha tipster's top pick",
       "unraced, judged on trials and the betting"
      ]
-    },
-    {
-     "kind": "Place",
-     "horses": [
-      3
-     ],
-     "names": [
-      "Rising Legacy"
-     ],
-     "odds": 2.05,
-     "chance": 0.231833333333332,
-     "stake": 10,
-     "why": [
-      "23% chance to run top 3 by my numbers",
-      "unraced, judged on trials and the betting"
-     ]
     }
    ],
    "places": 3,
-   "updated": "2026-12-11T16:24:05.9339854+13:00"
+   "updated": "2026-12-11T16:26:23.4295898+13:00"
   },
   {
    "no": 2,
@@ -590,7 +574,7 @@
    "dist": "1200m",
    "time": "1:00pm",
    "jump": "2026-12-12T13:00:00+13:00",
-   "cond": "Quaddie",
+   "cond": "",
    "info": "$30,000 NZD • MDN 3YO • True | 8mm Rain Last 24 Hours | 16mm Rain Last 7 Days | 4mm Irrigation Applied Last 24 Hours",
    "url": "https://www.betcha.co.nz/racing/te-rapa/e9dd94c2-c5c2-4c31-9da1-fdd11cc8d9bb",
    "tips": [
@@ -1703,7 +1687,7 @@
     }
    ],
    "places": 3,
-   "updated": "2026-12-11T16:24:05.9339854+13:00"
+   "updated": "2026-12-11T16:26:23.4295898+13:00"
   },
   {
    "no": 3,
@@ -1711,7 +1695,7 @@
    "dist": "1200m",
    "time": "1:35pm",
    "jump": "2026-12-12T13:35:00+13:00",
-   "cond": "Quaddie",
+   "cond": "",
    "info": "$65,000 NZD • Rating 75 Benchmark* • True | 8mm Rain Last 24 Hours | 16mm Rain Last 7 Days | 4mm Irrigation Applied Last 24 Hours",
    "url": "https://www.betcha.co.nz/racing/te-rapa/35cb435f-8341-4f80-b32c-287ff2753123",
    "tips": [
@@ -2686,24 +2670,6 @@
      ]
     },
     {
-     "kind": "Place",
-     "horses": [
-      7
-     ],
-     "names": [
-      "Kia Kaha"
-     ],
-     "odds": 2.45,
-     "chance": 0.30099999999999616,
-     "stake": 10,
-     "why": [
-      "30% chance to run top 3 by my numbers",
-      "first run back from a spell",
-      "has won at this track (1 from 3)",
-      "won over this distance (2 from 4)"
-     ]
-    },
-    {
      "kind": "Quinella box",
      "horses": [
       6,
@@ -2727,7 +2693,7 @@
     }
    ],
    "places": 3,
-   "updated": "2026-12-11T16:24:05.9339854+13:00"
+   "updated": "2026-12-11T16:26:23.4295898+13:00"
   },
   {
    "no": 4,
@@ -2735,7 +2701,7 @@
    "dist": "2200m",
    "time": "2:09pm",
    "jump": "2026-12-12T14:09:00+13:00",
-   "cond": "Quaddie",
+   "cond": "",
    "info": "$70,000 NZD • Rating 65 Benchmark* • True | 8mm Rain Last 24 Hours | 16mm Rain Last 7 Days | 4mm Irrigation Applied Last 24 Hours",
    "url": "https://www.betcha.co.nz/racing/te-rapa/40c76190-1a53-4650-b948-0c279c7d76c6",
    "tips": [
@@ -4428,7 +4394,7 @@
     }
    ],
    "places": 3,
-   "updated": "2026-12-11T16:24:05.9339854+13:00"
+   "updated": "2026-12-11T16:26:23.4295898+13:00"
   },
   {
    "no": 5,
@@ -4436,7 +4402,7 @@
    "dist": "1400m",
    "time": "2:52pm",
    "jump": "2026-12-12T14:52:00+13:00",
-   "cond": "Quaddie",
+   "cond": "",
    "info": "$65,000 NZD • Rating 65 Benchmark* • True | 8mm Rain Last 24 Hours | 16mm Rain Last 7 Days | 4mm Irrigation Applied Last 24 Hours",
    "url": "https://www.betcha.co.nz/racing/te-rapa/b3bdb5f4-cebb-4033-a35b-f930ba18d08e",
    "tips": [
@@ -6318,30 +6284,10 @@
       "Betcha favourite at $3.70",
       "jockey Michael McNab in form: 16 wins from last 50 rides"
      ]
-    },
-    {
-     "kind": "Place",
-     "horses": [
-      2
-     ],
-     "names": [
-      "Magic Carpet"
-     ],
-     "odds": 2.35,
-     "chance": 0.3456666666666579,
-     "stake": 10,
-     "why": [
-      "35% chance to run top 3 by my numbers",
-      "money coming: firmed from $8.00 to $7.00",
-      "ran 3rd last start",
-      "has won at this track (1 from 4)",
-      "won over this distance (1 from 3)",
-      "Betcha tipster has it 3rd"
-     ]
     }
    ],
    "places": 3,
-   "updated": "2026-12-11T16:24:05.9339854+13:00"
+   "updated": "2026-12-11T16:26:23.4295898+13:00"
   },
   {
    "no": 6,
@@ -6349,7 +6295,7 @@
    "dist": "1600m",
    "time": "3:28pm",
    "jump": "2026-12-12T15:28:00+13:00",
-   "cond": "Quaddie",
+   "cond": "",
    "info": "$175,000 NZD • WFA F\u0026M • True | 8mm Rain Last 24 Hours | 16mm Rain Last 7 Days | 4mm Irrigation Applied Last 24 Hours",
    "url": "https://www.betcha.co.nz/racing/te-rapa/c2694781-9d6d-42a2-aeb6-5db89b8e7761",
    "tips": [
@@ -7788,7 +7734,7 @@
     }
    ],
    "places": 3,
-   "updated": "2026-12-11T16:24:05.9339854+13:00"
+   "updated": "2026-12-11T16:26:23.4295898+13:00"
   },
   {
    "no": 7,
@@ -7796,7 +7742,7 @@
    "dist": "1400m",
    "time": "4:02pm",
    "jump": "2026-12-12T16:02:00+13:00",
-   "cond": "Quaddie",
+   "cond": "",
    "info": "$120,000 NZD • OPN HCP • True | 8mm Rain Last 24 Hours | 16mm Rain Last 7 Days | 4mm Irrigation Applied Last 24 Hours",
    "url": "https://www.betcha.co.nz/racing/te-rapa/d6492556-4929-4429-89be-c6962b58d99a",
    "tips": [
@@ -9122,7 +9068,7 @@
     }
    ],
    "places": 3,
-   "updated": "2026-12-11T16:24:05.9339854+13:00"
+   "updated": "2026-12-11T16:26:23.4295898+13:00"
   },
   {
    "no": 8,
@@ -9130,7 +9076,7 @@
    "dist": "2400m",
    "time": "4:37pm",
    "jump": "2026-12-12T16:37:00+13:00",
-   "cond": "Quaddie",
+   "cond": "",
    "info": "$130,000 NZD • OPN HCP • True | 8mm Rain Last 24 Hours | 16mm Rain Last 7 Days | 4mm Irrigation Applied Last 24 Hours",
    "url": "https://www.betcha.co.nz/racing/te-rapa/787f599e-07c1-47a0-aa9f-6eacfd3d0d6f",
    "tips": [
@@ -10722,29 +10668,10 @@
       "rated 88, above this field's average",
       "Betcha tipster has it 3rd"
      ]
-    },
-    {
-     "kind": "Place",
-     "horses": [
-      1
-     ],
-     "names": [
-      "The Odyssey"
-     ],
-     "odds": 3.1,
-     "chance": 0.3165333333333278,
-     "stake": 10,
-     "why": [
-      "32% chance to run top 3 by my numbers",
-      "ran 2nd last start",
-      "has won at this track (3 from 8)",
-      "rated 100, above this field's average",
-      "Betcha tipster's top pick"
-     ]
     }
    ],
    "places": 3,
-   "updated": "2026-12-11T16:24:05.9339854+13:00"
+   "updated": "2026-12-11T16:26:23.4295898+13:00"
   },
   {
    "no": 9,
@@ -10752,7 +10679,7 @@
    "dist": "1500m",
    "time": "5:13pm",
    "jump": "2026-12-12T17:13:00+13:00",
-   "cond": "Quaddie",
+   "cond": "",
    "info": "$65,000 NZD • Rating 75 Benchmark* • True | 8mm Rain Last 24 Hours | 16mm Rain Last 7 Days | 4mm Irrigation Applied Last 24 Hours",
    "url": "https://www.betcha.co.nz/racing/te-rapa/ba45fdd1-cf27-46e1-91ed-8699eec54ced",
    "tips": [
@@ -12575,12 +12502,12 @@
     }
    ],
    "places": 3,
-   "updated": "2026-12-11T16:24:05.9339854+13:00"
+   "updated": "2026-12-11T16:26:23.4295898+13:00"
   }
  ],
- "updated": "2026-12-11T16:24:05.9339854+13:00",
- "last_scan": "2026-12-11T16:24:05.9339854+13:00",
- "status": "Checked Betcha at 4:24pm",
+ "updated": "2026-12-11T16:26:23.4295898+13:00",
+ "last_scan": "2026-12-11T16:26:23.4295898+13:00",
+ "status": "Checked Betcha at 4:26pm",
  "stake": 10,
  "notify_min": 20,
  "sent": {},
