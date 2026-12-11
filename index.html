@@ -141,9 +141,9 @@ function today() {
   const up = D.races.filter((r) => !finished(r)), done = D.races.filter(finished);
   const stake = up.reduce((s, r) => s + (r.bets || []).reduce((a, b) => a + b.stake, 0), 0);
   return `<div class="card"><div class="row"><b style="font-size:16px">${esc(D.venue)} · ${new Date(D.date + 'T12:00:00').toLocaleDateString([], {weekday: 'long', day: 'numeric', month: 'long'})}</b>
-      <span class="mut small">${up.length} races to go · ${money(stake)} in bets</span>
+      <span class="mut small">${up.length} races to go · ${money(stake)} still to bet</span>
       ${LOCAL ? '<button class="ghost" id="scan" style="margin-left:auto">Check Betcha now</button>' : ''}</div>
-    <div class="mut small" style="margin-top:4px">Most likely bets in each race that pay $2–$100 · win, place and quinella box · $${D.stake || 10} each · checks Betcha every 5 min · notifies you ${D.notify_min || 10} min before each race, and again only if a better bet turns up.</div></div>
+    <div class="mut small" style="margin-top:4px">Most likely bets in each race that pay $2–$100 · win, place and quinella box · ${D.budget ? '$' + D.budget + ' budget, $' + D.per_race + ' a race split over its bets' : '$' + (D.stake || 10) + ' each'} · checks Betcha every 5 min · notifies you ${D.notify_min || 10} min before each race, and again only if a better bet turns up.</div></div>
     ${up.map(raceCard).join('') || '<div class="card mut">All races are finished for today.</div>'}
     ${done.length ? `<details class="card"><summary class="mut" style="cursor:pointer">Finished races (${done.length})</summary>${done.map(raceCard).join('')}</details>` : ''}`;
 }
