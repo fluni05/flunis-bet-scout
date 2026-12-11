@@ -1,7 +1,7 @@
 import { chromium } from 'playwright';
 const b = await chromium.launch();
 const p = await b.newPage({ locale: 'en-NZ', timezoneId: 'Pacific/Auckland' });
-for (const u of ['https://www.betcha.co.nz/sports/soccer/uk-ireland/premier-league']) {
+for (const u of ['https://www.tab.co.nz/sports/soccer/uk-ireland/premier-league', 'https://www.betcha.co.nz/sports/soccer/uk-ireland/premier-league']) {
   try {
     const r = await p.goto(u, { waitUntil: 'domcontentloaded', timeout: 45000 });
     await p.waitForTimeout(8000);
