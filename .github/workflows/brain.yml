@@ -20,17 +20,17 @@ jobs:
       - uses: actions/checkout@v4
         with:
           sparse-checkout: bin
-      - name: Scan, settle, pick and apply website changes
+      - uses: actions/cache@v4
+        with:
+          path: .fdcache
+          key: fd-${{ github.run_id }}
+          restore-keys: fd-
+      - name: Scan, settle, pick, apply website changes and publish
         run: ./bin/scout-cloud --brain
         env:
           GITHUB_TOKEN: ${{ github.token }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-      - name: Publish the website data
-        run: |
-          cd webout
-          git init -q -b web-state
-          git config user.name "Fluni's Bet Scout"
-          git config user.email "actions@users.noreply.github.com"
-          git add -A
-          git commit -qm "Website data"
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" web-state
+          FBS_CACHE: ${{ github.workspace }}/.fdcache
+          BRAIN_PUBLISH: |
+            [ -d .git ] || { git init -q -b web-state; git config user.name "Fluni's Bet Scout"; git config user.email "actions@users.noreply.github.com"; }
+            git add -A && git commit -qm "Website data" --allow-empty && git push -qf "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" web-state
