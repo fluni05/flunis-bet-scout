@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0f14">
+<title>Fluni's Race Scout</title>
+<style>
+:root{--bg:#0b0f14;--card:#121821;--line:#1f2833;--text:#e6edf3;--mute:#8b98a5;--green:#2ecc71;--gold:#f5c542;--blue:#4aa3ff;--red:#ff6b6b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;padding:env(safe-area-inset-top) 0 40px}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 14px;z-index:5;display:flex;align-items:center;gap:10px}
+header h1{font-size:18px;margin:0;flex:1}
+header .sub{color:var(--mute);font-size:12px}
+button{background:#1d2733;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:7px 11px;font:inherit;font-size:13px}
+main{max-width:760px;margin:0 auto;padding:10px}
+.race{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:10px 0;overflow:hidden}
+.race.done{opacity:.45}
+.rh{padding:12px 14px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.rn{font-weight:700;font-size:17px}
+.rt{color:var(--gold);font-weight:600}
+.cd{color:var(--mute);font-size:12px;margin-left:auto}
+.rname{width:100%;color:var(--mute);font-size:12px}
+.bet{border-top:1px solid var(--line);padding:10px 14px}
+.bt{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.kind{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;padding:2px 7px;border-radius:5px}
+.k-Win{background:#123d26;color:var(--green)}.k-Place{background:#10304d;color:var(--blue)}.k-Quinella{background:#3d3412;color:var(--gold)}
+.hn{font-weight:600}
+.meta{color:var(--mute);font-size:13px;margin-top:3px}
+.why{color:#b8c4cf;font-size:13px;margin:5px 0 0 0;padding-left:16px}
+.why li{margin:2px 0}
+details{border-top:1px solid var(--line)}
+summary{padding:9px 14px;color:var(--mute);font-size:13px;cursor:pointer}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:6px 8px;text-align:right;border-top:1px solid var(--line);white-space:nowrap}
+th{color:var(--mute);font-weight:500}
+td.l,th.l{text-align:left;white-space:normal}
+tr.pick td{background:#16212c}
+.bar{height:5px;background:#1d2733;border-radius:3px;overflow:hidden;margin-top:3px}.bar i{display:block;height:100%;background:var(--green)}
+.empty{color:var(--mute);text-align:center;padding:40px 10px}
+.note{color:var(--mute);font-size:12px;text-align:center;margin:16px 8px}
+.skip{padding:10px 14px;border-top:1px solid var(--line);color:var(--mute);font-size:13px}
+</style>
+</head>
+<body>
+<header>
+  <div style="flex:1">
+    <h1>🏇 <span id="venue">Race day</span></h1>
+    <div class="sub" id="status">Loading…</div>
+  </div>
+  <button id="back" style="display:none" onclick="location.href='/'">← App</button>
+  <button id="scan" style="display:none" onclick="scanNow()">Check Betcha now</button>
+</header>
+<main id="main"><div class="empty">Loading…</div></main>
+<div class="note">Checks Betcha every 5 min from your PC. Chances are Betcha's prices adjusted by form, track, jockey and the betting. Quinella returns are estimates (tote).</div>
+<script>
+const LOCAL = /^(127\.0\.0\.1|localhost)$/.test(location.hostname);
+const REPO = 'fluni05/flunis-bet-scout';
+let DATA = null;
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const pct = (p) => Math.round((p || 0) * 100) + '%';
+const money = (v) => '$' + (Math.round(v * 100) / 100).toFixed(v >= 100 ? 0 : 2);
+
+async function load() {
+  try {
+    let d;
+    if (LOCAL) d = await (await fetch('/api/races', {cache: 'no-store'})).json();
+    else {
+      try {
+        const r = await fetch(`https://api.github.com/repos/${REPO}/contents/data/races.json?ref=main&t=${Date.now()}`, {headers: {Accept: 'application/vnd.github.raw+json'}, cache: 'no-store'});
+        if (!r.ok) throw 0;
+        d = await r.json();
+      } catch (e) {
+        d = await (await fetch(`https://raw.githubusercontent.com/${REPO}/main/data/races.json?t=${Date.now()}`, {cache: 'no-store'})).json();
+      }
+    }
+    DATA = d;
+    render();
+  } catch (e) {
+    $('status').textContent = "Couldn't load the race data - retrying";
+  }
+}
+
+function ago(t) {
+  const s = (Date.now() - new Date(t)) / 1000;
+  if (!t || t.startsWith('0001')) return 'never';
+  if (s < 90) return 'just now';
+  if (s < 3600) return Math.round(s / 60) + ' min ago';
+  return new Date(t).toLocaleTimeString([], {hour: 'numeric', minute: '2-digit'});
+}
+function countdown(t) {
+  const m = Math.round((new Date(t) - Date.now()) / 60000);
+  if (m < -1) return 'finished';
+  if (m <= 0) return 'jumping now';
+  if (m < 60) return 'in ' + m + ' min';
+  return 'in ' + Math.floor(m / 60) + 'h ' + (m % 60) + 'm';
+}
+
+function betHTML(b, r) {
+  const k = b.kind.split(' ')[0];
+  let head, meta;
+  if (b.kind === 'Quinella box') {
+    head = `<span class="hn">${b.horses.join(' - ')}</span> <span style="color:var(--mute)">${b.names.map(esc).join(', ')}</span>`;
+    meta = `${money(b.stake)} (3 × ${money(b.stake / 3)}) · ${pct(b.chance)} chance · est. ${money(b.odds * b.stake)}–${money(b.odds_hi * b.stake)} back`;
+  } else {
+    head = `<span class="hn">#${b.horses[0]} ${esc(b.names[0])}</span> @ <b>$${b.odds.toFixed(2)}</b>`;
+    meta = `${money(b.stake)} · ${pct(b.chance)} chance · ${money(b.odds * b.stake)} back if it ${b.kind === 'Win' ? 'wins' : 'runs top 3'}`;
+  }
+  return `<div class="bet"><div class="bt"><span class="kind k-${k}">${esc(b.kind)}</span>${head}</div>
+    <div class="meta">${meta}</div><div class="bar"><i style="width:${Math.min(100, b.chance * 100)}%"></i></div>
+    ${b.why && b.why.length ? `<ul class="why">${b.why.slice(0, 4).map((w) => `<li>${esc(w)}</li>`).join('')}</ul>` : ''}</div>`;
+}
+
+function runnersHTML(r) {
+  const picks = new Set((r.bets || []).flatMap((b) => b.horses));
+  const rows = (r.runners || []).filter((x) => !x.scratched).sort((a, b) => b.p - a.p).map((x) => `
+    <tr class="${picks.has(x.no) ? 'pick' : ''}"><td class="l"><b>${x.no}.</b> ${esc(x.name)} <span style="color:var(--mute)">(${x.barrier})</span><br>
+      <span style="color:var(--mute);font-size:12px">${esc(x.jockey)} · ${esc(x.form || '-')} · ${x.weight}kg</span></td>
+      <td>$${x.win.toFixed(2)}${x.open && Math.abs(x.open - x.win) > .01 ? `<br><span style="color:${x.win < x.open ? 'var(--green)' : 'var(--red)'};font-size:11px">from ${x.open.toFixed(2)}</span>` : ''}</td>
+      <td>${x.place ? '$' + x.place.toFixed(2) : '-'}</td><td>${pct(x.p)}</td><td>${r.places ? pct(x.p_place) : '-'}</td></tr>`).join('');
+  const scr = (r.runners || []).filter((x) => x.scratched).map((x) => x.no + '. ' + esc(x.name)).join(', ');
+  return `<details><summary>All runners (${(r.runners || []).filter((x) => !x.scratched).length})</summary>
+    <table><tr><th class="l">Horse</th><th>Win</th><th>Place</th><th>Win %</th><th>Top 3</th></tr>${rows}</table>
+    ${scr ? `<div class="skip">Scratched: ${scr}</div>` : ''}</details>`;
+}
+
+function render() {
+  const d = DATA;
+  if (!d || !d.races || !d.races.length) {
+    $('main').innerHTML = `<div class="empty">No races read yet. ${d && d.status ? esc(d.status) : 'It starts checking Betcha at 8am on race day.'}</div>`;
+    $('status').textContent = d && d.status ? d.status : '';
+    return;
+  }
+  $('venue').textContent = d.venue + ' · ' + new Date(d.date + 'T12:00:00').toLocaleDateString([], {weekday: 'short', day: 'numeric', month: 'short'});
+  $('status').textContent = 'Betcha checked ' + ago(d.last_scan) + ' · $' + (d.stake || 10) + ' per bet';
+  const now = Date.now();
+  const races = [...d.races].sort((a, b) => (new Date(a.jump) < now - 120000) - (new Date(b.jump) < now - 120000) || a.no - b.no);
+  $('main').innerHTML = races.map((r) => {
+    const done = new Date(r.jump) < now - 120000;
+    const total = (r.bets || []).reduce((s, b) => s + b.stake, 0);
+    return `<div class="race ${done ? 'done' : ''}"><div class="rh"><span class="rn">R${r.no}</span><span class="rt">${esc(r.time)}</span>
+      <span style="color:var(--mute);font-size:13px">${esc(r.dist)} · ${esc(r.cond)}</span><span class="cd">${countdown(r.jump)}</span>
+      <div class="rname">${esc(r.name)}${total ? ` · ${(r.bets || []).length} bets, ${money(total)} total` : ''} · read ${ago(r.updated)}</div></div>
+      ${(r.bets || []).map((b) => betHTML(b, r)).join('') || '<div class="skip">Nothing worth betting between $2 and $100 here. Skip it.</div>'}
+      ${runnersHTML(r)}</div>`;
+  }).join('');
+}
+
+async function scanNow() {
+  $('scan').textContent = 'Checking…';
+  await fetch('/api/races/scan', {method: 'POST'});
+  setTimeout(() => { $('scan').textContent = 'Check Betcha now'; load(); }, 90000);
+}
+if (LOCAL) { $('scan').style.display = ''; $('back').style.display = ''; }
+load();
+setInterval(load, LOCAL ? 30000 : 90000);
+setInterval(() => DATA && render(), 30000);
+</script>
+</body>
+</html>
