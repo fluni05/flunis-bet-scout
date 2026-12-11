@@ -75,22 +75,6 @@
     "rank": 1
   },
   {
-    "id": "SC1|20261212|Inverness C|Queens Park|G:Over/Under HOME Total Goals 2.5::Under 2.5",
-    "div": "SC1",
-    "home": "Inverness C",
-    "away": "Queens Park",
-    "kickoff": "2026-12-12T15:00:00Z",
-    "odds": 1.53,
-    "stake": 25,
-    "p": 0.724035121833129,
-    "placed": "12/12/26 09:07",
-    "market": "G:Over/Under HOME Total Goals 2.5::Under 2.5",
-    "label": "Over/Under Inverness C Total Goals 2.5: Under 2.5",
-    "group": "Goals",
-    "units": 1,
-    "rank": 2
-  },
-  {
     "id": "SP1|20261212|Malaga|Barcelona|BTTS_Y",
     "div": "SP1",
     "home": "Malaga",
