@@ -105,7 +105,7 @@ function countdown(r) {
   return 'Starts in ' + Math.floor(m / 60) + 'h ' + (m % 60) + 'm';
 }
 function sendTime(r) {
-  const t = new Date(new Date(r.jump) - (D.notify_min || 20) * 60000);
+  const t = new Date(new Date(r.jump) - (D.notify_min || 10) * 60000);
   return t.toLocaleTimeString([], {hour: 'numeric', minute: '2-digit'});
 }
 
@@ -143,7 +143,7 @@ function today() {
   return `<div class="card"><div class="row"><b style="font-size:16px">${esc(D.venue)} · ${new Date(D.date + 'T12:00:00').toLocaleDateString([], {weekday: 'long', day: 'numeric', month: 'long'})}</b>
       <span class="mut small">${up.length} races to go · ${money(stake)} in bets</span>
       ${LOCAL ? '<button class="ghost" id="scan" style="margin-left:auto">Check Betcha now</button>' : ''}</div>
-    <div class="mut small" style="margin-top:4px">Most likely bets in each race that pay $2–$100 · win, place and quinella box · $${D.stake || 10} each · checks Betcha every 5 min · notifies you ${D.notify_min || 20} min before each race, and again only if a better bet turns up.</div></div>
+    <div class="mut small" style="margin-top:4px">Most likely bets in each race that pay $2–$100 · win, place and quinella box · $${D.stake || 10} each · checks Betcha every 5 min · notifies you ${D.notify_min || 10} min before each race, and again only if a better bet turns up.</div></div>
     ${up.map(raceCard).join('') || '<div class="card mut">All races are finished for today.</div>'}
     ${done.length ? `<details class="card"><summary class="mut" style="cursor:pointer">Finished races (${done.length})</summary>${done.map(raceCard).join('')}</details>` : ''}`;
 }
@@ -154,11 +154,12 @@ function races() {
     const top = (r.runners || []).filter((x) => !x.scratched).sort((a, b) => b.p - a.p)[0];
     return `<tr class="click ${finished(r) ? 'done' : ''}" data-race="${r.no}"><td><b>R${r.no}</b></td><td class="n">${esc(r.time)}</td><td>${esc(r.name)}<div class="mut small">${esc(r.dist)} · ${esc(r.cond)}</div></td>
       <td class="hide-sm">${fav ? `#${fav.no} ${esc(fav.name)} <span class="mut">$${n2(fav.win)}</span>` : ''}</td>
-      <td>${top ? `#${top.no} ${esc(top.name)}` : ''}<div class="small"><b>${top ? pct(top.p) : ''}</b>${bar(top && top.p)}</div></td><td class="n">${(r.bets || []).length}</td></tr>
-      ${openRace === r.no ? `<tr><td colspan="6" style="padding:0">${detail(r)}</td></tr>` : ''}`;
+      <td class="hide-sm">${top ? `#${top.no} ${esc(top.name)}` : ''}<div class="small"><b>${top ? pct(top.p) : ''}</b>${bar(top && top.p)}</div></td><td class="n">${(r.bets || []).length}</td></tr>`;
   }).join('');
+  const open = D.races.find((r) => r.no === openRace);
+  if (open) return `<div class="card"><div class="row"><button class="ghost" id="back">← All races</button><b style="font-size:16px">R${open.no} · ${esc(open.time)}</b><span class="mut small">${esc(open.name)} · ${esc(open.dist)} · ${esc(open.cond)} · ${countdown(open)}</span></div>${detail(open)}</div>`;
   return `<div class="card"><div class="row"><b>All races</b><span class="mut small">Tap a race for the full field, form and each horse's chance</span></div>
-    <div class="scroll"><table style="margin-top:8px"><tr><th>Race</th><th class="n">Time</th><th>Name</th><th class="hide-sm">Favourite</th><th>Most likely winner</th><th class="n">Bets</th></tr>${rows}</table></div></div>`;
+    <div class="scroll"><table style="margin-top:8px"><tr><th>Race</th><th class="n">Time</th><th>Name</th><th class="hide-sm">Favourite</th><th class="hide-sm">Most likely winner</th><th class="n">Bets</th></tr>${rows}</table></div></div>`;
 }
 
 function detail(r) {
@@ -172,13 +173,13 @@ function detail(r) {
     return `<tr class="click ${picks.has(x.no) ? 'mine' : ''}" data-runner="${r.no}-${x.no}"><td><b>${x.no}.</b> ${esc(x.name)} <span class="mut">(${x.barrier})</span>${picks.has(x.no) ? ' <span class="tag t-Win">pick</span>' : ''}
         <div class="mut small">${esc(x.jockey)} · ${x.weight}kg · form ${esc(x.form || '-')}</div></td>
       <td class="n">$${n2(x.win)}${firm}</td><td class="n hide-sm">${x.place ? '$' + n2(x.place) : '-'}</td>
-      <td class="n"><b>${pct(x.p)}</b>${bar(x.p)}</td><td class="n">${r.places ? pct(x.p_place) : '-'}</td></tr>
+      <td class="n"><b>${pct(x.p)}</b><span class="hide-sm">${bar(x.p)}</span></td><td class="n">${r.places ? pct(x.p_place) : '-'}</td></tr>
       ${openRunner === r.no + '-' + x.no ? `<tr><td colspan="5"><div class="mut small" style="margin-bottom:6px">Trainer ${esc(x.trainer)} · rating ${x.rating} · career ${x.overall.N}: ${x.overall.W}-${x.overall.S}-${x.overall.T}${x.jock_n ? ` · jockey ${x.jock_w} wins from last ${x.jock_n}` : ''}</div>
         <div>${['Track', 'Distance', 'Trk/Dst', 'Good', 'Soft', 'Heavy', '1st Up', '2nd Up', '3rd Up'].map(s).join('')}</div>
         ${x.comment ? `<div style="margin-top:6px">${esc(x.comment)}</div>` : ''}
         ${x.why && x.why.length ? `<ul class="pros">${x.why.map((w) => `<li>${esc(w)}</li>`).join('')}</ul>` : ''}</td></tr>` : ''}`;
   }).join('');
-  return `<div style="padding:10px 4px"><div class="row" style="margin-bottom:6px"><b>R${r.no} field</b><span class="mut small">Sorted by chance to win · tap a horse for form and stats · green = in my bets</span>
+  return `<div style="padding:10px 4px"><div class="row" style="margin-bottom:6px"><span class="mut small">Sorted by chance to win · tap a horse for form and stats · green = in my bets</span>
       ${r.url ? `<a class="ghost" style="margin-left:auto" href="${esc(r.url)}" target="_blank" rel="noopener">To Betcha ↗</a>` : ''}</div>
     <div class="scroll"><table><tr><th>Horse</th><th class="n">Win</th><th class="n hide-sm">Place</th><th class="n">Win chance</th><th class="n">Top 3</th></tr>${rows}</table></div>
     ${scr.length ? `<div class="mut small" style="margin-top:6px">Scratched: ${scr.map((x) => x.no + '. ' + esc(x.name)).join(', ')}</div>` : ''}</div>`;
@@ -193,7 +194,7 @@ function how() {
       <li><b>Place:</b> the horse most likely to run top 3 that pays $2 or more, only if it has at least a 35% chance.</li>
       <li><b>Quinella box:</b> the 3 most likely winners (any two of them 1st and 2nd), only if a hit can't pay back less than your stake.</li>
       <li>Rechecks Betcha every 5 minutes from your PC and skips races that have started.</li>
-      <li>Notifies once per race ${D ? D.notify_min || 20 : 20} min before the jump, and again only if a clearly better bet turns up (at least 5% more likely).</li>
+      <li>Notifies once per race ${D ? D.notify_min || 10 : 20} min before the jump, and again only if a clearly better bet turns up (at least 5% more likely).</li>
     </ul>
     <ul class="cons"><li>Even the best pick in a race usually wins less than 1 time in 3. Quinella returns are estimates because the tote pays what the pool pays.</li></ul></div>`;
 }
@@ -206,13 +207,14 @@ function render() {
   $('view').innerHTML = view === 'races' ? races() : view === 'how' ? how() : today();
 }
 
-document.querySelectorAll('nav button').forEach((b) => b.onclick = () => { view = b.dataset.v; try { localStorage.setItem('rs_view', view); } catch (e) {} render(); scrollTo(0, 0); });
+document.querySelectorAll('nav button').forEach((b) => b.onclick = () => { view = b.dataset.v; openRace = null; try { localStorage.setItem('rs_view', view); } catch (e) {} render(); scrollTo(0, 0); });
 $('view').addEventListener('click', async (e) => {
   const run = e.target.closest('[data-runner]'), race = e.target.closest('[data-race]');
+  if (e.target.id === 'back') { openRace = null; openRunner = null; render(); scrollTo(0, 0); return; }
   if (e.target.id === 'scan') { e.target.textContent = 'Checking… (about a minute)'; e.target.disabled = true; await fetch('/api/races/scan', {method: 'POST'}); setTimeout(load, 75000); return; }
   if (e.target.closest('a')) return;
   if (run) { openRunner = openRunner === run.dataset.runner ? null : run.dataset.runner; render(); return; }
-  if (race) { const n = +race.dataset.race; if (view !== 'races') { view = 'races'; openRace = n; } else openRace = openRace === n ? null : n; render(); }
+  if (race) { const n = +race.dataset.race; view = 'races'; openRace = n; openRunner = null; render(); scrollTo(0, 0); }
 });
 load();
 setInterval(load, LOCAL ? 30000 : 60000);
