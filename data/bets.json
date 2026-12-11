@@ -89,5 +89,22 @@
     "group": "Goals",
     "units": 1,
     "rank": 2
+  },
+  {
+    "id": "SP1|20261212|Malaga|Barcelona|BTTS_Y",
+    "div": "SP1",
+    "home": "Malaga",
+    "away": "Barcelona",
+    "kickoff": "2026-12-12T17:30:00Z",
+    "odds": 1.85,
+    "stake": 13,
+    "p": 0.7202453478642934,
+    "placed": "12/12/26 09:08",
+    "paper": true,
+    "market": "BTTS_Y",
+    "label": "BTTS Yes",
+    "group": "BTTS",
+    "units": 0.52,
+    "rank": 3
   }
 ]
