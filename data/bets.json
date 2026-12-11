@@ -56,5 +56,22 @@
     "label": "Over/Under Total Goals First Half 1.5: Under 1.5",
     "group": "Goals",
     "units": 0.52
+  },
+  {
+    "id": "B1|20261212|Waregem|Standard|G:AWAY Total Corners 5.5::Under 5.5",
+    "div": "B1",
+    "home": "Waregem",
+    "away": "Standard",
+    "kickoff": "2026-12-12T19:45:00Z",
+    "odds": 1.5,
+    "stake": 50,
+    "p": 0.7244178834081417,
+    "placed": "12/12/26 09:07",
+    "paper": true,
+    "market": "G:AWAY Total Corners 5.5::Under 5.5",
+    "label": "Standard Total Corners 5.5: Under 5.5",
+    "group": "Corners",
+    "units": 2,
+    "rank": 1
   }
 ]
