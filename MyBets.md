@@ -1,14 +1,16 @@
 # Fluni's Bet Scout - My bets
 
-_Updated Sat 12 Dec 9:07am NZ_
+_Updated Sat 12 Dec 9:08am NZ_
 
 ## Real bets
 
 **Record** 0–0 · **Strike** – · **Profit** +$0.00 · **ROI** –
 
-**Fund** $500 · **Available** $500 · **Pending** $0 · **1u** $25
+**Fund** $500 · **Available** $475 · **Pending** $25 · **1u** $25
 
-_No bets yet._
+| # | Bet | Match | Odds | Stake | Result |
+|---|---|---|---|---|---|
+| #1 | Over/Under Inverness C Total Goals 2.5: Under 2.5 | Inverness C v Queens Park<br>Sun 13 Dec 4:00am | 1.53 | $25 | ⏳ Pending |
 
 ## Paper bets
 
