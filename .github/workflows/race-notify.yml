@@ -1,0 +1,31 @@
+name: Race day notifications (backup)
+on:
+  workflow_dispatch:
+    inputs:
+      first: {description: "first race", default: "1"}
+      last: {description: "last race", default: "9"}
+      stop: {description: "stop at (NZ, HH:MM)", default: "17:30"}
+      start: {description: "start at (NZ, HH:MM)", default: "11:50"}
+      chain_first: {description: "race the follow-up run starts from (0 = none)", default: "0"}
+      dry: {description: "1 = only print the messages", default: "0"}
+permissions:
+  actions: write
+  contents: read
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: tools}
+      - name: Wait until start
+        run: |
+          now=$(TZ=Pacific/Auckland date +%s); start=$(TZ=Pacific/Auckland date -d "2026-12-12 ${{ inputs.start }}" +%s)
+          [ $start -gt $now ] && sleep $((start-now)) || true
+      - name: Send race notifications
+        env: {FIRST: "${{ inputs.first }}", LAST: "${{ inputs.last }}", STOP: "${{ inputs.stop }}", DRY: "${{ inputs.dry }}"}
+        run: python3 tools/race_notify.py
+      - name: Start the follow-up run for the later races
+        if: ${{ inputs.chain_first != '0' && inputs.dry != '1' }}
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: gh workflow run race-notify.yml -R ${{ github.repository }} -f first=${{ inputs.chain_first }} -f last=9 -f start=00:00 -f stop=17:30 -f chain_first=0
