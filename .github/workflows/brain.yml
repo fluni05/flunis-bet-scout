@@ -1,0 +1,36 @@
+name: Brain
+# Runs the website without the PC: started by the website's Cloudflare worker every 10 minutes
+# and straight after anything is done on the website.
+on:
+  repository_dispatch:
+    types: [brain]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: brain
+  cancel-in-progress: false
+jobs:
+  brain:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TZ: Pacific/Auckland
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: bin
+      - name: Scan, settle, pick and apply website changes
+        run: ./bin/scout-cloud --brain
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      - name: Publish the website data
+        run: |
+          cd webout
+          git init -q -b web-state
+          git config user.name "Fluni's Bet Scout"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git commit -qm "Website data"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" web-state

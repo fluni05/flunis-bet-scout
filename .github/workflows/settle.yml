@@ -2,8 +2,6 @@ name: Settle bets
 # Checks ESPN for your games, settles each bet the moment it's decided (every minute while a game is on),
 # sends WON/LOST notifications to ntfy and updates MyBets.md.
 on:
-  schedule:
-    - cron: '*/5 * * * *'
   workflow_dispatch:
     inputs:
       test_notify:
