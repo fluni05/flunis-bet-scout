@@ -5,5 +5,6 @@
   "min_odds": 1.5,
   "max_odds": 1.9,
   "notify_hour": 18,
-  "window_hours": 24
+  "window_hours": 24,
+  "updated": "2026-12-11T20:43:02.513Z"
 }
