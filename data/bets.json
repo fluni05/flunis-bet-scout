@@ -136,5 +136,22 @@
     "units": 1.14,
     "paper": true,
     "rank": 1
+  },
+  {
+    "id": "T1|20261213|Rizespor|Buyuksehyr|BTTS_Y",
+    "div": "T1",
+    "home": "Rizespor",
+    "away": "Buyuksehyr",
+    "kickoff": "2026-12-13T13:00:00Z",
+    "odds": 1.5,
+    "stake": 25,
+    "p": 0.6217852715581339,
+    "placed": "13/12/26 10:29",
+    "market": "BTTS_Y",
+    "label": "",
+    "updated": "2026-12-12T21:29:57.160Z",
+    "units": 1.14,
+    "paper": true,
+    "rank": 2
   }
 ]
