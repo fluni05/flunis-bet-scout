@@ -130,12 +130,13 @@
     "stake": 25,
     "p": 0.6218481838105956,
     "placed": "13/12/26 10:29",
+    "paper": true,
     "market": "G:HOME Over/Under Total Cards 1.5::Over 1.5",
     "label": "Modena Over/Under Total Cards 1.5: Over 1.5",
-    "updated": "2026-12-12T21:29:50.449Z",
+    "group": "Cards",
     "units": 1.14,
-    "paper": true,
-    "rank": 1
+    "rank": 1,
+    "updated": "2026-12-12T21:29:50.449Z"
   },
   {
     "id": "T1|20261213|Rizespor|Buyuksehyr|BTTS_Y",
@@ -147,12 +148,13 @@
     "stake": 25,
     "p": 0.6217852715581339,
     "placed": "13/12/26 10:29",
-    "market": "BTTS_Y",
-    "label": "",
-    "updated": "2026-12-12T21:29:57.160Z",
-    "units": 1.14,
     "paper": true,
-    "rank": 2
+    "market": "BTTS_Y",
+    "label": "BTTS Yes",
+    "group": "BTTS",
+    "units": 1.14,
+    "rank": 2,
+    "updated": "2026-12-12T21:29:57.160Z"
   },
   {
     "id": "B1|20261213|Gent|St Truiden|G:Total Cards Over/Under 4.5::Under 4.5",
@@ -164,11 +166,12 @@
     "stake": 25,
     "p": 0.6217745333720012,
     "placed": "13/12/26 10:30",
+    "paper": true,
     "market": "G:Total Cards Over/Under 4.5::Under 4.5",
     "label": "Total Cards Over/Under 4.5: Under 4.5",
-    "updated": "2026-12-12T21:30:03.415Z",
+    "group": "Cards",
     "units": 1.14,
-    "paper": true,
-    "rank": 3
+    "rank": 3,
+    "updated": "2026-12-12T21:30:03.415Z"
   }
 ]
