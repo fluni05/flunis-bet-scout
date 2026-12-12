@@ -153,5 +153,22 @@
     "units": 1.14,
     "paper": true,
     "rank": 2
+  },
+  {
+    "id": "B1|20261213|Gent|St Truiden|G:Total Cards Over/Under 4.5::Under 4.5",
+    "div": "B1",
+    "home": "Gent",
+    "away": "St Truiden",
+    "kickoff": "2026-12-13T18:15:00Z",
+    "odds": 1.5,
+    "stake": 25,
+    "p": 0.6217745333720012,
+    "placed": "13/12/26 10:30",
+    "market": "G:Total Cards Over/Under 4.5::Under 4.5",
+    "label": "Total Cards Over/Under 4.5: Under 4.5",
+    "updated": "2026-12-12T21:30:03.415Z",
+    "units": 1.14,
+    "paper": true,
+    "rank": 3
   }
 ]
