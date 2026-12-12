@@ -67,13 +67,16 @@
     "stake": 50,
     "p": 0.7244178834081417,
     "placed": "12/12/26 09:07",
+    "result": "LOST",
+    "score": "3-2, 8 corners · decided live 77'",
+    "profit": -50,
     "paper": true,
     "market": "G:AWAY Total Corners 5.5::Under 5.5",
     "label": "Standard Total Corners 5.5: Under 5.5",
     "group": "Corners",
     "units": 2,
     "rank": 1,
-    "updated": "2026-12-11T20:37:10.04998216Z"
+    "updated": "2026-12-12T21:22:37.977156256Z"
   },
   {
     "id": "SP1|20261212|Malaga|Barcelona|BTTS_Y",
