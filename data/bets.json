@@ -119,5 +119,22 @@
     "units": 1,
     "rank": 2,
     "updated": "2026-12-12T16:48:00.640661627Z"
+  },
+  {
+    "id": "I2|20261213|Modena|Catanzaro|G:HOME Over/Under Total Cards 1.5::Over 1.5",
+    "div": "I2",
+    "home": "Modena",
+    "away": "Catanzaro",
+    "kickoff": "2026-12-13T18:30:00Z",
+    "odds": 1.5,
+    "stake": 25,
+    "p": 0.6218481838105956,
+    "placed": "13/12/26 10:29",
+    "market": "G:HOME Over/Under Total Cards 1.5::Over 1.5",
+    "label": "Modena Over/Under Total Cards 1.5: Over 1.5",
+    "updated": "2026-12-12T21:29:50.449Z",
+    "units": 1.14,
+    "paper": true,
+    "rank": 1
   }
 ]
