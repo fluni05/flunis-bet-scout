@@ -200,5 +200,22 @@
     "rank": 1,
     "deleted": true,
     "updated": "2026-12-13T04:48:19.870Z"
+  },
+  {
+    "id": "T1|20261214|Gaziantep|Besiktas|G:First Half Double Chance::HOME or AWAY",
+    "div": "T1",
+    "home": "Gaziantep",
+    "away": "Besiktas",
+    "kickoff": "2026-12-14T17:00:00Z",
+    "odds": 1.5,
+    "stake": 25,
+    "p": 0.585333993809811,
+    "placed": "14/12/26 09:18",
+    "market": "G:First Half Double Chance::HOME or AWAY",
+    "label": "First Half Double Chance: Gaziantep or Besiktas",
+    "updated": "2026-12-13T20:18:20.516Z",
+    "units": 0.96,
+    "paper": true,
+    "rank": 1
   }
 ]
