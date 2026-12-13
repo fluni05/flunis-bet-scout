@@ -76,8 +76,8 @@
     "group": "Corners",
     "units": 2,
     "rank": 1,
-    "updated": "2026-12-13T19:13:23.268Z",
-    "deleted": true
+    "deleted": true,
+    "updated": "2026-12-13T19:13:23.268Z"
   },
   {
     "id": "SP1|20261212|Malaga|Barcelona|BTTS_Y",
@@ -98,8 +98,8 @@
     "group": "BTTS",
     "units": 0.52,
     "rank": 3,
-    "updated": "2026-12-13T19:13:17.388Z",
-    "deleted": true
+    "deleted": true,
+    "updated": "2026-12-13T19:13:17.388Z"
   },
   {
     "id": "SC1|20261212|Inverness C|Queens Park|G:Over/Under HOME Total Goals 2.5::Under 2.5",
@@ -120,8 +120,8 @@
     "group": "Goals",
     "units": 1,
     "rank": 2,
-    "updated": "2026-12-13T19:13:29.777Z",
-    "deleted": true
+    "deleted": true,
+    "updated": "2026-12-13T19:13:29.777Z"
   },
   {
     "id": "I2|20261213|Modena|Catanzaro|G:HOME Over/Under Total Cards 1.5::Over 1.5",
