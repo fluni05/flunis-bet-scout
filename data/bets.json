@@ -211,12 +211,13 @@
     "stake": 25,
     "p": 0.585333993809811,
     "placed": "14/12/26 09:18",
+    "paper": true,
     "market": "G:First Half Double Chance::HOME or AWAY",
     "label": "First Half Double Chance: Gaziantep or Besiktas",
-    "updated": "2026-12-13T20:18:20.516Z",
+    "group": "Halves",
     "units": 0.96,
-    "paper": true,
-    "rank": 1
+    "rank": 1,
+    "updated": "2026-12-13T20:18:20.516Z"
   },
   {
     "id": "I1|20261214|Atalanta|Genoa|G:Half Time Draw No Bet::HOME",
@@ -228,12 +229,13 @@
     "stake": 25,
     "p": 0.5845789166786873,
     "placed": "14/12/26 09:18",
+    "paper": true,
     "market": "G:Half Time Draw No Bet::HOME",
     "label": "Half Time Draw No Bet: Atalanta",
-    "updated": "2026-12-13T20:18:27.125Z",
+    "group": "Halves",
     "units": 0.96,
-    "paper": true,
-    "rank": 2
+    "rank": 2,
+    "updated": "2026-12-13T20:18:27.125Z"
   },
   {
     "id": "F2|20261214|Sochaux|Montpellier|G:HOME Total Corners 6.5::Under 6.5",
@@ -245,11 +247,12 @@
     "stake": 25,
     "p": 0.5838462539939895,
     "placed": "14/12/26 09:18",
+    "paper": true,
     "market": "G:HOME Total Corners 6.5::Under 6.5",
     "label": "Sochaux Total Corners 6.5: Under 6.5",
-    "updated": "2026-12-13T20:18:28.490Z",
+    "group": "Corners",
     "units": 0.96,
-    "paper": true,
-    "rank": 3
+    "rank": 3,
+    "updated": "2026-12-13T20:18:28.490Z"
   }
 ]
