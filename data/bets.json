@@ -217,5 +217,22 @@
     "units": 0.96,
     "paper": true,
     "rank": 1
+  },
+  {
+    "id": "I1|20261214|Atalanta|Genoa|G:Half Time Draw No Bet::HOME",
+    "div": "I1",
+    "home": "Atalanta",
+    "away": "Genoa",
+    "kickoff": "2026-12-14T17:30:00Z",
+    "odds": 1.5,
+    "stake": 25,
+    "p": 0.5845789166786873,
+    "placed": "14/12/26 09:18",
+    "market": "G:Half Time Draw No Bet::HOME",
+    "label": "Half Time Draw No Bet: Atalanta",
+    "updated": "2026-12-13T20:18:27.125Z",
+    "units": 0.96,
+    "paper": true,
+    "rank": 2
   }
 ]
