@@ -130,13 +130,16 @@
     "stake": 25,
     "p": 0.6218481838105956,
     "placed": "13/12/26 10:29",
+    "result": "WON",
+    "score": "1-0, 4 cards · decided live 39'",
+    "profit": 12.5,
     "paper": true,
     "market": "G:HOME Over/Under Total Cards 1.5::Over 1.5",
     "label": "Modena Over/Under Total Cards 1.5: Over 1.5",
     "group": "Cards",
     "units": 1.14,
     "rank": 1,
-    "updated": "2026-12-12T21:29:50.449Z"
+    "updated": "2026-12-13T19:11:31.448362583Z"
   },
   {
     "id": "T1|20261213|Rizespor|Buyuksehyr|BTTS_Y",
