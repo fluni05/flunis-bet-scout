@@ -172,13 +172,16 @@
     "stake": 25,
     "p": 0.6217745333720012,
     "placed": "13/12/26 10:30",
+    "result": "LOST",
+    "score": "2-2, 6 cards · decided live 90'+4'",
+    "profit": -25,
     "paper": true,
     "market": "G:Total Cards Over/Under 4.5::Under 4.5",
     "label": "Total Cards Over/Under 4.5: Under 4.5",
     "group": "Cards",
     "units": 1.14,
     "rank": 3,
-    "updated": "2026-12-12T21:30:03.415Z"
+    "updated": "2026-12-13T20:06:48.502741391Z"
   },
   {
     "id": "I2|20261213|Modena|Catanzaro|G:HOME Over/Under Total Cards 1.5::Over 1.5",
