@@ -234,5 +234,22 @@
     "units": 0.96,
     "paper": true,
     "rank": 2
+  },
+  {
+    "id": "F2|20261214|Sochaux|Montpellier|G:HOME Total Corners 6.5::Under 6.5",
+    "div": "F2",
+    "home": "Sochaux",
+    "away": "Montpellier",
+    "kickoff": "2026-12-14T19:45:00Z",
+    "odds": 1.5,
+    "stake": 25,
+    "p": 0.5838462539939895,
+    "placed": "14/12/26 09:18",
+    "market": "G:HOME Total Corners 6.5::Under 6.5",
+    "label": "Sochaux Total Corners 6.5: Under 6.5",
+    "updated": "2026-12-13T20:18:28.490Z",
+    "units": 0.96,
+    "paper": true,
+    "rank": 3
   }
 ]
