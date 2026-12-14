@@ -73,6 +73,9 @@
   .chips { display:flex; gap:6px; margin-bottom:10px; }
   .chips button { background:transparent; border:1px solid var(--line); color:var(--mut); border-radius:16px; padding:5px 12px; font-size:13px; cursor:pointer; }
   .chips button.on { border-color:var(--acc); color:var(--acc); }
+  .chips .chk { border:1px solid var(--line); color:var(--mut); border-radius:16px; padding:4px 10px; font-size:13px; cursor:pointer; display:flex; align-items:center; gap:4px; }
+  .chips .chk.on { border-color:var(--acc); color:var(--acc); }
+  .chips .chk input { margin:0; accent-color:var(--acc); }
   #toast { position:fixed; left:50%; bottom:24px; transform:translateX(-50%); background:#1d2a20; border:1px solid var(--acc); color:var(--text); border-radius:10px; padding:9px 16px; font-size:14px; z-index:30; opacity:0; transition:opacity .25s; pointer-events:none; }
   .auth { max-width:380px; margin:36px auto; }
   @media (max-width:600px) { .card td input:not([type=checkbox]) { width:130px; } }
@@ -366,6 +369,31 @@ const mlabel = k => MLABEL[k] || (k.startsWith('CO_') ? 'Over ' + k.slice(3) + '
 const edgeTxt = e => `<span style="color:${e>=0?'var(--acc)':'var(--bad)'}">${e>=0?'+':''}${Math.round(e*100)}%</span>`;
 // ---- the "Scan for locks" button: best bets in games still to start today (the cloud refreshes these every 10 minutes)
 let dayMode = '', scoutAt = 0;
+// ---- which sports to search (ticked on this phone; remembered)
+const SPORTS = ['Football', 'NBA', 'NFL', 'NHL'];
+const sportOf = (q) => { const d = (q.id || '').split('|')[0]; return ['NBA', 'NFL', 'NHL'].includes(d) ? d : 'Football'; };
+let sportsOn = (() => { try { const v = JSON.parse(localStorage.getItem('fbs_sports')); if (Array.isArray(v) && v.length) return v; } catch (e) {} return SPORTS.slice(); })();
+function setSport(sp, on) {
+  sportsOn = on ? [...new Set([...sportsOn, sp])] : sportsOn.filter((x) => x !== sp);
+  if (!sportsOn.length) sportsOn = [sp]; // at least one
+  try { localStorage.setItem('fbs_sports', JSON.stringify(sportsOn)); } catch (e) {}
+  lastSig = ''; render();
+}
+function sportChips() {
+  return `<div class="chips" style="flex-wrap:wrap;align-items:center"><span class="mut small" style="margin-right:2px">Search:</span>${SPORTS.map((sp) =>
+    `<label class="chk ${sportsOn.includes(sp) ? 'on' : ''}"><input type="checkbox" ${sportsOn.includes(sp) ? 'checked' : ''} onchange="setSport('${sp}', this.checked)"> ${sp}</label>`).join('')}</div>`;
+}
+// keep only the ticked sports and re-number: top 3 (one per game), then the rest
+function onlySports(r) {
+  if (!r || sportsOn.length === SPORTS.length) return r;
+  const all = [...r.picks, ...r.more].filter((q) => sportsOn.includes(sportOf(q)));
+  const used = new Set(), picks = [], more = [];
+  for (const q of all) {
+    if (picks.length < 3 && !used.has(q.fixture)) { used.add(q.fixture); picks.push({...q, rank: picks.length + 1}); } else more.push(q);
+  }
+  more.forEach((q, i) => q.rank = picks.length + i + 1);
+  return {...r, picks, more, message: picks.length ? r.message : 'No bets in your odds range for ' + sportsOn.join(', ') + ' right now - tick more sports or try the other day.'};
+}
 function fromNow(r) {
   const from = Math.max(Date.now(), scoutAt) + 5 * 60000; // too late to bet on games about to start
   const t = (q) => new Date(q.kickoff).getTime();
@@ -442,7 +470,7 @@ function tomorrowCard(r) {
     ${outlook(r.picks)}
     ${r.more && r.more.length ? `<div style="border-top:1px solid var(--line);margin-top:14px;padding-top:10px"><b>Next most likely</b>
       <table style="margin-top:6px"><tr><th>#</th><th>Bet</th><th>Match</th><th>Kick-off</th><th>Chance</th><th>Odds</th><th>Price edge</th><th></th></tr>
-      ${r.more.map((q, n) => `<tr><td class="mut"><b>#${q.rank || (r.picks.length + n + 1)}</b></td><td>${esc(q.label)}</td><td>${esc(q.home)} v ${esc(q.away)}</td><td class="mut">${esc(q.kickoff_local)}</td><td><b>${pct(q.p)}</b>${q.p_betcha ? ` <span class="mut small">${srcWord(q)} ${pct(q.p_betcha)}</span>` : ''}</td><td>${q.estimated?'est. ':''}${n2(q.price)}</td><td>${edgeTxt(q.edge)}</td>
+      ${r.more.slice(0, 12).map((q, n) => `<tr><td class="mut"><b>#${q.rank || (r.picks.length + n + 1)}</b></td><td>${esc(q.label)}</td><td>${esc(q.home)} v ${esc(q.away)}</td><td class="mut">${esc(q.kickoff_local)}</td><td><b>${pct(q.p)}</b>${q.p_betcha ? ` <span class="mut small">${srcWord(q)} ${pct(q.p_betcha)}</span>` : ''}</td><td>${q.estimated?'est. ':''}${n2(q.price)}</td><td>${edgeTxt(q.edge)}</td>
         <td><button class="ghost small" onclick="toggleMk(${reg(q)})">Bet</button></td></tr>
         ${openMk === q.id ? `<tr><td colspan="8">${betBox(q, q.price)}</td></tr>` : ''}`).join('')}</table></div>` : ''}
   </div>`;
@@ -568,7 +596,8 @@ function renderNow() {
         if (!dayMode) dayMode = S.upcoming && !(S.settings && S.settings.daily === 'tomorrow') ? 'today' : 'tomorrow';
         let h = S.upcoming ? `<div class="chips"><button class="${dayMode === 'today' ? 'on' : ''}" onclick="dayMode='today';render()">Today's games from now</button>
           <button class="${dayMode === 'tomorrow' ? 'on' : ''}" onclick="dayMode='tomorrow';render()">Tomorrow's games</button></div>` : '';
-        h += tomorrowCard(dayMode === 'today' && S.upcoming ? fromNow(S.upcoming) : S.tomorrow);
+        h += sportChips();
+        h += tomorrowCard(onlySports(dayMode === 'today' && S.upcoming ? fromNow(S.upcoming) : S.tomorrow));
     h += `<div class="small mut" style="margin-top:4px">Other games and their BTTS chances are under All fixtures.</div>`;
     v.innerHTML = h;
   } else if (view === 'fixtures') {
