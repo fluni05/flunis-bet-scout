@@ -280,7 +280,6 @@
     "group": "Corners",
     "units": 1,
     "rank": 1,
-    "deleted": false,
     "updated": "2026-12-14T08:15:37.084Z"
   },
   {
@@ -299,8 +298,7 @@
     "group": "Corners",
     "units": 1,
     "rank": 2,
-    "updated": "2026-12-14T08:15:41.095Z",
-    "deleted": false
+    "updated": "2026-12-14T08:15:41.095Z"
   },
   {
     "id": "G1|20261214|Kifisia|OFI Crete|G:Second Half Double Chance::AWAY or Draw",
