@@ -115,7 +115,7 @@ async function newSession(env, userId) {
   await run(env, 'INSERT INTO sessions (token_hash, user_id, expires) VALUES (?, ?, ?)', await sha(tok), userId, nowS() + SESSION_DAYS * 86400);
   return tok;
 }
-const userSettings = (u) => ({bankroll: 500, unit_pct: 5, email_daily: true, email_results: true, ...JSON.parse(u.settings || '{}')});
+const userSettings = (u) => ({bankroll: 500, unit_pct: 5, email_daily: true, email_results: true, picks_day: 'today', ...JSON.parse(u.settings || '{}')});
 const me = (u) => ({email: u.email, name: u.name, admin: !!u.admin});
 
 async function firstAccountCodeOK(env, code) {
@@ -136,7 +136,7 @@ async function importOldBets(env, userId) {
         userId, b.id, b.paper ? 1 : 0, JSON.stringify(b), b.result || null, b.kickoff || '', b.updated || iso());
     }
     const cfg = await getConfig(env);
-    const s = {bankroll: cfg.bankroll || 500, unit_pct: cfg.unit_pct || 5};
+    const s = {bankroll: cfg.bankroll || 500, unit_pct: cfg.unit_pct || 5, picks_day: 'tomorrow'};
     await run(env, 'UPDATE users SET settings = ? WHERE id = ?', JSON.stringify(s), userId);
     cfg.legacy_off = true; // the cloud stops settling the old bets file (they live here now)
     await putConfig(env, cfg);
@@ -258,6 +258,7 @@ async function action(env, u, a) {
     const num = (o, k, ok) => { const v = parseFloat(b[k]); if (!isNaN(v) && ok(v)) o[k] = v; };
     num(s, 'bankroll', (v) => v > 0 && v < 1e7); num(s, 'unit_pct', (v) => v > 0 && v <= 50);
     for (const k of ['email_daily', 'email_results']) if (typeof b[k] === 'boolean') s[k] = b[k];
+    if (b.picks_day === 'today' || b.picks_day === 'tomorrow') s.picks_day = b.picks_day;
     if (typeof b.name === 'string' && b.name.trim()) await run(env, 'UPDATE users SET name = ? WHERE id = ?', b.name.trim().slice(0, 40), u.id);
     await run(env, 'UPDATE users SET settings = ? WHERE id = ?', JSON.stringify(s), u.id);
     u.settings = JSON.stringify(s);
@@ -337,7 +338,8 @@ async function brain(env, req, path) {
     await putConfig(env, cfg);
     let n = 0;
     for (const u of await all(env, 'SELECT * FROM users WHERE verified = 1')) {
-      if (userSettings(u).email_daily && await sendEmail(env, u.email, b.subject || "Today's picks", b.text || '', env.APP_URL || '', "Open today's picks")) n++;
+      const s = userSettings(u), today = s.picks_day !== 'tomorrow' && b.text_today;
+      if (s.email_daily && await sendEmail(env, u.email, (today ? b.subject_today : b.subject) || "Today's picks", (today ? b.text_today : b.text) || '', env.APP_URL || '', 'Open the picks')) n++;
     }
     return json({ok: true, sent: n});
   }
@@ -375,7 +377,7 @@ export default {
         const st = JSON.parse((await kvGet(env, 'state')) || '{}');
         const cfg = await getConfig(env), s = userSettings(user);
         delete st.bets; delete st.fund;
-        st.settings = {...(st.settings || {}), ...pickCfg(cfg), bankroll: s.bankroll, unit_pct: s.unit_pct, email_daily: s.email_daily, email_results: s.email_results};
+        st.settings = {...(st.settings || {}), ...pickCfg(cfg), bankroll: s.bankroll, unit_pct: s.unit_pct, email_daily: s.email_daily, email_results: s.email_results, picks_day: s.picks_day};
         st.me = me(user);
         st.web = {acked: []};
         if (!st.updated) { st.status = 'Waiting for the first picks from the cloud…'; }

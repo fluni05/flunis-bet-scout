@@ -64,6 +64,11 @@
     .payout { min-width:0; }
     .big { font-size:24px; }
   }
+  .scout { background:var(--acc); color:#06130a; border:0; border-radius:8px; padding:8px 18px; font-weight:700; font-size:15px; cursor:pointer; margin-bottom:6px; }
+  .scout:active { transform:scale(.97); }
+  .chips { display:flex; gap:6px; margin-bottom:10px; }
+  .chips button { background:transparent; border:1px solid var(--line); color:var(--mut); border-radius:16px; padding:5px 12px; font-size:13px; cursor:pointer; }
+  .chips button.on { border-color:var(--acc); color:var(--acc); }
   .auth { max-width:380px; margin:36px auto; }
   @media (max-width:600px) { .card td input:not([type=checkbox]) { width:130px; } }
   .auth label { display:block; margin:12px 0 4px; }
@@ -84,7 +89,7 @@
     <button data-v="settings">Settings</button>
   </nav>
   <div id="fund" class="small" style="margin-left:18px;color:var(--mut)"></div>
-  <div class="status"><div id="status">Loading…</div><button class="ghost small" id="refresh">Refresh data</button></div>
+  <div class="status"><button class="scout" id="scout" style="display:none">Scout</button><div id="status">Loading…</div><button class="ghost small" id="refresh">Refresh data</button></div>
 </header>
 <main id="view"></main>
 
@@ -204,7 +209,7 @@ function authScreen(mode, msg, good) {
   $('#view').innerHTML = h;
   onAuth = true;
   $('#fund').innerHTML = ''; $('#status').textContent = '';
-  for (const e of [document.querySelector('nav'), $('#refresh')]) if (e) e.style.display = 'none';
+  for (const e of [document.querySelector('nav'), $('#refresh'), $('#scout')]) if (e) e.style.display = 'none';
   const go = $('#a_go');
   if (!go) return;
   const val = (id) => ($('#' + id) || {}).value || '';
@@ -292,6 +297,7 @@ async function load() {
     const [st, bt] = await Promise.all([api('/api/state'), webGet('/bets').catch(() => null)]);
     S = st; useBets(bt); syncPending(); applyPending();
   } else S = await api('/api/state');
+  $('#scout').style.display = S.upcoming && !onAuth ? '' : 'none';
   if (onAuth) { onAuth = false; lastSig = ''; for (const e of [document.querySelector('nav'), $('#refresh')]) if (e) e.style.display = ''; }
   $('#status').textContent = S.status + (S.updated ? ' · ' + S.updated : '');
   if (S.fund) $('#fund').innerHTML = `Fund <b style="color:var(--text)">$${S.fund.real.toFixed(0)}</b> &nbsp;|&nbsp; Available <b style="color:var(--text)">$${S.fund.avail_real.toFixed(0)}</b> &nbsp;|&nbsp; 1u = <b style="color:var(--acc)">$${S.fund.unit_real}</b>`;
@@ -353,12 +359,32 @@ function detail(a) {
 const MLABEL = {BTTS_Y:'BTTS Yes', BTTS_N:'BTTS No', O25:'Over 2.5 goals', U25:'Under 2.5 goals'};
 const mlabel = k => MLABEL[k] || (k.startsWith('CO_') ? 'Over ' + k.slice(3) + ' corners' : k.startsWith('CU_') ? 'Under ' + k.slice(3) + ' corners' : k);
 const edgeTxt = e => `<span style="color:${e>=0?'var(--acc)':'var(--bad)'}">${e>=0?'+':''}${Math.round(e*100)}%</span>`;
+// ---- the Scout button: best bets in games still to start today (the cloud refreshes these every 10 minutes)
+let dayMode = '', scoutAt = 0;
+function fromNow(r) {
+  const from = Math.max(Date.now(), scoutAt) + 5 * 60000; // too late to bet on games about to start
+  const t = (q) => new Date(q.kickoff).getTime();
+  const all = [...r.picks, ...r.more].filter((q) => t(q) >= from);
+  const used = new Set(), picks = [], more = [];
+  for (const q of all) {
+    if (picks.length < 3 && !used.has(q.fixture)) { used.add(q.fixture); picks.push({...q, rank: picks.length + 1}); } else more.push(q);
+  }
+  more.forEach((q, i) => q.rank = picks.length + i + 1);
+  const when = new Date(Math.max(Date.now(), scoutAt)).toLocaleTimeString('en-NZ', {hour: 'numeric', minute: '2-digit'});
+  return {...r, picks, more, for_day: 'games from ' + when + ' today', made: r.made,
+    message: picks.length ? r.message : 'No more games today with a pick in your odds range - try Tomorrow.'};
+}
+function scout() {
+  scoutAt = Date.now(); dayMode = 'today'; view = 'today'; openId = null; nav();
+  const b = $('#scout'); b.textContent = 'Scouting…'; b.disabled = true;
+  load().catch(() => {}).finally(() => { b.textContent = 'Scout'; b.disabled = false; lastSig = ''; render(); });
+}
 function tomorrowCard(r) {
   const head = `<div class="row"><b style="font-size:16px">${r ? 'Best bets for ' + esc(r.for_day) : "Tomorrow's best bets"}</b>
       ${r ? `<span class="mut small">Scanned ${esc(r.made)} · ${r.checked} games priced</span>` : ''}
       <span class="mut small" style="margin-left:auto">${S.odds_status.running ? 'Checking Betcha prices… (about 30s a game)' : (S.odds_status.last ? 'Betcha prices checked ' + esc(S.odds_status.last) : '')}</span>
-      <button class="ghost small" onclick="checkOdds()" ${S.odds_status.running ? 'disabled' : ''}>Check Betcha prices</button>
-      <button class="ghost small" onclick="scanNow()">Rescan</button></div>`;
+      ${ACCT ? '' : `<button class="ghost small" onclick="checkOdds()" ${S.odds_status.running ? 'disabled' : ''}>Check Betcha prices</button>
+      <button class="ghost small" onclick="scanNow()">Rescan</button>`}</div>`;
   if (!r) return `<div class="card">${head}<div class="mut" style="margin-top:8px">First scan runs before ${S.settings.notify_hour}:00 tonight.</div></div>`;
   return `<div class="card pick">${head}
     <div class="mut small" style="margin-top:4px">Most likely to win by the stats · every Betcha market we can model (result, goals, BTTS, halves, corners, cards) · singles · odds ${S.settings.min_odds}–${S.settings.max_odds} · one per game.</div>
@@ -489,7 +515,10 @@ function renderNow() {
   const v = $('#view');
   if (!S || !S.updated) { v.innerHTML = `<div class="card">${esc(S ? S.status : 'Loading…')}</div>`; return; }
   if (view === 'today') {
-        let h = tomorrowCard(S.tomorrow);
+        if (!dayMode) dayMode = (S.settings && S.settings.picks_day) || (S.upcoming ? 'today' : 'tomorrow');
+        let h = S.upcoming ? `<div class="chips"><button class="${dayMode === 'today' ? 'on' : ''}" onclick="dayMode='today';render()">Today's games from now</button>
+          <button class="${dayMode === 'tomorrow' ? 'on' : ''}" onclick="dayMode='tomorrow';render()">Tomorrow's games</button></div>` : '';
+        h += tomorrowCard(dayMode === 'today' && S.upcoming ? fromNow(S.upcoming) : S.tomorrow);
     h += `<div class="small mut" style="margin-top:4px">Other games and their BTTS chances are under All fixtures.</div>`;
     v.innerHTML = h;
   } else if (view === 'fixtures') {
@@ -542,6 +571,7 @@ function renderNow() {
       <tr><td>Name</td><td><input id="s_name" maxlength="40" value="${esc(m.name)}"></td></tr>
       <tr><td>Email</td><td class="mut">${esc(m.email)}</td></tr>
       <tr><td>Email me the daily picks</td><td><input id="s_ed" type="checkbox" ${st.email_daily ? 'checked' : ''}></td></tr>
+      <tr><td>Picks I see first and get emailed</td><td><select id="s_day"><option value="today" ${st.picks_day !== 'tomorrow' ? 'selected' : ''}>Today's games (from now)</option><option value="tomorrow" ${st.picks_day === 'tomorrow' ? 'selected' : ''}>Tomorrow's games</option></select></td></tr>
       <tr><td>Email me my bet results</td><td><input id="s_er" type="checkbox" ${st.email_results ? 'checked' : ''}></td></tr>
       <tr><td>Starting fund ($)</td><td><input id="s_bank" type="number" value="${st.bankroll}"></td></tr>
       <tr><td>1 unit = % of current fund</td><td><input id="s_unit" type="number" step="0.5" value="${st.unit_pct}"> <span class="mut small">now $${S.fund ? S.fund.unit_real : '–'} a unit</span></td></tr></table>
@@ -587,9 +617,9 @@ function showWebsite() {
 async function saveSettings() {
   if (ACCT) {
     const g = (id) => ($('#' + id) || {}).value;
-    await api('/api/settings', {name: g('s_name'), bankroll: g('s_bank'), unit_pct: g('s_unit'), email_daily: $('#s_ed').checked, email_results: $('#s_er').checked,
+    await api('/api/settings', {name: g('s_name'), bankroll: g('s_bank'), unit_pct: g('s_unit'), email_daily: $('#s_ed').checked, email_results: $('#s_er').checked, picks_day: $('#s_day').value,
       ...(S.me && S.me.admin ? {notify_hour: g('s_hour'), min_odds: g('s_min'), max_odds: g('s_max'), window_hours: g('s_win')} : {})});
-    lastSig = ''; await load(); return;
+    dayMode = $('#s_day').value; lastSig = ''; await load(); return;
   }
   await api('/api/settings', {notify_hour:$('#s_hour').value, min_odds:$('#s_min').value, max_odds:$('#s_max').value,
     window_hours:$('#s_win').value, bankroll:$('#s_bank').value, unit_pct:$('#s_unit').value,
@@ -598,6 +628,7 @@ async function saveSettings() {
 }
 function nav() { document.querySelectorAll('nav button').forEach(b => b.classList.toggle('on', b.dataset.v === view)); }
 document.querySelectorAll('nav button[data-v]').forEach(b => b.onclick = () => { view = b.dataset.v; openId = null; nav(); render(); });
+$('#scout').onclick = scout;
 $('#refresh').onclick = async () => { await api('/api/refresh', {}); setTimeout(load, 800); };
 { const h = location.hash.slice(1); if (['today', 'fixtures', 'tables', 'bets', 'settings'].includes(h)) { view = h; nav(); } }
 if (WEB) {
