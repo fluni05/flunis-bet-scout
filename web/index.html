@@ -131,9 +131,9 @@ function useBets(r) {
   if (!S || !r || !r.bets) return;
   const cfg = r.config || {};
   S.bets = r.bets.filter((x) => !x.deleted);
-  for (const k of ['min_odds', 'max_odds', 'window_hours', 'bankroll', 'unit_pct', 'notify_hour']) if (cfg[k] != null) S.settings[k] = cfg[k];
+  for (const k of ['min_odds', 'max_odds', 'window_hours', 'bankroll', 'unit_pct', 'notify_hour', 'paper_adjust']) if (cfg[k] != null) S.settings[k] = cfg[k];
   const bank = S.settings.bankroll || 500, pctu = S.settings.unit_pct || 5;
-  const f = {real: bank, paper: bank, pr: 0, pp: 0};
+  const f = {real: bank, paper: bank + (S.settings.paper_adjust || 0), pr: 0, pp: 0};
   for (const b of S.bets) {
     if (b.profit == null) { if (!b.result) { if (b.paper) f.pp += b.stake; else f.pr += b.stake; } continue; }
     if (b.paper) f.paper += b.profit; else f.real += b.profit;
