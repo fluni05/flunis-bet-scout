@@ -260,5 +260,22 @@
     "rank": 3,
     "deleted": true,
     "updated": "2026-12-14T04:27:28.026Z"
+  },
+  {
+    "id": "P1|20261214|Benfica|Sp Braga|G:Both teams 3+ Corners::Yes",
+    "div": "P1",
+    "home": "Benfica",
+    "away": "Sp Braga",
+    "kickoff": "2026-12-14T20:15:00Z",
+    "odds": 1.53,
+    "stake": 25,
+    "p": 0.656850833925346,
+    "placed": "14/12/26 18:35",
+    "market": "G:Both teams 3+ Corners::Yes",
+    "label": "Both teams 3+ Corners: Yes",
+    "updated": "2026-12-14T05:35:13.700Z",
+    "units": 1,
+    "paper": true,
+    "rank": 1
   }
 ]
