@@ -14,6 +14,8 @@
   h1 { font-size:18px; margin:0; letter-spacing:.3px; white-space:nowrap; }
   nav { white-space:nowrap; }
   #fund { white-space:nowrap; }
+  .fundrow { display:flex; align-items:center; gap:10px; margin-left:18px; }
+  .fundrow .scout { margin-left:auto; flex:none; }
   .status { max-width:260px; } h1 span { color:var(--acc); }
   nav button { background:none; border:0; color:var(--mut); font:inherit; padding:6px 10px; cursor:pointer; border-radius:6px; }
   nav button.on { color:var(--text); background:var(--card); }
@@ -53,7 +55,9 @@
   @media (max-width:700px){
     header { flex-wrap:wrap; padding:10px 12px; gap:8px 12px; }
     nav { order:3; width:100%; overflow-x:auto; }
-    #fund { margin-left:0 !important; order:4; }
+    .fundrow { order:4; width:100%; margin-left:0; }
+    #fund { overflow:hidden; text-overflow:ellipsis; min-width:0; font-size:12px; }
+    .scout { padding:7px 12px; font-size:14px; }
     .status { order:2; max-width:none; }
     main { padding:12px; }
     .card { padding:12px; }
@@ -64,7 +68,7 @@
     .payout { min-width:0; }
     .big { font-size:24px; }
   }
-  .scout { background:var(--acc); color:#06130a; border:0; border-radius:8px; padding:8px 18px; font-weight:700; font-size:15px; cursor:pointer; margin-bottom:6px; }
+  .scout { background:var(--acc); color:#06130a; border:0; border-radius:8px; padding:8px 18px; font-weight:700; font-size:15px; cursor:pointer; white-space:nowrap; }
   .scout:active { transform:scale(.97); }
   .chips { display:flex; gap:6px; margin-bottom:10px; }
   .chips button { background:transparent; border:1px solid var(--line); color:var(--mut); border-radius:16px; padding:5px 12px; font-size:13px; cursor:pointer; }
@@ -88,8 +92,8 @@
     <button data-v="bets">My bets</button>
     <button data-v="settings">Settings</button>
   </nav>
-  <div id="fund" class="small" style="margin-left:18px;color:var(--mut)"></div>
-  <div class="status"><button class="scout" id="scout" style="display:none">Scout</button><div id="status">Loading…</div><button class="ghost small" id="refresh">Refresh data</button></div>
+  <div class="fundrow"><div id="fund" class="small" style="color:var(--mut)"></div><button class="scout" id="scout" style="display:none">Scan for locks</button></div>
+  <div class="status"><div id="status">Loading…</div><button class="ghost small" id="refresh">Refresh data</button></div>
 </header>
 <main id="view"></main>
 
@@ -297,8 +301,8 @@ async function load() {
     const [st, bt] = await Promise.all([api('/api/state'), webGet('/bets').catch(() => null)]);
     S = st; useBets(bt); syncPending(); applyPending();
   } else S = await api('/api/state');
-  $('#scout').style.display = S.upcoming && !onAuth ? '' : 'none';
   if (onAuth) { onAuth = false; lastSig = ''; for (const e of [document.querySelector('nav'), $('#refresh')]) if (e) e.style.display = ''; }
+  $('#scout').style.display = S.upcoming ? '' : 'none';
   $('#status').textContent = S.status + (S.updated ? ' · ' + S.updated : '');
   if (S.fund) $('#fund').innerHTML = `Fund <b style="color:var(--text)">$${S.fund.real.toFixed(0)}</b> &nbsp;|&nbsp; Available <b style="color:var(--text)">$${S.fund.avail_real.toFixed(0)}</b> &nbsp;|&nbsp; 1u = <b style="color:var(--acc)">$${S.fund.unit_real}</b>`;
   const sig = JSON.stringify(S) + '|' + PENDING.length + '|' + view;
@@ -359,7 +363,7 @@ function detail(a) {
 const MLABEL = {BTTS_Y:'BTTS Yes', BTTS_N:'BTTS No', O25:'Over 2.5 goals', U25:'Under 2.5 goals'};
 const mlabel = k => MLABEL[k] || (k.startsWith('CO_') ? 'Over ' + k.slice(3) + ' corners' : k.startsWith('CU_') ? 'Under ' + k.slice(3) + ' corners' : k);
 const edgeTxt = e => `<span style="color:${e>=0?'var(--acc)':'var(--bad)'}">${e>=0?'+':''}${Math.round(e*100)}%</span>`;
-// ---- the Scout button: best bets in games still to start today (the cloud refreshes these every 10 minutes)
+// ---- the "Scan for locks" button: best bets in games still to start today (the cloud refreshes these every 10 minutes)
 let dayMode = '', scoutAt = 0;
 function fromNow(r) {
   const from = Math.max(Date.now(), scoutAt) + 5 * 60000; // too late to bet on games about to start
@@ -376,8 +380,8 @@ function fromNow(r) {
 }
 function scout() {
   scoutAt = Date.now(); dayMode = 'today'; view = 'today'; openId = null; nav();
-  const b = $('#scout'); b.textContent = 'Scouting…'; b.disabled = true;
-  load().catch(() => {}).finally(() => { b.textContent = 'Scout'; b.disabled = false; lastSig = ''; render(); });
+  const b = $('#scout'); b.textContent = 'Scanning…'; b.disabled = true;
+  load().catch(() => {}).finally(() => { b.textContent = 'Scan for locks'; b.disabled = false; lastSig = ''; render(); });
 }
 function tomorrowCard(r) {
   const head = `<div class="row"><b style="font-size:16px">${r ? 'Best bets for ' + esc(r.for_day) : "Tomorrow's best bets"}</b>
@@ -515,7 +519,7 @@ function renderNow() {
   const v = $('#view');
   if (!S || !S.updated) { v.innerHTML = `<div class="card">${esc(S ? S.status : 'Loading…')}</div>`; return; }
   if (view === 'today') {
-        if (!dayMode) dayMode = (S.settings && S.settings.picks_day) || (S.upcoming ? 'today' : 'tomorrow');
+        if (!dayMode) dayMode = S.upcoming && !(S.settings && S.settings.daily === 'tomorrow') ? 'today' : 'tomorrow';
         let h = S.upcoming ? `<div class="chips"><button class="${dayMode === 'today' ? 'on' : ''}" onclick="dayMode='today';render()">Today's games from now</button>
           <button class="${dayMode === 'tomorrow' ? 'on' : ''}" onclick="dayMode='tomorrow';render()">Tomorrow's games</button></div>` : '';
         h += tomorrowCard(dayMode === 'today' && S.upcoming ? fromNow(S.upcoming) : S.tomorrow);
@@ -561,7 +565,7 @@ function renderNow() {
   } else if (view === 'settings' && ACCT) {
     const st = S.settings, m = S.me || {};
     const admin = m.admin ? `<div class="card"><b>Picks (for everyone)</b><table style="margin-top:6px">
-      <tr><td>Daily picks email time (24h)</td><td><input id="s_hour" type="number" min="0" max="23.5" step="0.5" value="${st.notify_hour}"></td></tr>
+      <tr><td>Tomorrow's picks are made at (24h)</td><td><input id="s_hour" type="number" min="0" max="23.5" step="0.5" value="${st.notify_hour}"></td></tr>
       <tr><td>Min odds</td><td><input id="s_min" type="number" step="0.01" value="${st.min_odds}"></td></tr>
       <tr><td>Max odds</td><td><input id="s_max" type="number" step="0.01" value="${st.max_odds}"></td></tr>
       <tr><td>Today window (hours ahead)</td><td><input id="s_win" type="number" value="${st.window_hours}"></td></tr></table></div>
@@ -570,8 +574,8 @@ function renderNow() {
     v.innerHTML = `<div class="card"><b>Your account</b><table style="margin-top:6px">
       <tr><td>Name</td><td><input id="s_name" maxlength="40" value="${esc(m.name)}"></td></tr>
       <tr><td>Email</td><td class="mut">${esc(m.email)}</td></tr>
-      <tr><td>Email me the daily picks</td><td><input id="s_ed" type="checkbox" ${st.email_daily ? 'checked' : ''}></td></tr>
-      <tr><td>Picks I see first and get emailed</td><td><select id="s_day"><option value="today" ${st.picks_day !== 'tomorrow' ? 'selected' : ''}>Today's games (from now)</option><option value="tomorrow" ${st.picks_day === 'tomorrow' ? 'selected' : ''}>Tomorrow's games</option></select></td></tr>
+      <tr><td>Daily picks email</td><td><select id="s_daily"><option value="off" ${st.daily === 'off' ? 'selected' : ''}>Off - I'll scan myself</option><option value="today" ${st.daily === 'today' ? 'selected' : ''}>Today's games after this time</option><option value="tomorrow" ${st.daily === 'tomorrow' ? 'selected' : ''}>Tomorrow's games</option></select></td></tr>
+      <tr><td>Email time (24h)</td><td><input id="s_dhour" type="number" min="0" max="23.5" step="0.5" value="${st.daily_hour ?? 18}"></td></tr>
       <tr><td>Email me my bet results</td><td><input id="s_er" type="checkbox" ${st.email_results ? 'checked' : ''}></td></tr>
       <tr><td>Starting fund ($)</td><td><input id="s_bank" type="number" value="${st.bankroll}"></td></tr>
       <tr><td>1 unit = % of current fund</td><td><input id="s_unit" type="number" step="0.5" value="${st.unit_pct}"> <span class="mut small">now $${S.fund ? S.fund.unit_real : '–'} a unit</span></td></tr></table>
@@ -617,9 +621,9 @@ function showWebsite() {
 async function saveSettings() {
   if (ACCT) {
     const g = (id) => ($('#' + id) || {}).value;
-    await api('/api/settings', {name: g('s_name'), bankroll: g('s_bank'), unit_pct: g('s_unit'), email_daily: $('#s_ed').checked, email_results: $('#s_er').checked, picks_day: $('#s_day').value,
+    await api('/api/settings', {name: g('s_name'), bankroll: g('s_bank'), unit_pct: g('s_unit'), daily: $('#s_daily').value, daily_hour: g('s_dhour'), email_results: $('#s_er').checked,
       ...(S.me && S.me.admin ? {notify_hour: g('s_hour'), min_odds: g('s_min'), max_odds: g('s_max'), window_hours: g('s_win')} : {})});
-    dayMode = $('#s_day').value; lastSig = ''; await load(); return;
+    dayMode = ''; lastSig = ''; await load(); return;
   }
   await api('/api/settings', {notify_hour:$('#s_hour').value, min_odds:$('#s_min').value, max_odds:$('#s_max').value,
     window_hours:$('#s_win').value, bankroll:$('#s_bank').value, unit_pct:$('#s_unit').value,
@@ -633,7 +637,7 @@ $('#refresh').onclick = async () => { await api('/api/refresh', {}); setTimeout(
 { const h = location.hash.slice(1); if (['today', 'fixtures', 'tables', 'bets', 'settings'].includes(h)) { view = h; nav(); } }
 if (WEB) {
   $('#refresh').textContent = 'Refresh';
-  $('#refresh').onclick = () => load();
+  $('#refresh').onclick = () => { $('#refresh').textContent = 'Refreshing…'; location.reload(); }; // a full reload (home-screen apps have no browser reload)
   if (ACCT) {
     addEventListener('hashchange', () => { if (location.hash.startsWith('#reset=')) { RESET = location.hash.slice(7); authScreen('reset'); } });
     const h = location.hash;
