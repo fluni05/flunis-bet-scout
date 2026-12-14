@@ -73,6 +73,7 @@
   .chips { display:flex; gap:6px; margin-bottom:10px; }
   .chips button { background:transparent; border:1px solid var(--line); color:var(--mut); border-radius:16px; padding:5px 12px; font-size:13px; cursor:pointer; }
   .chips button.on { border-color:var(--acc); color:var(--acc); }
+  #toast { position:fixed; left:50%; bottom:24px; transform:translateX(-50%); background:#1d2a20; border:1px solid var(--acc); color:var(--text); border-radius:10px; padding:9px 16px; font-size:14px; z-index:30; opacity:0; transition:opacity .25s; pointer-events:none; }
   .auth { max-width:380px; margin:36px auto; }
   @media (max-width:600px) { .card td input:not([type=checkbox]) { width:130px; } }
   .auth label { display:block; margin:12px 0 4px; }
@@ -513,12 +514,19 @@ async function place(i, paper) {
     if (!(parseFloat(o.value) > 1) || !(parseFloat(st.value) > 0)) { alert('Enter odds and a stake first'); return; }
     if (!paper) { const u = (S.links || {})[a.id]; if (u) window.open(u, '_blank'); }
     await webAction('/api/place', body);
+    if (paper) { toastMsg('Paper bet saved ✓'); render(); return; } // stay put so you can paper bet the other picks
     view = 'bets'; nav(); render();
     return;
   }
   const r = await fetch('/api/place', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(body)});
   if (!r.ok) { alert((await r.json()).error || 'Could not save bet'); return; }
   load();
+}
+function toastMsg(t) {
+  let el = document.getElementById('toast');
+  if (!el) { el = document.createElement('div'); el.id = 'toast'; document.body.appendChild(el); }
+  el.textContent = t; el.style.opacity = '1';
+  clearTimeout(el._t); el._t = setTimeout(() => { el.style.opacity = '0'; }, 1800);
 }
 async function checkOdds() { await api('/api/fetch-odds', {}); setTimeout(load, 1000); }
 function breakdown(done) {
