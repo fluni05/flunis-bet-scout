@@ -19,15 +19,23 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          sparse-checkout: bin
+          sparse-checkout: |
+            bin
+            site
       - uses: actions/cache@v4
         with:
           path: .fdcache
           key: fd-${{ github.run_id }}
           restore-keys: fd-
       - name: Scan, settle, pick, apply website changes and publish
-        run: ./bin/scout-cloud --brain
+        run: |
+          if [ -f site/site.json ] && [ -n "$CF_API_TOKEN" ]; then # the accounts website (emails, everyone's bets)
+            export SITE_URL=$(python3 -c "import json;print(json.load(open('site/site.json'))['workers_dev'])")
+            export BRAIN_KEY=$(printf '%s' "$CF_API_TOKEN:bet-scout-brain" | sha256sum | cut -d' ' -f1)
+          fi
+          ./bin/scout-cloud --brain
         env:
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           GITHUB_TOKEN: ${{ github.token }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           FBS_CACHE: ${{ github.workspace }}/.fdcache

@@ -64,6 +64,13 @@
     .payout { min-width:0; }
     .big { font-size:24px; }
   }
+  .auth { max-width:380px; margin:36px auto; }
+  @media (max-width:600px) { .card td input:not([type=checkbox]) { width:130px; } }
+  .auth label { display:block; margin:12px 0 4px; }
+  .auth input { display:block; width:100%; box-sizing:border-box; font-size:16px; padding:10px; }
+  .auth .btn { width:100%; margin-top:16px; padding:11px; font-size:16px; }
+  .auth .links { margin-top:14px; text-align:center; }
+  .auth a, .auth .links a { color:var(--blue); }
 </style>
 </head>
 <body>
@@ -96,12 +103,13 @@ const bar = p => `<span class="bar"><i style="width:${Math.round(p*100)}%"></i><
 
 // ---- website mode: same page, data from Cloudflare, actions sent to the PC app ----
 const WEB = !!window.__API;
+const ACCT = WEB && !!window.__ACCT; // the accounts website: log in with email + password, everyone has their own bets
 let PIN = ''; try { PIN = localStorage.getItem('fbs_pin') || ''; } catch (e) {}
 let PENDING = []; try { PENDING = JSON.parse(localStorage.getItem('fbs_pending') || '[]'); } catch (e) {}
 const savePending = () => { try { localStorage.setItem('fbs_pending', JSON.stringify(PENDING)); } catch (e) {} };
 async function webGet(p) {
   const r = await fetch(window.__API + p, {headers: {'x-pin': PIN}, cache: 'no-store'});
-  if (r.status === 401) { pinScreen(); throw new Error('pin'); }
+  if (r.status === 401) { if (ACCT) authScreen('login'); else pinScreen(); throw new Error('pin'); }
   return r.json();
 }
 async function webSend(a) {
@@ -136,6 +144,7 @@ async function webAction(path, body) {
     savePending(); showPending(); // no signal - keeps retrying
     return {ok: false};
   }
+  if (ACCT) return {ok: true}; // rescans etc. happen in the cloud on their own
   PENDING.push(a); savePending(); applyPending(); render(); showPending();
   await webSend(a); savePending();
   if (!fastPoll) fastPoll = setTimeout(() => { fastPoll = null; load().catch(() => {}); }, 6000);
@@ -169,6 +178,84 @@ function pinScreen(bad) {
   const go = () => { PIN = $('#pin').value.trim(); try { localStorage.setItem('fbs_pin', PIN); } catch (e) {} load().catch(() => pinScreen(true)); };
   $('#pinok').onclick = go; $('#pin').onkeydown = (e) => { if (e.key === 'Enter') go(); };
   $('#pin').focus();
+}
+// ---- accounts: log in, sign up, forgot / reset password
+async function authPost(p, body) {
+  try {
+    const r = await fetch(window.__API + p, {method: 'POST', headers: {'content-type': 'application/json'}, body: JSON.stringify(body)});
+    return await r.json();
+  } catch (e) { return {ok: false, error: 'No connection - try again'}; }
+}
+function authScreen(mode, msg, good) {
+  const box = (title, inner) => `<div class="card auth"><b style="font-size:18px">${title}</b>
+    ${msg ? `<div class="small" style="margin-top:8px;color:var(${good ? '--acc' : '--bad'})">${esc(msg)}</div>` : ''}${inner}</div>`;
+  const f = (id, label, type, extra) => `<label class="small mut" for="${id}">${label}</label><input id="${id}" type="${type}" ${extra || ''}>`;
+  const link = (m, t) => `<a href="#" onclick="authScreen('${m}');return false">${t}</a>`;
+  let h = '';
+  if (mode === 'login') h = box('Log in', f('a_email', 'Email', 'email', 'autocomplete="email"') + f('a_pw', 'Password', 'password', 'autocomplete="current-password"') +
+    `<button class="btn" id="a_go">Log in</button><div class="small links">${link('signup', 'Make an account')} · ${link('forgot', 'Forgot password?')}</div>`);
+  if (mode === 'signup') h = box('Make an account', f('a_name', 'Your name', 'text', 'autocomplete="name" maxlength="40"') + f('a_email', 'Email', 'email', 'autocomplete="email"') +
+    f('a_pw', 'Password (8+ characters)', 'password', 'autocomplete="new-password"') + f('a_inv', 'Invite code', 'text', 'autocomplete="off" autocapitalize="characters"') +
+    `<button class="btn" id="a_go">Make account</button><div class="small links">${link('login', 'I already have an account')}</div>`);
+  if (mode === 'forgot') h = box('Reset your password', `<div class="small mut" style="margin-top:6px">We'll email you a link to choose a new password.</div>` + f('a_email', 'Email', 'email', 'autocomplete="email"') +
+    `<button class="btn" id="a_go">Send link</button><div class="small links">${link('login', 'Back to log in')}</div>`);
+  if (mode === 'reset') h = box('Choose a new password', f('a_pw', 'New password (8+ characters)', 'password', 'autocomplete="new-password"') + `<button class="btn" id="a_go">Save password</button>`);
+  if (mode === 'sent') h = box('Check your email', `<div style="margin-top:8px">${esc(msg || '')}</div><div class="small mut" style="margin-top:8px">Not there? Check spam, or ${link('login', 'go back')}.</div>`);
+  $('#view').innerHTML = h;
+  onAuth = true;
+  $('#fund').innerHTML = ''; $('#status').textContent = '';
+  for (const e of [document.querySelector('nav'), $('#refresh')]) if (e) e.style.display = 'none';
+  const go = $('#a_go');
+  if (!go) return;
+  const val = (id) => ($('#' + id) || {}).value || '';
+  const submit = async () => {
+    go.disabled = true; go.textContent = '…';
+    if (mode === 'login') {
+      const r = await authPost('/auth/login', {email: val('a_email'), password: val('a_pw')});
+      if (r.ok) { load().catch(() => {}); return; }
+      if (r.unverified) {
+        const e = val('a_email');
+        authScreen('login', r.error);
+        $('#a_email').value = e;
+        $('.auth .links').insertAdjacentHTML('beforeend', ` · <a href="#" id="a_resend">Send the confirm email again</a>`);
+        $('#a_resend').onclick = async (ev) => { ev.preventDefault(); await authPost('/auth/resend', {email: e}); authScreen('sent', 'We sent a new confirm link to ' + e + '.'); };
+        return;
+      }
+      return authScreen('login', r.error);
+    }
+    if (mode === 'signup') {
+      const r = await authPost('/auth/signup', {name: val('a_name'), email: val('a_email'), password: val('a_pw'), invite: val('a_inv')});
+      if (r.ok) return authScreen('sent', 'We sent a link to ' + val('a_email') + '. Tap it to confirm your email, then log in.');
+      const keep = {a_name: val('a_name'), a_email: val('a_email'), a_inv: val('a_inv')};
+      authScreen('signup', r.error); for (const k in keep) $('#' + k).value = keep[k];
+      return;
+    }
+    if (mode === 'forgot') {
+      const r = await authPost('/auth/forgot', {email: val('a_email')});
+      return r.ok ? authScreen('sent', 'If there is an account for ' + val('a_email') + ', a reset link is on its way. It works for 1 hour.') : authScreen('forgot', r.error);
+    }
+    if (mode === 'reset') {
+      const r = await authPost('/auth/reset', {token: RESET, password: val('a_pw')});
+      if (r.ok) { RESET = ''; history.replaceState(null, '', location.pathname); load().catch(() => {}); return; }
+      return authScreen(r.error && r.error.includes('expired') ? 'forgot' : 'reset', r.error);
+    }
+  };
+  go.onclick = submit;
+  $('#view').querySelectorAll('input').forEach((i) => i.onkeydown = (e) => { if (e.key === 'Enter') submit(); });
+  const first = $('#view input'); if (first) first.focus();
+}
+let RESET = '', onAuth = false;
+async function logout() { await authPost('/auth/logout', {}); S = null; lastSig = ''; authScreen('login', 'Logged out.', true); }
+async function changePassword() {
+  const r = await authPost('/auth/change', {old: $('#c_old').value, password: $('#c_new').value});
+  $('#c_msg').innerHTML = r.ok ? '<span style="color:var(--acc)">Password changed. Other phones were logged out.</span>' : `<span style="color:var(--bad)">${esc(r.error)}</span>`;
+  if (r.ok) { $('#c_old').value = ''; $('#c_new').value = ''; }
+}
+async function invites(create) {
+  const r = await fetch(window.__API + '/invites', create ? {method: 'POST', headers: {'content-type': 'application/json'}, body: '{}'} : {cache: 'no-store'}).then((x) => x.json()).catch(() => null);
+  const el = $('#inv'); if (!el || !r || !r.ok) return;
+  el.innerHTML = `<table><tr><th>Invite code</th><th>Used by</th></tr>${r.invites.map((i) => `<tr><td><b style="letter-spacing:1px">${esc(i.code)}</b></td><td>${i.used_name ? esc(i.used_name) + ' <span class="mut small">' + esc(i.used_email) + '</span>' : '<span class="mut">not used yet</span>'}</td></tr>`).join('') || '<tr><td colspan="2" class="mut">No codes yet.</td></tr>'}</table>
+    <div class="small mut" style="margin-top:8px">People: ${r.people.map((p) => esc(p.name) + (p.verified ? '' : ' (not confirmed)')).join(', ')}</div>`;
 }
 async function api(path, body) {
   if (!WEB) {
@@ -205,6 +292,7 @@ async function load() {
     const [st, bt] = await Promise.all([api('/api/state'), webGet('/bets').catch(() => null)]);
     S = st; useBets(bt); syncPending(); applyPending();
   } else S = await api('/api/state');
+  if (onAuth) { onAuth = false; lastSig = ''; for (const e of [document.querySelector('nav'), $('#refresh')]) if (e) e.style.display = ''; }
   $('#status').textContent = S.status + (S.updated ? ' · ' + S.updated : '');
   if (S.fund) $('#fund').innerHTML = `Fund <b style="color:var(--text)">$${S.fund.real.toFixed(0)}</b> &nbsp;|&nbsp; Available <b style="color:var(--text)">$${S.fund.avail_real.toFixed(0)}</b> &nbsp;|&nbsp; 1u = <b style="color:var(--acc)">$${S.fund.unit_real}</b>`;
   const sig = JSON.stringify(S) + '|' + PENDING.length + '|' + view;
@@ -440,7 +528,31 @@ function renderNow() {
           <td><button class="ghost small" onclick="delBet(${reg(x)})">✕</button></td></tr>`).join('') || `<tr><td class="mut" colspan="10">No ${paper?'paper ':''}bets yet.</td></tr>`}</table></div>`;
     };
     v.innerHTML = section('Real bets', S.bets.filter(x => !x.paper), false) + section('Paper bets', S.bets.filter(x => x.paper), true)
-      + calib(S.bets) + `<div class="small mut">Results settle automatically once the score is published, and you get a phone notification.</div>`;
+      + calib(S.bets) + `<div class="small mut">Results settle automatically once the score is published, and you get ${ACCT ? 'an email' : 'a phone notification'}.</div>`;
+  } else if (view === 'settings' && ACCT) {
+    const st = S.settings, m = S.me || {};
+    const admin = m.admin ? `<div class="card"><b>Picks (for everyone)</b><table style="margin-top:6px">
+      <tr><td>Daily picks email time (24h)</td><td><input id="s_hour" type="number" min="0" max="23.5" step="0.5" value="${st.notify_hour}"></td></tr>
+      <tr><td>Min odds</td><td><input id="s_min" type="number" step="0.01" value="${st.min_odds}"></td></tr>
+      <tr><td>Max odds</td><td><input id="s_max" type="number" step="0.01" value="${st.max_odds}"></td></tr>
+      <tr><td>Today window (hours ahead)</td><td><input id="s_win" type="number" value="${st.window_hours}"></td></tr></table></div>
+      <div class="card"><div class="row"><b>Invite your mates</b><button class="ghost small" style="margin-left:auto" onclick="invites(true)">+ New invite code</button></div>
+      <div class="small mut" style="margin:4px 0 8px">Each code works once. Send a mate the website link and a code.</div><div id="inv" class="mut">Loading…</div></div>` : '';
+    v.innerHTML = `<div class="card"><b>Your account</b><table style="margin-top:6px">
+      <tr><td>Name</td><td><input id="s_name" maxlength="40" value="${esc(m.name)}"></td></tr>
+      <tr><td>Email</td><td class="mut">${esc(m.email)}</td></tr>
+      <tr><td>Email me the daily picks</td><td><input id="s_ed" type="checkbox" ${st.email_daily ? 'checked' : ''}></td></tr>
+      <tr><td>Email me my bet results</td><td><input id="s_er" type="checkbox" ${st.email_results ? 'checked' : ''}></td></tr>
+      <tr><td>Starting fund ($)</td><td><input id="s_bank" type="number" value="${st.bankroll}"></td></tr>
+      <tr><td>1 unit = % of current fund</td><td><input id="s_unit" type="number" step="0.5" value="${st.unit_pct}"> <span class="mut small">now $${S.fund ? S.fund.unit_real : '–'} a unit</span></td></tr></table>
+      <div class="row" style="margin-top:10px"><button class="btn" onclick="saveSettings()">Save</button></div></div>
+      ${admin}
+      <div class="card"><b>Change password</b><table style="margin-top:6px">
+      <tr><td>Current password</td><td><input id="c_old" type="password" autocomplete="current-password"></td></tr>
+      <tr><td>New password</td><td><input id="c_new" type="password" autocomplete="new-password" placeholder="8+ characters"></td></tr></table>
+      <div class="row" style="margin-top:10px"><button class="ghost" onclick="changePassword()">Change password</button><span id="c_msg" class="small"></span>
+      <button class="ghost" style="margin-left:auto" onclick="logout()">Log out</button></div></div>`;
+    if (m.admin) invites(false);
   } else if (view === 'settings') {
     setTimeout(showWebsite, 0);
     const st = S.settings;
@@ -473,6 +585,12 @@ function showWebsite() {
   });
 }
 async function saveSettings() {
+  if (ACCT) {
+    const g = (id) => ($('#' + id) || {}).value;
+    await api('/api/settings', {name: g('s_name'), bankroll: g('s_bank'), unit_pct: g('s_unit'), email_daily: $('#s_ed').checked, email_results: $('#s_er').checked,
+      ...(S.me && S.me.admin ? {notify_hour: g('s_hour'), min_odds: g('s_min'), max_odds: g('s_max'), window_hours: g('s_win')} : {})});
+    lastSig = ''; await load(); return;
+  }
   await api('/api/settings', {notify_hour:$('#s_hour').value, min_odds:$('#s_min').value, max_odds:$('#s_max').value,
     window_hours:$('#s_win').value, bankroll:$('#s_bank').value, unit_pct:$('#s_unit').value,
     ...(WEB ? {} : {github_repo:$('#s_repo').value, github_token:$('#s_tok').value, ntfy_topic:$('#s_ntfy').value, run_at_startup:$('#s_start').checked})});
@@ -485,9 +603,16 @@ $('#refresh').onclick = async () => { await api('/api/refresh', {}); setTimeout(
 if (WEB) {
   $('#refresh').textContent = 'Refresh';
   $('#refresh').onclick = () => load();
-  if (!PIN) pinScreen(); else load().catch(() => {});
-  setInterval(() => { if (!openId && document.visibilityState === 'visible') load().catch(() => {}); }, 60000);
-  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') load().catch(() => {}); });
+  if (ACCT) {
+    addEventListener('hashchange', () => { if (location.hash.startsWith('#reset=')) { RESET = location.hash.slice(7); authScreen('reset'); } });
+    const h = location.hash;
+    if (h.startsWith('#reset=')) { RESET = h.slice(7); authScreen('reset'); }
+    else if (h === '#login=verified') { history.replaceState(null, '', location.pathname); authScreen('login', 'Email confirmed - log in.', true); }
+    else if (h === '#login=expired') { history.replaceState(null, '', location.pathname); authScreen('login', 'That link expired or was already used - log in, or ask for a new one.'); }
+    else load().catch(() => {});
+  } else if (!PIN) pinScreen(); else load().catch(() => {});
+  setInterval(() => { if (!openId && !onAuth && document.visibilityState === 'visible') load().catch(() => {}); }, 60000);
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && !onAuth) load().catch(() => {}); });
 } else {
   load();
   setInterval(() => { if (view === 'today' && !openId) load(); }, 300000);
