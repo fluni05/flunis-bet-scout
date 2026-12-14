@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fluni's Bet Scout</title>
+<link rel="icon" href="/favicon.ico">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --bg:#0f1115; --card:#181b22; --line:#262a33; --text:#e8eaed; --mut:#8b93a1;
+          --acc:#4ade80; --bad:#f87171; --warn:#fbbf24; --blue:#60a5fa; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:14px/1.45 system-ui, Segoe UI, sans-serif; }
+  header { display:flex; align-items:center; gap:16px; padding:14px 22px; border-bottom:1px solid var(--line); position:sticky; top:0; background:var(--bg); z-index:5; }
+  h1 { font-size:18px; margin:0; letter-spacing:.3px; white-space:nowrap; }
+  nav { white-space:nowrap; }
+  #fund { white-space:nowrap; }
+  .status { max-width:260px; } h1 span { color:var(--acc); }
+  nav button { background:none; border:0; color:var(--mut); font:inherit; padding:6px 10px; cursor:pointer; border-radius:6px; }
+  nav button.on { color:var(--text); background:var(--card); }
+  .status { margin-left:auto; color:var(--mut); font-size:12px; text-align:right; }
+  main { padding:20px 22px; max-width:1200px; margin:0 auto; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px; margin-bottom:16px; }
+  .pick { border-color:var(--acc); }
+  .pick h2 { margin:0 0 4px; font-size:22px; }
+  .row { display:flex; gap:16px; flex-wrap:wrap; align-items:center; }
+  .big { font-size:30px; font-weight:700; color:var(--acc); }
+  .mut { color:var(--mut); } .small { font-size:12px; }
+  .tag { display:inline-block; padding:1px 7px; border-radius:20px; font-size:11px; background:#232733; color:var(--mut); }
+  table { width:100%; border-collapse:collapse; }
+  th, td { text-align:left; padding:7px 8px; border-bottom:1px solid var(--line); }
+  th { color:var(--mut); font-weight:500; font-size:12px; }
+  tr.click { cursor:pointer; } tr.click:hover { background:#1d212a; }
+  input, select { background:#11141a; color:var(--text); border:1px solid var(--line); border-radius:6px; padding:6px 8px; font:inherit; }
+  input.odds { width:72px; }
+  button.btn { background:var(--acc); color:#06210f; border:0; border-radius:6px; padding:7px 12px; font-weight:600; cursor:pointer; }
+  button.ghost { background:none; color:var(--mut); border:1px solid var(--line); border-radius:6px; padding:6px 10px; cursor:pointer; }
+  .pros li { color:var(--acc); } .cons li { color:var(--bad); }
+  ul { margin:6px 0; padding-left:18px; }
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  .bar { height:6px; background:#232733; border-radius:4px; overflow:hidden; width:90px; display:inline-block; vertical-align:middle; }
+  .bar i { display:block; height:100%; background:var(--acc); }
+  .form b { display:inline-block; width:17px; text-align:center; border-radius:3px; margin-right:2px; font-size:11px; color:#000; }
+  .W { background:var(--acc); } .D { background:var(--warn); } .L { background:var(--bad); }
+  .betbox { display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin-top:10px; padding:10px; background:#11141a; border:1px solid var(--line); border-radius:8px; }
+  .betbox label { color:var(--mut); font-size:12px; }
+  .betbox input { width:84px; }
+  .payout { font-weight:600; min-width:170px; }
+  button.paper { background:#2a2f3a; color:var(--text); border:1px solid #3a4150; border-radius:6px; padding:7px 12px; font-weight:600; cursor:pointer; }
+  .placed { color:var(--acc); font-size:12px; font-weight:600; }
+  .won { color:var(--acc); } .lost { color:var(--bad); }
+  @media (max-width:800px){ .grid2 { grid-template-columns:1fr; } }
+  #pending { position:fixed; left:12px; right:12px; bottom:12px; background:#1d2a20; border:1px solid var(--acc); color:var(--text); border-radius:10px; padding:10px 12px; font-size:13px; z-index:20; }
+  @media (max-width:700px){
+    header { flex-wrap:wrap; padding:10px 12px; gap:8px 12px; }
+    nav { order:3; width:100%; overflow-x:auto; }
+    #fund { margin-left:0 !important; order:4; }
+    .status { order:2; max-width:none; }
+    main { padding:12px; }
+    .card { padding:12px; }
+    .card table { display:block; overflow-x:auto; white-space:nowrap; }
+    .card td > .card, .card td > .betbox { white-space:normal; width:calc(100vw - 50px); position:sticky; left:0; margin:6px 0; }
+    .card td > .card table { white-space:nowrap; }
+    .betbox input { width:76px; }
+    .payout { min-width:0; }
+    .big { font-size:24px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <img src="/logo.png" width="30" height="30" alt="" style="border-radius:7px"><h1>Fluni's <span>Bet Scout</span></h1>
+  <nav>
+    <button data-v="today" class="on">Today</button>
+    <button data-v="fixtures">All fixtures</button>
+    <button data-v="tables">Tables</button>
+    <button data-v="bets">My bets</button>
+    <button data-v="settings">Settings</button>
+  </nav>
+  <div id="fund" class="small" style="margin-left:18px;color:var(--mut)"></div>
+  <div class="status"><div id="status">Loading…</div><button class="ghost small" id="refresh">Refresh data</button></div>
+</header>
+<main id="view"></main>
+
+<script>
+let S = null, view = 'today', openId = null, openMk = null;
+const $ = s => document.querySelector(s);
+const pct = x => x == null ? '–' : Math.round(x * 100) + '%';
+const n2 = x => x == null ? '–' : Number(x).toFixed(2);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const ko = iso => new Date(iso).toLocaleString('en-NZ', {weekday:'short', day:'numeric', month:'short', hour:'numeric', minute:'2-digit'});
+const form = f => f ? '<span class="form">' + [...f].map(c => `<b class="${c}">${c}</b>`).join('') + '</span>' : '';
+let REG = [];
+const reg = a => { REG.push(a); return REG.length - 1; };
+const A = i => REG[i];
+const bar = p => `<span class="bar"><i style="width:${Math.round(p*100)}%"></i></span> ${pct(p)}`;
+
+// ---- website mode: same page, data from Cloudflare, actions sent to the PC app ----
+const WEB = !!window.__API;
+let PIN = ''; try { PIN = localStorage.getItem('fbs_pin') || ''; } catch (e) {}
+let PENDING = []; try { PENDING = JSON.parse(localStorage.getItem('fbs_pending') || '[]'); } catch (e) {}
+const savePending = () => { try { localStorage.setItem('fbs_pending', JSON.stringify(PENDING)); } catch (e) {} };
+async function webGet(p) {
+  const r = await fetch(window.__API + p, {headers: {'x-pin': PIN}, cache: 'no-store'});
+  if (r.status === 401) { pinScreen(); throw new Error('pin'); }
+  return r.json();
+}
+async function webSend(a) {
+  try { await fetch(window.__API + '/action', {method: 'POST', headers: {'x-pin': PIN, 'content-type': 'application/json'}, body: JSON.stringify(a)}); a.sent = Date.now(); } catch (e) {}
+}
+const DIRECT = ['/api/place', '/api/bet', '/api/bet/delete', '/api/settings'];
+// fresh bets + settings straight from the cloud (the rest of the page comes from the 10-minute scan)
+function useBets(r) {
+  if (!S || !r || !r.bets) return;
+  const cfg = r.config || {};
+  S.bets = r.bets.filter((x) => !x.deleted);
+  for (const k of ['min_odds', 'max_odds', 'window_hours', 'bankroll', 'unit_pct', 'notify_hour']) if (cfg[k] != null) S.settings[k] = cfg[k];
+  const bank = S.settings.bankroll || 500, pctu = S.settings.unit_pct || 5;
+  const f = {real: bank, paper: bank, pr: 0, pp: 0};
+  for (const b of S.bets) {
+    if (b.profit == null) { if (!b.result) { if (b.paper) f.pp += b.stake; else f.pr += b.stake; } continue; }
+    if (b.paper) f.paper += b.profit; else f.real += b.profit;
+  }
+  const unit = (x) => Math.max(1, Math.round(x * pctu / 100));
+  S.fund = {real: f.real, paper: f.paper, unit_real: unit(f.real), unit_paper: unit(f.paper), start: bank, unit_pct: pctu, avail_real: f.real - f.pr, avail_paper: f.paper - f.pp};
+}
+async function webAction(path, body) {
+  const a = {id: Date.now().toString(36) + Math.random().toString(36).slice(2, 7), path, body: body || {}, at: Date.now()};
+  if (DIRECT.includes(path)) {
+    PENDING.push(a); applyPending(); render(); showPending(); // shows straight away
+    try {
+      const r = await fetch(window.__API + '/action', {method: 'POST', headers: {'x-pin': PIN, 'content-type': 'application/json'}, body: JSON.stringify(a)});
+      const j = await r.json();
+      if (r.ok && j.ok) { PENDING = PENDING.filter((x) => x.id !== a.id); savePending(); useBets(j); render(); showPending(); return j; }
+      if (r.status === 400) { PENDING = PENDING.filter((x) => x.id !== a.id); savePending(); render(); showPending(); alert(j.error || 'Could not save that'); return j; }
+    } catch (e) {}
+    savePending(); showPending(); // no signal - keeps retrying
+    return {ok: false};
+  }
+  PENDING.push(a); savePending(); applyPending(); render(); showPending();
+  await webSend(a); savePending();
+  if (!fastPoll) fastPoll = setTimeout(() => { fastPoll = null; load().catch(() => {}); }, 6000);
+  return {ok: true, queued: true};
+}
+function syncPending() {
+  const acked = new Set((S && S.web && S.web.acked) || []);
+  PENDING = PENDING.filter((a) => !acked.has(a.id) && Date.now() - a.at < 3 * 86400000);
+  for (const a of PENDING) {
+    if (DIRECT.includes(a.path)) {
+      if (!a.sent || Date.now() - a.sent > 15000) {
+        a.sent = Date.now();
+        fetch(window.__API + '/action', {method: 'POST', headers: {'x-pin': PIN, 'content-type': 'application/json'}, body: JSON.stringify(a)})
+          .then((r) => r.json().then((j) => { if (r.ok && j.ok || r.status === 400) { PENDING = PENDING.filter((x) => x.id !== a.id); savePending(); useBets(j); render(); showPending(); } })).catch(() => {});
+      }
+    } else if (!a.sent || Date.now() - a.sent > 90000) webSend(a); // resend until the cloud confirms
+  }
+  savePending(); showPending();
+}
+function showPending() {
+  let el = document.getElementById('pending');
+  if (!el) { el = document.createElement('div'); el.id = 'pending'; document.body.appendChild(el); }
+  el.style.display = PENDING.length ? '' : 'none';
+  el.innerHTML = `⏳ Saving… <span class="mut">${PENDING.some((a) => !DIRECT.includes(a.path)) ? 'about a minute' : 'a second or two (waits for signal)'}</span>`;
+}
+function pinScreen(bad) {
+  $('#view').innerHTML = `<div class="card" style="max-width:380px;margin:40px auto;text-align:center"><b style="font-size:17px">Enter your PIN</b>
+    <div class="mut small" style="margin:6px 0 12px">The PIN for your Fluni's Bet Scout website.</div>
+    <input id="pin" inputmode="numeric" autocomplete="off" maxlength="8" style="font-size:22px;width:150px;text-align:center;letter-spacing:4px">
+    <div style="margin-top:12px"><button class="btn" id="pinok">Open</button></div>${bad ? '<div class="small" style="color:var(--bad);margin-top:8px">Wrong PIN, try again.</div>' : ''}</div>`;
+  const go = () => { PIN = $('#pin').value.trim(); try { localStorage.setItem('fbs_pin', PIN); } catch (e) {} load().catch(() => pinScreen(true)); };
+  $('#pinok').onclick = go; $('#pin').onkeydown = (e) => { if (e.key === 'Enter') go(); };
+  $('#pin').focus();
+}
+async function api(path, body) {
+  if (!WEB) {
+    const r = await fetch(path, body ? {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body)} : {});
+    return r.json();
+  }
+  if (path === '/api/state') return webGet('/state');
+  if (path.startsWith('/api/table')) return webGet('/table?div=' + encodeURIComponent(path.split('div=')[1] || ''));
+  if (path === '/api/open-betcha') { const u = (S.links || {})[body.id]; if (u) window.open(u, '_blank'); return {}; }
+  if (path === '/api/open-url') { window.open(body.u, '_blank'); return {}; }
+  if (path === '/api/quit') return {};
+  return webAction(path, body);
+}
+// show website changes straight away, before the cloud confirms them
+function applyPending() {
+  if (!WEB || !S || !PENDING.length) return;
+  for (const a of PENDING) {
+    const b = a.body || {};
+    if (a.path === '/api/place') {
+      let id = b.id; if (id && id.split('|').length === 4) id += '|BTTS_Y';
+      const ex = (S.bets || []).find((x) => x.id === id && !!x.paper === !!b.paper && !x.result);
+      if (ex) { ex.odds = +b.odds; ex.stake = +b.stake; ex.saving = true; continue; }
+      const mk = (id || '').split('|').slice(4).join('|');
+      const lab = mk.startsWith('G:') ? mk.slice(2).split('::').join(': ').replace(/HOME/g, b.home).replace(/AWAY/g, b.away) : '';
+      (S.bets = S.bets || []).push({id, home: b.home, away: b.away, kickoff: b.kickoff, odds: +b.odds, stake: +b.stake, paper: !!b.paper, p: b.p, label: lab, market: mk, saving: true, placed: ''});
+    } else if (a.path === '/api/bet/delete') {
+      S.bets = (S.bets || []).filter((x) => !(x.id === b.id && !!x.paper === !!b.paper && !x.result));
+    }
+  }
+}
+let fastPoll = null;
+async function load() {
+  if (WEB) {
+    const [st, bt] = await Promise.all([api('/api/state'), webGet('/bets').catch(() => null)]);
+    S = st; useBets(bt); syncPending(); applyPending();
+  } else S = await api('/api/state');
+  $('#status').textContent = S.status + (S.updated ? ' · ' + S.updated : '');
+  if (S.fund) $('#fund').innerHTML = `Fund <b style="color:var(--text)">$${S.fund.real.toFixed(0)}</b> &nbsp;|&nbsp; Available <b style="color:var(--text)">$${S.fund.avail_real.toFixed(0)}</b> &nbsp;|&nbsp; 1u = <b style="color:var(--acc)">$${S.fund.unit_real}</b>`;
+  const sig = JSON.stringify(S) + '|' + PENDING.length + '|' + view;
+  if (sig !== lastSig) { lastSig = sig; render(); }
+  if (S.loading || !S.updated || S.odds_status?.running) setTimeout(load, 2500);
+  if (WEB && PENDING.length && !fastPoll) fastPoll = setTimeout(() => { fastPoll = null; load().catch(() => {}); }, 6000); // check often until saved
+}
+async function setOdds(i, v) { await api('/api/odds', {id:A(i).id, odds:v}); load(); }
+async function delBet(i) { if (!confirm('Remove this bet?')) return; await api('/api/bet/delete', {id:A(i).id, paper:!!A(i).paper}); load(); }
+function toggle(i) { const id = A(i).id; openId = openId === id ? null : id; render(); }
+function toggleMk(i) { const id = A(i).id; openMk = openMk === id ? null : id; render(); }
+async function logBet(i) { const a = A(i), odds = a.betcha;
+  const stake = prompt('Stake ($)?', S.fund?.unit_real ?? 25);
+  if (!stake) return;
+  await api('/api/bet', {id:a.id, home:a.home, away:a.away, kickoff:a.kickoff, odds, stake, p:a.p});
+  view = 'bets'; nav(); load();
+}
+
+function oddsInput(a) {
+  return `<input class="odds" type="number" step="0.01" min="1" placeholder="Betcha" value="${a.betcha ?? ''}"
+           onchange="setOdds(${reg(a)}, this.value)" onclick="event.stopPropagation()">`;
+}
+
+function detail(a) {
+  const s = a.stats;
+  return `<div class="card">
+    <div class="row"><h2 style="margin:0">${esc(a.home)} vs ${esc(a.away)}</h2>
+      <span class="tag">${esc(a.league)}</span><span class="mut">${ko(a.kickoff)}</span></div>
+    <div class="row" style="margin:10px 0">
+      <div><div class="mut small">BTTS chance</div><div class="big">${pct(a.p)}</div></div>
+      <div><div class="mut small">Fair odds</div><div class="big" style="color:var(--text)">${n2(a.fair_odds)}</div></div>
+      <div><div class="mut small">Betcha BTTS Yes</div>${oddsInput(a)}</div>
+      ${a.betcha ? `<div><div class="mut small">Edge</div><div class="big" style="color:${a.p*a.betcha-1>=0?'var(--acc)':'var(--bad)'}">${Math.round((a.p*a.betcha-1)*100)}%</div></div>` : ''}
+    </div>
+
+    <div class="small mut">Goal model ${pct(a.p_model)} · Recent form ${pct(a.p_form)} · Bookie O/U market ${pct(a.p_market)} · Confidence ${a.confidence}</div>
+    <div class="grid2" style="margin-top:12px">
+      <div><b>For BTTS</b><ul class="pros">${a.pros.map(x=>`<li>${esc(x)}</li>`).join('') || '<li style="color:var(--mut)">Nothing stands out</li>'}</ul></div>
+      <div><b>Against BTTS</b><ul class="cons">${a.cons.map(x=>`<li>${esc(x)}</li>`).join('') || '<li style="color:var(--mut)">Nothing stands out</li>'}</ul></div>
+    </div>
+    <table style="margin-top:12px">
+      <tr><th></th><th>${esc(a.home)} (home)</th><th>${esc(a.away)} (away)</th></tr>
+      <tr><td>Table / form</td><td>${a.home_pos ?? '–'}/${a.teams_in_table} ${form(a.home_form)}</td><td>${a.away_pos ?? '–'}/${a.teams_in_table} ${form(a.away_form)}</td></tr>
+      <tr><td>Expected goals (model)</td><td>${n2(a.xg_home)}</td><td>${n2(a.xg_away)}</td></tr>
+      <tr><td>Goals for / against</td><td>${n2(s.home_gf_home)} / ${n2(s.home_ga_home)}</td><td>${n2(s.away_gf_away)} / ${n2(s.away_ga_away)}</td></tr>
+      <tr><td>Scored in</td><td>${pct(s.home_scored_home)}</td><td>${pct(s.away_scored_away)}</td></tr>
+      <tr><td>Clean sheets</td><td>${pct(s.home_cs_home)}</td><td>${pct(s.away_cs_away)}</td></tr>
+      <tr><td>BTTS in their games</td><td>${pct(s.home_btts_home)}</td><td>${pct(s.away_btts_away)}</td></tr>
+      <tr><td>Shots on target</td><td>${n2(s.home_sot_home)}</td><td>${n2(s.away_sot_away)}</td></tr>
+      <tr><td>xG per game</td><td>${n2(s.home_xg_home)}</td><td>${n2(s.away_xg_away)}</td></tr>
+    </table>
+    ${marketsTable(a)}
+    <div class="small mut" style="margin-top:6px">Last 10 home games for ${esc(a.home)}, last 10 away games for ${esc(a.away)}. League BTTS rate ${pct(s.league_btts)}.</div>
+    ${a.h2h.length ? `<div style="margin-top:10px"><b>Head to head</b> <span class="mut small">${a.h2h.map(h=>`${h.date} ${esc(h.home)} ${h.score} ${esc(h.away)}`).join(' · ')}</span></div>` : ''}
+  </div>`;
+}
+
+const MLABEL = {BTTS_Y:'BTTS Yes', BTTS_N:'BTTS No', O25:'Over 2.5 goals', U25:'Under 2.5 goals'};
+const mlabel = k => MLABEL[k] || (k.startsWith('CO_') ? 'Over ' + k.slice(3) + ' corners' : k.startsWith('CU_') ? 'Under ' + k.slice(3) + ' corners' : k);
+const edgeTxt = e => `<span style="color:${e>=0?'var(--acc)':'var(--bad)'}">${e>=0?'+':''}${Math.round(e*100)}%</span>`;
+function tomorrowCard(r) {
+  const head = `<div class="row"><b style="font-size:16px">${r ? 'Best bets for ' + esc(r.for_day) : "Tomorrow's best bets"}</b>
+      ${r ? `<span class="mut small">Scanned ${esc(r.made)} · ${r.checked} games priced</span>` : ''}
+      <span class="mut small" style="margin-left:auto">${S.odds_status.running ? 'Checking Betcha prices… (about 30s a game)' : (S.odds_status.last ? 'Betcha prices checked ' + esc(S.odds_status.last) : '')}</span>
+      <button class="ghost small" onclick="checkOdds()" ${S.odds_status.running ? 'disabled' : ''}>Check Betcha prices</button>
+      <button class="ghost small" onclick="scanNow()">Rescan</button></div>`;
+  if (!r) return `<div class="card">${head}<div class="mut" style="margin-top:8px">First scan runs before ${S.settings.notify_hour}:00 tonight.</div></div>`;
+  return `<div class="card pick">${head}
+    <div class="mut small" style="margin-top:4px">Most likely to win by the stats · every Betcha market we can model (result, goals, BTTS, halves, corners, cards) · singles · odds ${S.settings.min_odds}–${S.settings.max_odds} · one per game.</div>
+    ${r.message ? `<div class="mut" style="margin-top:8px">${esc(r.message)}</div>` : ''}
+    ${r.picks.map(q => `<div style="border-top:1px solid var(--line);margin-top:12px;padding-top:12px">
+      <div class="row"><span class="big" style="font-size:22px;color:${q.rank===1?'var(--acc)':'var(--text)'}">#${q.rank}</span>
+        <div><div style="font-size:17px;font-weight:600"><span class="tag" style="font-size:13px;background:#1f3a2a;color:var(--acc);margin-right:6px">${esc(q.label)}</span>${esc(q.home)} v ${esc(q.away)}</div>
+        <div class="mut small">${esc(q.day)} · ${esc(q.league)} · ${esc(q.kickoff_local)} · Confidence ${esc(q.confidence)}</div></div>
+        <div style="margin-left:auto;text-align:right"><div class="big" style="font-size:26px">${pct(q.p)}</div>${q.p_betcha ? `<div class="small mut">model ${pct(q.p_model)} · ${q.price_from === 'bookies' ? 'bookies' : 'Betcha'} ${pct(q.p_betcha)}</div>` : ''}<div class="small">${q.estimated ? '<span style="color:var(--warn)">est.</span> ' : q.price_from === 'bookies' ? 'bookies avg ' : q.price_from === 'bookies est' ? 'est. from bookies ' : 'Betcha '}@ ${n2(q.price)} · price edge ${edgeTxt(q.edge)}</div></div></div>
+      <ul class="pros">${q.why.map(w=>`<li>${esc(w)}</li>`).join('')}</ul>
+      ${q.risk ? `<ul class="cons"><li>Risk: ${esc(q.risk)}</li></ul>` : ''}
+      ${betBox(q, q.price)}</div>`).join('')}
+    ${r.more && r.more.length ? `<div style="border-top:1px solid var(--line);margin-top:14px;padding-top:10px"><b>Next most likely</b>
+      <table style="margin-top:6px"><tr><th>#</th><th>Bet</th><th>Match</th><th>Kick-off</th><th>Chance</th><th>Odds</th><th>Price edge</th><th></th></tr>
+      ${r.more.map((q, n) => `<tr><td class="mut"><b>#${q.rank || (r.picks.length + n + 1)}</b></td><td>${esc(q.label)}</td><td>${esc(q.home)} v ${esc(q.away)}</td><td class="mut">${esc(q.kickoff_local)}</td><td><b>${pct(q.p)}</b>${q.p_betcha ? ` <span class="mut small">${q.price_from === 'bookies' ? 'bookies' : 'Betcha'} ${pct(q.p_betcha)}</span>` : ''}</td><td>${q.estimated?'est. ':''}${n2(q.price)}</td><td>${edgeTxt(q.edge)}</td>
+        <td><button class="ghost small" onclick="toggleMk(${reg(q)})">Bet</button></td></tr>
+        ${openMk === q.id ? `<tr><td colspan="8">${betBox(q, q.price)}</td></tr>` : ''}`).join('')}</table></div>` : ''}
+  </div>`;
+}
+// How the app's chances hold up: settled bets (real + paper) grouped by the chance the app gave them.
+function calib(all) {
+  const done = all.filter(x => x.p && (x.result === 'WON' || x.result === 'LOST'));
+  const bands = [['70%+', .7, 2], ['60–70%', .6, .7], ['under 60%', 0, .6]].map(([n, lo, hi]) => {
+    const g = done.filter(x => x.p >= lo && x.p < hi), w = g.filter(x => x.result === 'WON').length;
+    const avg = g.length ? g.reduce((t, x) => t + x.p, 0) / g.length : 0;
+    return g.length ? `<tr><td>Rated ${n}</td><td><b>won ${w} of ${g.length}</b> (${pct(w / g.length)})</td><td class="mut">app said ${pct(avg)} on average</td></tr>` : '';
+  }).join('');
+  return `<div class="card"><b>Are the app's chances right?</b>
+    <div class="small mut" style="margin-top:2px">Settled bets (real and paper) grouped by the chance the app gave them. Needs about 30 bets before it means much.</div>
+    ${bands ? `<table style="margin-top:6px">${bands}</table>` : '<div class="mut" style="margin-top:6px">No settled bets yet.</div>'}</div>`;
+}
+let mGroup = 'All';
+function marketsTable(a) {
+  const grp = k => k.startsWith('BTTS') || k.includes('Both Teams to Score') ? 'BTTS' : (k === 'O25' || k === 'U25' || k.includes('Total Goals') || k.includes('to Score')) ? 'Goals'
+    : (k.startsWith('CO_') || k.startsWith('CU_') || k.includes('Corners')) ? 'Corners' : (k.includes('Cards') || k.includes('Red Card')) ? 'Cards' : k.includes('Half') ? 'Halves' : 'Result';
+  const hit = k => { const v = (a.voids || {})[k] || 0; const p = a.markets[k]; return v > 0 && v < 1 ? p / (1 - v) : p; };
+  let keys = Object.keys(a.markets || {}).filter(k => a.prices[k] || (!k.startsWith('C') && !k.startsWith('G:')));
+  const groups = ['All', ...new Set(keys.map(grp))];
+  if (mGroup !== 'All') keys = keys.filter(k => grp(k) === mGroup);
+  keys.sort((x, y) => hit(y) - hit(x));
+  const rows = keys.map(k => {
+    const p = hit(k), pr = a.prices[k], v = (a.voids || {})[k] || 0;
+    const b = {...a, id: a.id + '|' + k, p};
+    const edge = pr ? a.markets[k] * pr + v - 1 : null;
+    const inRange = pr && pr >= S.settings.min_odds && pr <= S.settings.max_odds;
+    return `<tr ${inRange ? '' : 'style="opacity:.55"'}><td>${esc((a.labels || {})[k] || mlabel(k))}${v > 0.001 ? ' <span class="mut small">(refund ' + pct(v) + ')</span>' : ''}</td><td><b>${pct(p)}</b></td><td>${pr ? n2(pr) : '<span class="mut">est. ' + n2(Math.round(93 / p) / 100) + '</span>'}</td><td>${edge !== null ? edgeTxt(edge) : ''}</td>
+      <td><button class="ghost small" onclick="event.stopPropagation();toggleMk(${reg(b)})">Bet</button></td></tr>
+      ${openMk === b.id ? `<tr><td colspan="5">${betBox(b, pr || Math.round(93/p)/100)}</td></tr>` : ''}`;
+  }).join('');
+  const c = (a.market_info || {}).corners;
+  return `<div style="margin-top:12px"><div class="row"><b>All markets</b><span class="mut small">${Object.keys(a.prices || {}).length} Betcha prices · faded = outside your odds range${c ? ` · expected corners ${c.exp.toFixed(1)}` : ''}</span>
+    <select style="margin-left:auto" onclick="event.stopPropagation()" onchange="mGroup=this.value;render()">${groups.map(g => `<option ${g===mGroup?'selected':''}>${g}</option>`).join('')}</select></div>
+    <table style="margin-top:6px"><tr><th>Bet</th><th>Chance</th><th>Betcha</th><th>Price edge</th><th></th></tr>${rows}</table></div>`;
+}
+function rankOf(id) { const r = S.tomorrow; if (!r) return 0; const q = [...(r.picks||[]), ...(r.more||[])].find(q => q.id === id); return q ? q.rank : 0; }
+function existing(id, paper) { return (S.bets || []).find(b => b.id === id && !!b.paper === paper && !b.result); }
+function betBox(a, defOdds) {
+  const i = reg(a);
+  const real = existing(a.id, false), paper = existing(a.id, true);
+  const odds = (real || paper)?.odds ?? a.betcha ?? defOdds ?? '';
+  const stake = (real || paper)?.stake ?? S.fund?.unit_real ?? 25;
+  return `<div class="betbox" id="bb${i}" onclick="event.stopPropagation()">
+    <label>Betcha odds</label><input type="number" step="0.01" min="1" value="${odds}" oninput="pay(${i})" onchange="setOdds(${i}, this.value)">
+    <label>Stake $</label><input type="number" step="1" min="1" value="${stake}" oninput="pay(${i})">
+    <span class="small">${[0.5,1,2].map(u => `<button class="ghost small" onclick="setUnits(${i},${u})">${u}u</button>`).join(' ')}</span>
+    <span class="payout" id="po${i}">${payText(odds, stake)}</span>
+    <button class="btn" onclick="place(${i}, false)">Place bet</button>
+    <button class="paper" onclick="place(${i}, true)">Paper bet</button>
+    <button class="ghost" onclick="api('/api/open-betcha', {id: A(${i}).id})">To Betcha ↗</button>
+    ${real ? `<span class="placed">✓ Placed $${real.stake} @ ${n2(real.odds)}</span>` : ''}
+    ${paper ? `<span class="placed" style="color:var(--blue)">✓ Paper $${paper.stake} @ ${n2(paper.odds)}</span>` : ''}
+  </div>`;
+}
+function payText(odds, stake) {
+  odds = parseFloat(odds); stake = parseFloat(stake);
+  if (!(odds > 1) || !(stake > 0)) return '<span class="mut">Enter odds &amp; stake</span>';
+  const u = S.fund?.unit_real ? ` · ${(stake / S.fund.unit_real).toFixed(1)}u` : '';
+  return `Payout $${(odds * stake).toFixed(2)} <span class="mut small">(profit $${((odds - 1) * stake).toFixed(2)}${u})</span>`;
+}
+function setUnits(i, u) { const st = document.querySelectorAll(`#bb${i} input`)[1]; st.value = Math.max(1, Math.round((S.fund?.unit_real || 25) * u)); pay(i); }
+function pay(i) { const [o, st] = document.querySelectorAll(`#bb${i} input`); $(`#po${i}`).innerHTML = payText(o.value, st.value); }
+async function place(i, paper) {
+  const a = A(i), [o, st] = document.querySelectorAll(`#bb${i} input`);
+  const body = {id:a.id, home:a.home, away:a.away, kickoff:a.kickoff, p:a.p, odds:o.value, stake:st.value, paper, rank: a.rank || rankOf(a.id)};
+  if (WEB) {
+    if (!(parseFloat(o.value) > 1) || !(parseFloat(st.value) > 0)) { alert('Enter odds and a stake first'); return; }
+    if (!paper) { const u = (S.links || {})[a.id]; if (u) window.open(u, '_blank'); }
+    await webAction('/api/place', body);
+    view = 'bets'; nav(); render();
+    return;
+  }
+  const r = await fetch('/api/place', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(body)});
+  if (!r.ok) { alert((await r.json()).error || 'Could not save bet'); return; }
+  load();
+}
+async function checkOdds() { await api('/api/fetch-odds', {}); setTimeout(load, 1000); }
+function breakdown(done) {
+  const grp = x => { if (x.group) return x.group; const k = x.market || x.id.split('|')[4] || 'BTTS_Y'; return k.startsWith('BTTS') ? 'BTTS' : (k === 'O25' || k === 'U25') ? 'Goals' : 'Corners'; };
+  const g = {};
+  for (const x of done) { const k = grp(x); g[k] = g[k] || {n:0, w:0, st:0, pr:0}; g[k].n++; if (x.result === 'WON') g[k].w++; g[k].st += x.stake; g[k].pr += x.profit || 0; }
+  const ks = Object.keys(g); if (ks.length < 2) return '';
+  return `<div class="row small" style="margin-top:8px;gap:22px">${ks.map(k => `<span><b>${k}</b> ${g[k].w}–${g[k].n-g[k].w} · ${g[k].pr<0?'-':''}$${Math.abs(g[k].pr).toFixed(2)} · ROI ${Math.round(g[k].pr/g[k].st*100)}%</span>`).join('')}</div>`;
+}
+async function scanNow() { await api('/api/scan-now', {}); $('#status').textContent = 'Scanning…'; setTimeout(load, 6000); setTimeout(load, 15000); }
+
+function fixtureRows(list) {
+  const best = a => { let b = null; for (const [k, pr] of Object.entries(a.prices || {})) { const e = a.markets[k] * pr - 1; if (!b || e > b.e) b = {k, e, pr}; } return b; };
+  return `<table><tr><th>Kick-off (NZ)</th><th>Match</th><th>League</th><th>BTTS</th><th>Over 2.5</th><th>Corners</th><th>Best price edge at Betcha</th><th>Conf.</th></tr>
+    ${list.map(a => { const b = best(a), c = (a.market_info||{}).corners; return `<tr class="click" onclick="toggle(${reg(a)})">
+      <td class="mut">${ko(a.kickoff)}</td><td>${esc(a.home)} v ${esc(a.away)}</td><td class="mut small">${esc(a.league)}</td>
+      <td>${bar(a.p)}</td><td>${pct((a.markets||{}).O25)}</td><td>${c ? c.exp.toFixed(1) : '–'}</td>
+      <td class="small">${b ? `${esc((a.labels||{})[b.k] || mlabel(b.k))} @ ${n2(b.pr)} ${edgeTxt(b.e)}` : '<span class="mut">not priced</span>'}</td><td class="small mut">${a.confidence}</td></tr>
+      ${openId === a.id ? `<tr><td colspan="8">${detail(a)}</td></tr>` : ''}`; }).join('')}</table>`;
+}
+
+// Re-drawing the page replaces the tables, which used to snap a sideways-scrolled table back to the start.
+// Keep each table's sideways scroll across re-draws, and don't re-draw at all when nothing changed.
+let lastSig = '', lastView = '';
+function render() {
+  const tabs = () => [...document.querySelectorAll('#view table')];
+  const xs = view === lastView ? tabs().map((t) => t.scrollLeft) : [];
+  renderNow();
+  lastView = view;
+  tabs().forEach((t, i) => { if (xs[i]) t.scrollLeft = xs[i]; });
+}
+function renderNow() {
+  REG = [];
+  const v = $('#view');
+  if (!S || !S.updated) { v.innerHTML = `<div class="card">${esc(S ? S.status : 'Loading…')}</div>`; return; }
+  if (view === 'today') {
+        let h = tomorrowCard(S.tomorrow);
+    h += `<div class="small mut" style="margin-top:4px">Other games and their BTTS chances are under All fixtures.</div>`;
+    v.innerHTML = h;
+  } else if (view === 'fixtures') {
+    const leagues = [...new Set(S.fixtures.map(a => a.league))].sort();
+    const f = window._lf || '';
+    const list = S.fixtures.filter(a => !f || a.league === f);
+    v.innerHTML = `<div class="card"><div class="row"><b>Upcoming fixtures by BTTS chance</b>
+      <select onchange="window._lf=this.value;render()"><option value="">All leagues</option>${leagues.map(l=>`<option ${l===f?'selected':''}>${esc(l)}</option>`).join('')}</select></div>
+      ${fixtureRows(list)}</div>`;
+  } else if (view === 'tables') {
+    const div = window._td || 'E0';
+    v.innerHTML = `<div class="card"><select onchange="window._td=this.value;render()">${Object.entries(S.leagues).map(([k,l])=>`<option value="${k}" ${k===div?'selected':''}>${esc(l)}</option>`).join('')}</select><div id="tbl" class="mut">Loading…</div></div>`;
+    api('/api/table?div=' + div).then(rows => {
+      $('#tbl').innerHTML = `<table><tr><th>#</th><th>Team</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GF</th><th>GA</th><th>GD</th><th>Pts</th><th>BTTS</th><th>Form</th></tr>
+        ${rows.map(r=>`<tr><td>${r.pos}</td><td>${esc(r.team)}</td><td>${r.p}</td><td>${r.w}</td><td>${r.d}</td><td>${r.l}</td><td>${r.gf}</td><td>${r.ga}</td><td>${r.gd}</td><td><b>${r.pts}</b></td><td>${r.btts_pct}%</td><td>${form(r.form)}</td></tr>`).join('')}</table>`;
+    });
+  } else if (view === 'bets') {
+    const section = (title, list, paper) => {
+      const fund = paper ? S.fund.paper : S.fund.real, unit = paper ? S.fund.unit_paper : S.fund.unit_real;
+      const b = list.slice().reverse().sort((x, y) => (!!x.result - !!y.result) || ((y.p || 0) - (x.p || 0))), done = b.filter(x => x.result), won = done.filter(x => x.result === 'WON');
+      const staked = done.reduce((t,x)=>t+x.stake,0), profit = done.reduce((t,x)=>t+(x.profit||0),0);
+      const pending = b.filter(x => !x.result).reduce((t,x)=>t+x.stake,0);
+      return `<div class="card"><div class="row"><b style="font-size:16px">${title}</b>
+          <div style="margin-left:auto" class="row">
+          <div><div class="mut small">Record</div><div class="big" style="font-size:22px;color:var(--text)">${won.length}–${done.length-won.length}</div></div>
+          <div><div class="mut small">Strike rate</div><div class="big" style="font-size:22px;color:var(--text)">${done.length?pct(won.length/done.length):'–'}</div></div>
+          <div><div class="mut small">Profit</div><div class="big" style="font-size:22px;color:${profit>=0?'var(--acc)':'var(--bad)'}">${profit<0?'-':''}$${Math.abs(profit).toFixed(2)}</div></div>
+          <div><div class="mut small">ROI</div><div class="big" style="font-size:22px;color:var(--text)">${staked?Math.round(profit/staked*100)+'%':'–'}</div></div>
+          <div><div class="mut small">Pending</div><div class="big" style="font-size:22px;color:var(--text)">$${pending.toFixed(0)}</div></div>
+          <div><div class="mut small">Fund</div><div class="big" style="font-size:22px;color:var(--text)">$${fund.toFixed(0)}</div></div>
+          <div><div class="mut small">Available</div><div class="big" style="font-size:22px;color:var(--text)">$${(paper ? S.fund.avail_paper : S.fund.avail_real).toFixed(0)}</div></div>
+          <div><div class="mut small">1 unit</div><div class="big" style="font-size:22px;color:var(--acc)">$${unit}</div></div></div></div>
+        ${breakdown(done)}<table style="margin-top:10px"><tr><th>#</th><th>Bet</th><th>Match</th><th>Kick-off</th><th>Odds</th><th>Stake</th><th>Payout</th><th>Model</th><th>Result</th><th></th></tr>
+        ${b.map((x, n)=>`<tr><td class="mut"><b>#${n + 1}</b></td><td>${esc(x.label || mlabel(x.id.split('|')[4] || 'BTTS_Y'))}</td><td>${esc(x.home)} v ${esc(x.away)}</td><td class="mut">${x.kickoff && x.kickoff.length > 5 ? ko(x.kickoff) : ''}</td><td>${n2(x.odds)}</td><td>$${x.stake}${x.units ? ' <span class="mut small">' + x.units + 'u</span>' : ''}</td><td>$${(x.stake*x.odds).toFixed(2)}</td><td>${pct(x.p)}</td>
+          <td class="${x.result==='WON'?'won':x.result==='VOID'?'mut':x.result?'lost':'mut'}">${x.result ? x.result+' '+x.score+' ('+(x.profit>=0?'+$':'-$')+Math.abs(x.profit).toFixed(2)+')' : (x.saving ? '⏳ Saving…' : 'Pending')}</td>
+          <td><button class="ghost small" onclick="delBet(${reg(x)})">✕</button></td></tr>`).join('') || `<tr><td class="mut" colspan="10">No ${paper?'paper ':''}bets yet.</td></tr>`}</table></div>`;
+    };
+    v.innerHTML = section('Real bets', S.bets.filter(x => !x.paper), false) + section('Paper bets', S.bets.filter(x => x.paper), true)
+      + calib(S.bets) + `<div class="small mut">Results settle automatically once the score is published, and you get a phone notification.</div>`;
+  } else if (view === 'settings') {
+    setTimeout(showWebsite, 0);
+    const st = S.settings;
+    v.innerHTML = `<div class="card"><table>
+      <tr><td>Daily notification time (24h)</td><td><input id="s_hour" type="number" min="0" max="23.5" step="0.5" value="${st.notify_hour}"></td></tr>
+      <tr><td>Min odds</td><td><input id="s_min" type="number" step="0.01" value="${st.min_odds}"></td></tr>
+      <tr><td>Max odds</td><td><input id="s_max" type="number" step="0.01" value="${st.max_odds}"></td></tr>
+      <tr><td>Today window (hours ahead)</td><td><input id="s_win" type="number" value="${st.window_hours}"></td></tr>
+      <tr><td>Starting fund ($)</td><td><input id="s_bank" type="number" value="${st.bankroll}"></td></tr>
+      <tr><td>1 unit = % of current fund</td><td><input id="s_unit" type="number" step="0.5" value="${st.unit_pct}"> <span class="mut small">now $${S.fund.unit_real} a unit (fund $${S.fund.real.toFixed(0)})</span></td></tr>
+      ${WEB ? '' : `<tr><td>Phone notifications (ntfy topic)</td><td><input id="s_ntfy" placeholder="optional" value="${esc(st.ntfy_topic)}"></td></tr>
+      <tr><td colspan="2" style="padding-top:16px"><b>Phone page &amp; results while your PC is off (GitHub)</b></td></tr>
+      <tr><td>GitHub repository</td><td><input id="s_repo" style="width:260px" value="${esc(st.github_repo || 'fluni05/flunis-bet-scout')}"></td></tr>
+      <tr><td>GitHub access token</td><td><input id="s_tok" style="width:260px" placeholder="paste token" value="${esc(st.github_token || '')}"> <span class="mut small">${esc(S.sync.status)}</span></td></tr>
+      ${S.sync.phone_url ? `<tr><td>Phone page</td><td><a href="#" onclick="api('/api/open-url',{u:'${esc(S.sync.phone_url)}'});return false" style="color:var(--blue)">${esc(S.sync.phone_url)}</a></td></tr>` : ''}
+      <tr><td>Start with Windows</td><td><input id="s_start" type="checkbox" ${st.run_at_startup?'checked':''}></td></tr>
+      <tr><td colspan="2" style="padding-top:16px"><b>Website</b></td></tr>
+      <tr><td>Address</td><td id="w_url" class="mut">…</td></tr>
+      <tr><td>PIN</td><td id="w_pin" class="mut">…</td></tr>`}</table>
+      <div class="row" style="margin-top:10px"><button class="btn" onclick="saveSettings()">Save</button>
+      ${WEB ? '' : `<button class="ghost" onclick="saveSettings().then(scanNow)">Save &amp; send test notification</button>`}
+      <button class="ghost" style="margin-left:auto;${WEB ? 'display:none' : ''}" onclick="if(confirm('Stop Fluni\'s Bet Scout? No notifications until you open it again.')) api('/api/quit',{}).then(()=>document.body.innerHTML='<main><div class=card>Fluni&#39;s Bet Scout stopped. Close this window.</div></main>')">Quit app</button></div></div>`;
+  }
+}
+function showWebsite() {
+  if (WEB || !$('#w_url')) return;
+  api('/api/website').then((w) => {
+    $('#w_url').innerHTML = w.url ? `<a href="#" onclick="api('/api/open-url',{u:'${esc(w.url)}'});return false" style="color:var(--blue)">${esc(w.url)}</a>` : esc(w.status || 'Not online yet');
+    $('#w_pin').innerHTML = `<b style="color:var(--text);letter-spacing:2px">${esc(w.pin || '')}</b> <span class="small">${esc(w.url ? w.status : '')}</span>`;
+  });
+}
+async function saveSettings() {
+  await api('/api/settings', {notify_hour:$('#s_hour').value, min_odds:$('#s_min').value, max_odds:$('#s_max').value,
+    window_hours:$('#s_win').value, bankroll:$('#s_bank').value, unit_pct:$('#s_unit').value,
+    ...(WEB ? {} : {github_repo:$('#s_repo').value, github_token:$('#s_tok').value, ntfy_topic:$('#s_ntfy').value, run_at_startup:$('#s_start').checked})});
+  await load();
+}
+function nav() { document.querySelectorAll('nav button').forEach(b => b.classList.toggle('on', b.dataset.v === view)); }
+document.querySelectorAll('nav button[data-v]').forEach(b => b.onclick = () => { view = b.dataset.v; openId = null; nav(); render(); });
+$('#refresh').onclick = async () => { await api('/api/refresh', {}); setTimeout(load, 800); };
+{ const h = location.hash.slice(1); if (['today', 'fixtures', 'tables', 'bets', 'settings'].includes(h)) { view = h; nav(); } }
+if (WEB) {
+  $('#refresh').textContent = 'Refresh';
+  $('#refresh').onclick = () => load();
+  if (!PIN) pinScreen(); else load().catch(() => {});
+  setInterval(() => { if (!openId && document.visibilityState === 'visible') load().catch(() => {}); }, 60000);
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') load().catch(() => {}); });
+} else {
+  load();
+  setInterval(() => { if (view === 'today' && !openId) load(); }, 300000);
+}
+</script>
+</body>
+</html>
