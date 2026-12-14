@@ -68,7 +68,7 @@
     "p": 0.7244178834081417,
     "placed": "12/12/26 09:07",
     "result": "LOST",
-    "score": "3-2, 8 corners · decided live 77'",
+    "score": "3-2, 8 corners \u00b7 decided live 77'",
     "profit": -50,
     "paper": true,
     "market": "G:AWAY Total Corners 5.5::Under 5.5",
@@ -112,7 +112,7 @@
     "p": 0.724035121833129,
     "placed": "12/12/26 09:10",
     "result": "LOST",
-    "score": "3-0 · decided live 87'",
+    "score": "3-0 \u00b7 decided live 87'",
     "profit": -25,
     "paper": true,
     "market": "G:Over/Under HOME Total Goals 2.5::Under 2.5",
@@ -134,7 +134,7 @@
     "p": 0.6218481838105956,
     "placed": "13/12/26 10:29",
     "result": "WON",
-    "score": "1-0, 4 cards · decided live 39'",
+    "score": "1-0, 4 cards \u00b7 decided live 39'",
     "profit": 12.5,
     "paper": true,
     "market": "G:HOME Over/Under Total Cards 1.5::Over 1.5",
@@ -142,7 +142,8 @@
     "group": "Cards",
     "units": 1.14,
     "rank": 1,
-    "updated": "2026-12-13T19:11:31.448362583Z"
+    "updated": "2026-12-14T05:39:31.000Z",
+    "deleted": true
   },
   {
     "id": "T1|20261213|Rizespor|Buyuksehyr|BTTS_Y",
@@ -163,7 +164,8 @@
     "group": "BTTS",
     "units": 1.14,
     "rank": 2,
-    "updated": "2026-12-14T04:13:53.428571324Z"
+    "updated": "2026-12-14T05:39:31.000Z",
+    "deleted": true
   },
   {
     "id": "B1|20261213|Gent|St Truiden|G:Total Cards Over/Under 4.5::Under 4.5",
@@ -176,7 +178,7 @@
     "p": 0.6217745333720012,
     "placed": "13/12/26 10:30",
     "result": "LOST",
-    "score": "2-2, 6 cards · decided live 90'+4'",
+    "score": "2-2, 6 cards \u00b7 decided live 90'+4'",
     "profit": -25,
     "paper": true,
     "market": "G:Total Cards Over/Under 4.5::Under 4.5",
@@ -184,7 +186,8 @@
     "group": "Cards",
     "units": 1.14,
     "rank": 3,
-    "updated": "2026-12-13T20:06:48.502741391Z"
+    "updated": "2026-12-14T05:39:31.000Z",
+    "deleted": true
   },
   {
     "id": "I2|20261213|Modena|Catanzaro|G:HOME Over/Under Total Cards 1.5::Over 1.5",
