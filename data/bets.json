@@ -298,8 +298,7 @@
     "group": "Corners",
     "units": 1,
     "rank": 2,
-    "updated": "2026-12-14T08:12:09.750Z",
-    "deleted": false
+    "updated": "2026-12-14T08:12:09.750Z"
   },
   {
     "id": "G1|20261214|Kifisia|OFI Crete|G:Second Half Double Chance::AWAY or Draw",
@@ -317,8 +316,8 @@
     "group": "Halves",
     "units": 1,
     "rank": 3,
-    "updated": "2026-12-14T08:11:52.606Z",
-    "deleted": true
+    "deleted": true,
+    "updated": "2026-12-14T08:11:52.606Z"
   },
   {
     "id": "NBA|20261215|Houston Rockets|New York Knicks|S:H2H::HOME",
@@ -330,12 +329,13 @@
     "stake": 25,
     "p": 0.653877553198328,
     "placed": "14/12/26 21:11",
+    "paper": true,
     "market": "S:H2H::HOME",
     "label": "Houston Rockets to win",
-    "updated": "2026-12-14T08:11:58.115Z",
+    "group": "Other sports",
     "units": 0.96,
-    "paper": true,
-    "rank": 2
+    "rank": 2,
+    "updated": "2026-12-14T08:11:58.115Z"
   },
   {
     "id": "T1|20261214|Gaziantep|Besiktas|G:Both teams 3+ Corners::Yes",
@@ -349,9 +349,9 @@
     "placed": "14/12/26 21:12",
     "market": "G:Both teams 3+ Corners::Yes",
     "label": "Both teams 3+ Corners: Yes",
-    "updated": "2026-12-14T08:12:01.052Z",
+    "group": "Corners",
     "units": 1,
     "rank": 3,
-    "deleted": false
+    "updated": "2026-12-14T08:12:01.052Z"
   }
 ]
