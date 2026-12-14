@@ -154,13 +154,16 @@
     "stake": 25,
     "p": 0.6217852715581339,
     "placed": "13/12/26 10:29",
+    "result": "LOST",
+    "score": "2-0",
+    "profit": -25,
     "paper": true,
     "market": "BTTS_Y",
     "label": "BTTS Yes",
     "group": "BTTS",
     "units": 1.14,
     "rank": 2,
-    "updated": "2026-12-12T21:29:57.160Z"
+    "updated": "2026-12-14T04:13:53.428571324Z"
   },
   {
     "id": "B1|20261213|Gent|St Truiden|G:Total Cards Over/Under 4.5::Under 4.5",
