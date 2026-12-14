@@ -277,5 +277,22 @@
     "units": 1,
     "paper": true,
     "rank": 1
+  },
+  {
+    "id": "T1|20261214|Gaziantep|Besiktas|G:Both teams 3+ Corners::Yes",
+    "div": "T1",
+    "home": "Gaziantep",
+    "away": "Besiktas",
+    "kickoff": "2026-12-14T17:00:00Z",
+    "odds": 1.53,
+    "stake": 25,
+    "p": 0.6535542109552781,
+    "placed": "14/12/26 18:35",
+    "market": "G:Both teams 3+ Corners::Yes",
+    "label": "Both teams 3+ Corners: Yes",
+    "updated": "2026-12-14T05:35:15.641Z",
+    "units": 1,
+    "paper": true,
+    "rank": 2
   }
 ]
