@@ -4,8 +4,7 @@ on:
     branches: [main]
     paths: ['site/**', 'web/index.html', '.github/workflows/site-deploy.yml']
   workflow_dispatch:
-  schedule:
-    - cron: '23 * * * *' # picks up the email domain once Resend has checked it
+  # on hold: add back "schedule: - cron: '23 * * * *'" when the accounts website goes live (picks up the email domain)
 permissions:
   contents: write
 concurrency:
