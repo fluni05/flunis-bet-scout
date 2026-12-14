@@ -1,6 +1,6 @@
 # Fluni's Bet Scout - My bets
 
-_Updated Mon 14 Dec 6:45pm NZ_
+_Updated Mon 14 Dec 9:12pm NZ_
 
 ## Real bets
 
@@ -19,8 +19,8 @@ _No bets yet._
 | # | Bet | Match | Odds | Stake | Result |
 |---|---|---|---|---|---|
 | #1 | Both teams 3+ Corners: Yes | Benfica v Sp Braga<br>Tue 15 Dec 9:15am | 1.53 | $25 | ⏳ Pending |
-| #2 | Both teams 3+ Corners: Yes | Gaziantep v Besiktas<br>Tue 15 Dec 6:00am | 1.53 | $25 | ⏳ Pending |
-| #3 | Second Half Double Chance: OFI Crete or Draw | Kifisia v OFI Crete<br>Tue 15 Dec 6:00am | 1.53 | $25 | ⏳ Pending |
+| #2 | Houston Rockets to win | Houston Rockets v New York Knicks<br>Tue 15 Dec 2:30pm | 1.56 | $25 | ⏳ Pending |
+| #3 | Both teams 3+ Corners: Yes | Gaziantep v Besiktas<br>Tue 15 Dec 6:00am | 1.53 | $25 | ⏳ Pending |
 | #4 | Leicester to Score in Both Halves: No | Leicester v Sheffield Weds<br>Fri 11 Dec 9:00am | 1.60 | $25 | ✅ WON 2-0 (+$15.00) |
 | #5 | Over/Under Total Goals 3.5: Under 3.5 | Leicester v Sheffield Weds<br>Fri 11 Dec 9:00am | 1.57 | $13 | ✅ WON 2-0 (+$7.41) |
 | #6 | Over/Under Total Goals First Half 1.5: Under 1.5 | Leicester v Sheffield Weds<br>Fri 11 Dec 9:00am | 1.57 | $13 | ✅ WON 2-0 (+$7.41) |
