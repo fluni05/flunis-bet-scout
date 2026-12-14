@@ -349,8 +349,9 @@
     "placed": "14/12/26 21:12",
     "market": "G:Both teams 3+ Corners::Yes",
     "label": "Both teams 3+ Corners: Yes",
-    "updated": "2026-12-14T08:11:59.564Z",
+    "updated": "2026-12-14T08:12:01.052Z",
     "units": 1,
-    "rank": 3
+    "rank": 3,
+    "deleted": false
   }
 ]
