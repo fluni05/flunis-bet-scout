@@ -274,13 +274,16 @@
     "stake": 25,
     "p": 0.656850833925346,
     "placed": "14/12/26 18:35",
+    "result": "WON",
+    "score": "2-2, 6 corners · decided live 68'",
+    "profit": 13.25,
     "paper": true,
     "market": "G:Both teams 3+ Corners::Yes",
     "label": "Both teams 3+ Corners: Yes",
     "group": "Corners",
     "units": 1,
     "rank": 1,
-    "updated": "2026-12-14T08:15:37.084Z"
+    "updated": "2026-12-14T21:42:44.014861507Z"
   },
   {
     "id": "T1|20261214|Gaziantep|Besiktas|G:Both teams 3+ Corners::Yes",
