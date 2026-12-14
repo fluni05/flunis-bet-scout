@@ -220,8 +220,8 @@
     "group": "Halves",
     "units": 0.96,
     "rank": 1,
-    "updated": "2026-12-14T04:27:20.542Z",
-    "deleted": true
+    "deleted": true,
+    "updated": "2026-12-14T04:27:20.542Z"
   },
   {
     "id": "I1|20261214|Atalanta|Genoa|G:Half Time Draw No Bet::HOME",
@@ -239,8 +239,8 @@
     "group": "Halves",
     "units": 0.96,
     "rank": 2,
-    "updated": "2026-12-14T04:27:25.595Z",
-    "deleted": true
+    "deleted": true,
+    "updated": "2026-12-14T04:27:25.595Z"
   },
   {
     "id": "F2|20261214|Sochaux|Montpellier|G:HOME Total Corners 6.5::Under 6.5",
@@ -258,7 +258,7 @@
     "group": "Corners",
     "units": 0.96,
     "rank": 3,
-    "updated": "2026-12-14T04:27:28.026Z",
-    "deleted": true
+    "deleted": true,
+    "updated": "2026-12-14T04:27:28.026Z"
   }
 ]
