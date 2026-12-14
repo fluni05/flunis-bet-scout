@@ -383,6 +383,41 @@ function scout() {
   const b = $('#scout'); b.textContent = 'Scanning…'; b.disabled = true;
   load().catch(() => {}).finally(() => { b.textContent = 'Scan for locks'; b.disabled = false; lastSig = ''; render(); });
 }
+// Plays the top picks 10,000 times (each game independent) to show how a day - and a month of days
+// like it - is likely to go at 1 unit a bet. Uses the app's chances, and Betcha's for comparison.
+function outlook(picks) {
+  const ps = picks.filter((q) => q.p > 0 && q.price > 1);
+  if (ps.length < 2) return '';
+  const stake = (S.fund && S.fund.unit_paper) || 10, N = 10000;
+  const run = (chance) => {
+    const wins = new Array(ps.length + 1).fill(0);
+    let tot = 0;
+    for (let i = 0; i < N; i++) {
+      let w = 0, pr = 0;
+      for (const q of ps) { if (Math.random() < chance(q)) { w++; pr += stake * (q.price - 1); } else pr -= stake; }
+      wins[w]++; tot += pr;
+    }
+    const month = [];
+    for (let i = 0; i < 2000; i++) { // 30 days of picks like these
+      let m = 0;
+      for (let d = 0; d < 30; d++) for (const q of ps) m += Math.random() < chance(q) ? stake * (q.price - 1) : -stake;
+      month.push(m);
+    }
+    month.sort((a, b) => a - b);
+    return {wins: wins.map((x) => x / N), avg: tot / N, lo: month[200], hi: month[1800], up: month.filter((m) => m > 0).length / month.length};
+  };
+  const app = run((q) => q.p), bk = ps.every((q) => q.p_betcha) ? run((q) => q.p_betcha) : null;
+  const money = (v) => (v < 0 ? '-$' : '+$') + Math.abs(v).toFixed(2);
+  const k = ps.length;
+  return `<div style="border-top:1px solid var(--line);margin-top:14px;padding-top:10px"><b>If you bet all ${k} (simulated 10,000 times)</b>
+    <div class="small mut" style="margin-top:2px">$${stake} each (1 unit). Uses the app's chances${bk ? ', with Betcha\'s chances for comparison' : ''}.</div>
+    <table style="margin-top:6px"><tr><td>All ${k} win</td><td><b>${pct(app.wins[k])}</b></td></tr>
+      <tr><td>${k - 1} of ${k} win</td><td><b>${pct(app.wins[k - 1])}</b></td></tr>
+      <tr><td>${k - 2 ? k - 2 + ' of ' + k + ' win' : 'None win'}</td><td><b>${pct(app.wins[k - 2])}</b></td></tr>
+      ${k > 2 ? `<tr><td>None win</td><td><b>${pct(app.wins[0])}</b></td></tr>` : ''}
+      <tr><td>Average result for the day</td><td><b style="color:var(${app.avg >= 0 ? '--acc' : '--bad'})">${money(app.avg)}</b>${bk ? ` <span class="mut small">Betcha's view ${money(bk.avg)}</span>` : ''}</td></tr>
+      <tr><td>A month of picks like these</td><td><b>${money(app.lo)} to ${money(app.hi)}</b> <span class="mut small">(8 in 10 months land here · up after a month ${pct(app.up)}${bk ? ' · Betcha\'s view ' + pct(bk.up) : ''})</span></td></tr></table></div>`;
+}
 function tomorrowCard(r) {
   const head = `<div class="row"><b style="font-size:16px">${r ? 'Best bets for ' + esc(r.for_day) : "Tomorrow's best bets"}</b>
       ${r ? `<span class="mut small">Scanned ${esc(r.made)} · ${r.checked} games priced</span>` : ''}
@@ -401,6 +436,7 @@ function tomorrowCard(r) {
       <ul class="pros">${q.why.map(w=>`<li>${esc(w)}</li>`).join('')}</ul>
       ${q.risk ? `<ul class="cons"><li>Risk: ${esc(q.risk)}</li></ul>` : ''}
       ${betBox(q, q.price)}</div>`).join('')}
+    ${outlook(r.picks)}
     ${r.more && r.more.length ? `<div style="border-top:1px solid var(--line);margin-top:14px;padding-top:10px"><b>Next most likely</b>
       <table style="margin-top:6px"><tr><th>#</th><th>Bet</th><th>Match</th><th>Kick-off</th><th>Chance</th><th>Odds</th><th>Price edge</th><th></th></tr>
       ${r.more.map((q, n) => `<tr><td class="mut"><b>#${q.rank || (r.picks.length + n + 1)}</b></td><td>${esc(q.label)}</td><td>${esc(q.home)} v ${esc(q.away)}</td><td class="mut">${esc(q.kickoff_local)}</td><td><b>${pct(q.p)}</b>${q.p_betcha ? ` <span class="mut small">${q.price_from === 'bookies' ? 'bookies' : 'Betcha'} ${pct(q.p_betcha)}</span>` : ''}</td><td>${q.estimated?'est. ':''}${n2(q.price)}</td><td>${edgeTxt(q.edge)}</td>
