@@ -1,0 +1,25 @@
+name: Preview picks
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      TZ: Pacific/Auckland
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: bin
+      - uses: actions/cache/restore@v4
+        with:
+          path: .fdcache
+          key: fd-${{ github.run_id }}
+          restore-keys: fd-
+      - name: Show what tomorrow's picks would be (changes nothing)
+        run: ./bin/scout-cloud --brain
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          FBS_CACHE: ${{ github.workspace }}/.fdcache
+          BRAIN_PREVIEW: "1"
