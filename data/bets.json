@@ -319,5 +319,22 @@
     "rank": 3,
     "updated": "2026-12-14T08:11:52.606Z",
     "deleted": true
+  },
+  {
+    "id": "NBA|20261215|Houston Rockets|New York Knicks|S:H2H::HOME",
+    "div": "NBA",
+    "home": "Houston Rockets",
+    "away": "New York Knicks",
+    "kickoff": "2026-12-15T01:30:00Z",
+    "odds": 1.56,
+    "stake": 25,
+    "p": 0.653877553198328,
+    "placed": "14/12/26 21:11",
+    "market": "S:H2H::HOME",
+    "label": "Houston Rockets to win",
+    "updated": "2026-12-14T08:11:58.115Z",
+    "units": 0.96,
+    "paper": true,
+    "rank": 2
   }
 ]
