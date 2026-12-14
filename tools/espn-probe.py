@@ -5,27 +5,26 @@ def get(u):
     try:
         with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=30) as r: return json.load(r)
     except Exception as e: return {'error': str(e)}
-today = datetime.date.today()
-rng = lambda a, b: (today + datetime.timedelta(days=a)).strftime('%Y%m%d') + '-' + (today + datetime.timedelta(days=b)).strftime('%Y%m%d')
+t = datetime.date.today(); f = lambda n: (t + datetime.timedelta(days=n)).strftime('%Y%m%d')
 B = 'https://site.api.espn.com/apis/site/v2/sports/'
-for path in ['soccer/eng.1', 'basketball/nba', 'football/nfl', 'hockey/nhl', 'mma/ufc', 'rugby-league/3', 'rugby/242041', 'rugby/164205', 'rugby/267979', 'cricket/8044', 'basketball/nbl', 'australian-football/afl', 'baseball/mlb', 'tennis/atp', 'soccer/aus.1']:
-    for label, dates in [('next 7d', rng(0, 7)), ('past 30d', rng(-30, -1))]:
-        d = get(B + path + '/scoreboard?dates=' + dates)
-        if 'error' in d:
-            d = get(B + path + '/scoreboard?limit=100&dates=' + dates)
-        if 'error' in d:
-            d2 = get(B + path + '/scoreboard')
-            print(path, label, 'ERROR', d['error'][:60], '| plain scoreboard:', 'ok events=' + str(len(d2.get('events', []))) if 'error' not in d2 else d2['error'][:40]); continue
-        ev = d.get('events', [])
-        lg = (d.get('leagues') or [{}])[0].get('name', '?')
-        odds = [e for e in ev if (e.get('competitions') or [{}])[0].get('odds')]
-        ex = ''
-        if odds:
-            o = odds[0]['competitions'][0]['odds'][0]
-            ex = json.dumps({k: o.get(k) for k in ['provider', 'details', 'overUnder', 'spread', 'homeTeamOdds', 'awayTeamOdds', 'moneyline'] if k in o})[:400]
-        names = ''
-        if ev:
-            c = ev[0]['competitions'][0]['competitors']
-            names = ' v '.join((x.get('team') or x.get('athlete') or {}).get('displayName', '?') for x in c) + ' ' + ev[0].get('date', '')
-        print(f'{path:24} {lg[:28]:28} {label:9} events={len(ev):4} with_odds={len(odds):4} | {names[:70]}')
-        if ex and label == 'next 7d': print('    odds example:', ex)
+def desc(e):
+    c = e['competitions'][0]
+    names = ' v '.join((x.get('team') or x.get('athlete') or {}).get('displayName', '?') + ('(' + str(x.get('score')) + ')' if x.get('score') not in (None, '') else '') for x in c['competitors'])
+    o = (c.get('odds') or [{}])[0]
+    odds = {k: o.get(k) for k in ['details', 'overUnder', 'spread'] if o.get(k) is not None}
+    if o.get('homeTeamOdds'): odds['ml'] = (o['homeTeamOdds'].get('moneyLine'), o.get('awayTeamOdds', {}).get('moneyLine'))
+    if o.get('provider'): odds['by'] = o['provider'].get('name')
+    return f"{e.get('date','')[:16]} {e['status']['type']['name'][:14]:14} {names[:60]} {json.dumps(odds)[:160]}"
+for path in ['basketball/nba', 'football/nfl', 'hockey/nhl', 'mma/ufc', 'rugby-league/3', 'rugby/242041', 'rugby/164205', 'cricket/8044', 'basketball/nbl', 'soccer/eng.1']:
+    d = get(B + path + '/scoreboard')
+    lg = (d.get('leagues') or [{}])[0]
+    print(f"== {path}: {lg.get('name','?')} | season {lg.get('season',{}).get('year')} {lg.get('season',{}).get('type',{}).get('name','')} | events {len(d.get('events',[]))}")
+    for e in d.get('events', [])[:3]: print('   ', desc(e))
+    for q in [f(1), f(-3), f(-3) + '-' + f(-1)]:
+        x = get(B + path + '/scoreboard?dates=' + q)
+        print(f"    dates={q}: " + ('ERR ' + x['error'][:40] if 'error' in x else f"{len(x.get('events',[]))} events"))
+# a team's full schedule (history) - for ratings
+x = get(B + 'basketball/nba/teams/13/schedule')
+print('nba team schedule:', 'ERR' if 'error' in x else len(x.get('events', [])), 'events')
+x = get('https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events?dates=' + f(-30) + '-' + f(-1) + '&limit=1000')
+print('core api range:', 'ERR ' + x['error'][:40] if 'error' in x else x.get('count'))
