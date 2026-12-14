@@ -233,6 +233,13 @@ async function auth(env, req, path, ip) {
 // ---------------------------------------------------------------- bets (same shapes as the old app)
 const nzPlaced = () => { const p = Object.fromEntries(new Intl.DateTimeFormat('en-GB', {timeZone: 'Pacific/Auckland', day: '2-digit', month: '2-digit', year: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false}).formatToParts(new Date()).map((x) => [x.type, x.value])); return p.day + '/' + p.month + '/' + p.year + ' ' + p.hour + ':' + p.minute; };
 function keyLabel(k, home, away) {
+  if (k.startsWith('S:')) { // NBA / NFL / NHL
+    const p = k.slice(2).split('::'), team = p[1] === 'AWAY' ? away : home, ln = parseFloat(p[2] || '0');
+    if (p[0] === 'H2H') return team + ' to win';
+    if (p[0] === 'LINE') return team + ' ' + (ln > 0 ? '+' : '') + ln + ' (line)';
+    if (p[0] === 'TOT') return (p[1] === 'OVER' ? 'Over ' : 'Under ') + ln;
+    return k;
+  }
   if (!k.startsWith('G:')) return '';
   const p = k.slice(2).split('::'); if (p.length !== 2) return k;
   const rep = (x) => x.split('HOME').join(home).split('AWAY').join(away);

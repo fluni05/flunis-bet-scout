@@ -419,6 +419,8 @@ function outlook(picks) {
       <tr><td>Average result for the day</td><td><b style="color:var(${app.avg >= 0 ? '--acc' : '--bad'})">${money(app.avg)}</b>${bk ? ` <span class="mut small">Betcha's view ${money(bk.avg)}</span>` : ''}</td></tr>
       <tr><td>A month of picks like these</td><td><b>${money(app.lo)} to ${money(app.hi)}</b> <span class="mut small">(8 in 10 months land here · up after a month ${pct(app.up)}${bk ? ' · Betcha\'s view ' + pct(bk.up) : ''})</span></td></tr></table></div>`;
 }
+const srcWord = (q) => ({'bookies': 'bookies', 'bookies est': 'bookies', 'US bookies': 'US bookies'})[q.price_from] || 'Betcha';
+const priceWord = (q) => ({'bookies': 'bookies avg ', 'bookies est': 'est. from bookies ', 'US bookies': 'US bookies '})[q.price_from] || 'Betcha ';
 function tomorrowCard(r) {
   const head = `<div class="row"><b style="font-size:16px">${r ? 'Best bets for ' + esc(r.for_day) : "Tomorrow's best bets"}</b>
       ${r ? `<span class="mut small">Scanned ${esc(r.made)} · ${r.checked} games priced</span>` : ''}
@@ -427,20 +429,20 @@ function tomorrowCard(r) {
       <button class="ghost small" onclick="scanNow()">Rescan</button>`}</div>`;
   if (!r) return `<div class="card">${head}<div class="mut" style="margin-top:8px">First scan runs before ${S.settings.notify_hour}:00 tonight.</div></div>`;
   return `<div class="card pick">${head}
-    <div class="mut small" style="margin-top:4px">Most likely to win by the stats · every Betcha market we can model (result, goals, BTTS, halves, corners, cards) · singles · odds ${S.settings.min_odds}–${S.settings.max_odds} · one per game.</div>
+    <div class="mut small" style="margin-top:4px">Most likely to win by the stats · football (result, goals, BTTS, halves, corners, cards) + NBA, NFL and NHL (win, line, total) · singles · odds ${S.settings.min_odds}–${S.settings.max_odds} · one per game.</div>
     ${r.message ? `<div class="mut" style="margin-top:8px">${esc(r.message)}</div>` : ''}
     ${r.picks.map(q => `<div style="border-top:1px solid var(--line);margin-top:12px;padding-top:12px">
       <div class="row"><span class="big" style="font-size:22px;color:${q.rank===1?'var(--acc)':'var(--text)'}">#${q.rank}</span>
         <div><div style="font-size:17px;font-weight:600"><span class="tag" style="font-size:13px;background:#1f3a2a;color:var(--acc);margin-right:6px">${esc(q.label)}</span>${esc(q.home)} v ${esc(q.away)}</div>
         <div class="mut small">${esc(q.day)} · ${esc(q.league)} · ${esc(q.kickoff_local)} · Confidence ${esc(q.confidence)}</div></div>
-        <div style="margin-left:auto;text-align:right"><div class="big" style="font-size:26px">${pct(q.p)}</div>${q.p_betcha ? `<div class="small mut">model ${pct(q.p_model)} · ${q.price_from === 'bookies' ? 'bookies' : 'Betcha'} ${pct(q.p_betcha)}</div>` : ''}<div class="small">${q.estimated ? '<span style="color:var(--warn)">est.</span> ' : q.price_from === 'bookies' ? 'bookies avg ' : q.price_from === 'bookies est' ? 'est. from bookies ' : 'Betcha '}@ ${n2(q.price)} · price edge ${edgeTxt(q.edge)}</div></div></div>
+        <div style="margin-left:auto;text-align:right"><div class="big" style="font-size:26px">${pct(q.p)}</div>${q.p_betcha ? `<div class="small mut">model ${pct(q.p_model)} · ${srcWord(q)} ${pct(q.p_betcha)}</div>` : ''}<div class="small">${q.estimated ? '<span style="color:var(--warn)">est.</span> ' : priceWord(q)}@ ${n2(q.price)} · price edge ${edgeTxt(q.edge)}</div></div></div>
       <ul class="pros">${q.why.map(w=>`<li>${esc(w)}</li>`).join('')}</ul>
       ${q.risk ? `<ul class="cons"><li>Risk: ${esc(q.risk)}</li></ul>` : ''}
       ${betBox(q, q.price)}</div>`).join('')}
     ${outlook(r.picks)}
     ${r.more && r.more.length ? `<div style="border-top:1px solid var(--line);margin-top:14px;padding-top:10px"><b>Next most likely</b>
       <table style="margin-top:6px"><tr><th>#</th><th>Bet</th><th>Match</th><th>Kick-off</th><th>Chance</th><th>Odds</th><th>Price edge</th><th></th></tr>
-      ${r.more.map((q, n) => `<tr><td class="mut"><b>#${q.rank || (r.picks.length + n + 1)}</b></td><td>${esc(q.label)}</td><td>${esc(q.home)} v ${esc(q.away)}</td><td class="mut">${esc(q.kickoff_local)}</td><td><b>${pct(q.p)}</b>${q.p_betcha ? ` <span class="mut small">${q.price_from === 'bookies' ? 'bookies' : 'Betcha'} ${pct(q.p_betcha)}</span>` : ''}</td><td>${q.estimated?'est. ':''}${n2(q.price)}</td><td>${edgeTxt(q.edge)}</td>
+      ${r.more.map((q, n) => `<tr><td class="mut"><b>#${q.rank || (r.picks.length + n + 1)}</b></td><td>${esc(q.label)}</td><td>${esc(q.home)} v ${esc(q.away)}</td><td class="mut">${esc(q.kickoff_local)}</td><td><b>${pct(q.p)}</b>${q.p_betcha ? ` <span class="mut small">${srcWord(q)} ${pct(q.p_betcha)}</span>` : ''}</td><td>${q.estimated?'est. ':''}${n2(q.price)}</td><td>${edgeTxt(q.edge)}</td>
         <td><button class="ghost small" onclick="toggleMk(${reg(q)})">Bet</button></td></tr>
         ${openMk === q.id ? `<tr><td colspan="8">${betBox(q, q.price)}</td></tr>` : ''}`).join('')}</table></div>` : ''}
   </div>`;
