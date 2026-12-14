@@ -280,8 +280,8 @@
     "group": "Corners",
     "units": 1,
     "rank": 1,
-    "updated": "2026-12-14T08:15:23.880Z",
-    "deleted": true
+    "deleted": true,
+    "updated": "2026-12-14T08:15:23.880Z"
   },
   {
     "id": "T1|20261214|Gaziantep|Besiktas|G:Both teams 3+ Corners::Yes",
@@ -299,8 +299,7 @@
     "group": "Corners",
     "units": 1,
     "rank": 2,
-    "updated": "2026-12-14T08:15:09.122Z",
-    "deleted": false
+    "updated": "2026-12-14T08:15:09.122Z"
   },
   {
     "id": "G1|20261214|Kifisia|OFI Crete|G:Second Half Double Chance::AWAY or Draw",
