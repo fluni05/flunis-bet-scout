@@ -297,5 +297,22 @@
     "rank": 2,
     "updated": "2026-12-14T05:35:51.170Z",
     "deleted": false
+  },
+  {
+    "id": "G1|20261214|Kifisia|OFI Crete|G:Second Half Double Chance::AWAY or Draw",
+    "div": "G1",
+    "home": "Kifisia",
+    "away": "OFI Crete",
+    "kickoff": "2026-12-14T17:00:00Z",
+    "odds": 1.53,
+    "stake": 25,
+    "p": 0.6276001238125917,
+    "placed": "14/12/26 18:35",
+    "market": "G:Second Half Double Chance::AWAY or Draw",
+    "label": "Second Half Double Chance: OFI Crete or Draw",
+    "updated": "2026-12-14T05:35:52.426Z",
+    "units": 1,
+    "paper": true,
+    "rank": 3
   }
 ]
