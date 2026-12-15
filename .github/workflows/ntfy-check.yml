@@ -1,5 +1,10 @@
 name: Notification check
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      send_test:
+        description: 'Also send a test notification'
+        default: 'no' 
 jobs:
   check:
     runs-on: ubuntu-latest
@@ -17,3 +22,9 @@ jobs:
             t=datetime.datetime.fromtimestamp(m['time'],datetime.timezone(datetime.timedelta(hours=13)))
             print(t.strftime('%a %d %b %H:%M'), '|', m.get('title','')[:80])
           "
+      - name: Send a test notification
+        if: ${{ inputs.send_test == 'yes' }}
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          curl -s -o /dev/null -w "%{http_code}\n" -H "Content-Type: application/json" -d "{\"topic\":\"$NTFY_TOPIC\",\"title\":\"Test: Bet Scout notifications work\",\"message\":\"If you see this, the daily picks and results can reach your phone.\",\"tags\":[\"soccer\"]}" https://ntfy.sh/
