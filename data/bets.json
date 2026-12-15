@@ -436,5 +436,22 @@
     "units": 1,
     "rank": 3,
     "updated": "2026-12-15T20:48:02.472Z"
+  },
+  {
+    "id": "NHL|20261216|Buffalo Sabres|Calgary Flames|S:H2H::HOME",
+    "div": "NHL",
+    "home": "Buffalo Sabres",
+    "away": "Calgary Flames",
+    "kickoff": "2026-12-16T00:00:00Z",
+    "odds": 1.74,
+    "stake": 25,
+    "p": 0.5898991784534501,
+    "placed": "16/12/26 11:16",
+    "market": "S:H2H::HOME",
+    "label": "Buffalo Sabres to win",
+    "updated": "2026-12-15T22:16:36.866Z",
+    "units": 1,
+    "paper": true,
+    "rank": 2
   }
 ]
