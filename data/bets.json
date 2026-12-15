@@ -418,5 +418,22 @@
     "rank": 3,
     "updated": "2026-12-15T20:47:57.005Z",
     "deleted": false
+  },
+  {
+    "id": "NHL|20261216|Columbus Blue Jackets|Carolina Hurricanes|S:TOT::UNDER::6.5",
+    "div": "NHL",
+    "home": "Columbus Blue Jackets",
+    "away": "Carolina Hurricanes",
+    "kickoff": "2026-12-16T00:00:00Z",
+    "odds": 1.77,
+    "stake": 25,
+    "p": 0.573322632830571,
+    "placed": "16/12/26 09:48",
+    "market": "S:TOT::UNDER::6.5",
+    "label": "Under 6.5",
+    "updated": "2026-12-15T20:48:02.472Z",
+    "units": 1,
+    "paper": true,
+    "rank": 3
   }
 ]
