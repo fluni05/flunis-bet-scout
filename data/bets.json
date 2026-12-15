@@ -397,5 +397,22 @@
     "units": 1,
     "paper": true,
     "rank": 2
+  },
+  {
+    "id": "NHL|20261216|Buffalo Sabres|Calgary Flames|S:LINE::AWAY::1.5",
+    "div": "NHL",
+    "home": "Buffalo Sabres",
+    "away": "Calgary Flames",
+    "kickoff": "2026-12-16T00:00:00Z",
+    "odds": 1.52,
+    "stake": 25,
+    "p": 0.6257648923840945,
+    "placed": "15/12/26 17:27",
+    "market": "S:LINE::AWAY::1.5",
+    "label": "Calgary Flames +1.5 (line)",
+    "updated": "2026-12-15T04:27:48.653Z",
+    "units": 1,
+    "paper": true,
+    "rank": 3
   }
 ]
