@@ -73,6 +73,16 @@
   .chips { display:flex; gap:6px; margin-bottom:10px; }
   .chips button { background:transparent; border:1px solid var(--line); color:var(--mut); border-radius:16px; padding:5px 12px; font-size:13px; cursor:pointer; }
   .chips button.on { border-color:var(--acc); color:var(--acc); }
+  .pk { border-top:1px solid var(--line); margin-top:12px; padding-top:12px; }
+  .pk .rk { font-size:20px; font-weight:800; color:var(--mut); min-width:34px; }
+  .pk .rk.one { color:var(--acc); }
+  .pk .pl { font-size:16px; font-weight:700; color:var(--acc); }
+  .pk .pr { margin-left:auto; text-align:right; white-space:nowrap; padding-left:8px; }
+  .pk .pr .big { font-size:24px; }
+  .why { margin-top:6px; }
+  .why summary { cursor:pointer; color:var(--mut); font-size:13px; }
+  .why ul { margin:6px 0 0; padding-left:18px; color:var(--mut); font-size:13px; }
+  .sec { border-top:1px solid var(--line); margin-top:14px; padding-top:10px; }
   .live { color:#f87171; font-weight:700; white-space:nowrap; }
   .betbox .sugg { border-color:var(--acc); color:var(--acc); }
   .betbox .hint { color:var(--mut); flex-basis:100%; }
@@ -93,7 +103,7 @@
 <header>
   <img src="/logo.png" width="30" height="30" alt="" style="border-radius:7px"><h1>Fluni's <span>Bet Scout</span></h1>
   <nav>
-    <button data-v="today" class="on">Today</button>
+    <button data-v="today" class="on">Picks</button>
     <button data-v="fixtures">All fixtures</button>
     <button data-v="tables">Tables</button>
     <button data-v="bets">My bets</button>
@@ -310,7 +320,7 @@ async function load() {
   } else S = await api('/api/state');
   if (onAuth) { onAuth = false; lastSig = ''; for (const e of [document.querySelector('nav'), $('#refresh')]) if (e) e.style.display = ''; }
   $('#scout').style.display = S.upcoming ? '' : 'none';
-  $('#status').textContent = S.status + (S.updated ? ' · ' + S.updated : '');
+  $('#status').textContent = WEB ? (S.updated ? 'Updated ' + String(S.updated).replace(/^.* /, '') : S.status) : S.status + (S.updated ? ' · ' + S.updated : '');
   if (S.fund) $('#fund').innerHTML = `Fund <b style="color:var(--text)">$${S.fund.real.toFixed(0)}</b> &nbsp;|&nbsp; Available <b style="color:var(--text)">$${S.fund.avail_real.toFixed(0)}</b> &nbsp;|&nbsp; 1u = <b style="color:var(--acc)">$${S.fund.unit_real}</b>`;
   const sig = JSON.stringify(S) + '|' + PENDING.length + '|' + view;
   if (sig !== lastSig) { lastSig = sig; render(); }
@@ -441,41 +451,40 @@ function outlook(picks) {
   const app = run((q) => q.p), bk = ps.every((q) => q.p_betcha) ? run((q) => q.p_betcha) : null;
   const money = (v) => (v < 0 ? '-$' : '+$') + Math.abs(v).toFixed(2);
   const k = ps.length;
-  return `<div style="border-top:1px solid var(--line);margin-top:14px;padding-top:10px"><b>If you bet all ${k} (simulated 10,000 times)</b>
-    <div class="small mut" style="margin-top:2px">$${stake} each (1 unit). Uses the app's chances${bk ? ', with Betcha\'s chances for comparison' : ''}.</div>
+  return `<div class="sec"><b>Bet all ${k} at $${stake} each</b> <span class="mut small">10,000 simulations</span>
     <table style="margin-top:6px"><tr><td>All ${k} win</td><td><b>${pct(app.wins[k])}</b></td></tr>
       <tr><td>${k - 1} of ${k} win</td><td><b>${pct(app.wins[k - 1])}</b></td></tr>
       <tr><td>${k - 2 ? k - 2 + ' of ' + k + ' win' : 'None win'}</td><td><b>${pct(app.wins[k - 2])}</b></td></tr>
       ${k > 2 ? `<tr><td>None win</td><td><b>${pct(app.wins[0])}</b></td></tr>` : ''}
-      <tr><td>Average result for the day</td><td><b style="color:var(${app.avg >= 0 ? '--acc' : '--bad'})">${money(app.avg)}</b>${bk ? ` <span class="mut small">Betcha's view ${money(bk.avg)}</span>` : ''}</td></tr>
-      <tr><td>A month of picks like these</td><td><b>${money(app.lo)} to ${money(app.hi)}</b> <span class="mut small">(8 in 10 months land here · up after a month ${pct(app.up)}${bk ? ' · Betcha\'s view ' + pct(bk.up) : ''})</span></td></tr></table></div>`;
+      <tr><td>Average day</td><td><b style="color:var(${app.avg >= 0 ? '--acc' : '--bad'})">${money(app.avg)}</b>${bk ? ` <span class="mut small">bookies' view ${money(bk.avg)}</span>` : ''}</td></tr>
+      <tr><td>A month like this</td><td><b>${money(app.lo)} to ${money(app.hi)}</b> <span class="mut small">up ${pct(app.up)} of months</span></td></tr></table></div>`;
 }
 const srcWord = (q) => ({'bookies': 'bookies', 'bookies est': 'bookies', 'US bookies': 'US bookies'})[q.price_from] || 'Betcha';
 const priceWord = (q) => ({'bookies': 'bookies avg ', 'bookies est': 'est. from bookies ', 'US bookies': 'US bookies '})[q.price_from] || 'Betcha ';
 function tomorrowCard(r) {
-  const head = `<div class="row"><b style="font-size:16px">${r ? 'Best bets for ' + esc(r.for_day) : "Tomorrow's best bets"}</b>
-      ${r ? `<span class="mut small">Scanned ${esc(r.made)} · ${r.checked} games priced</span>` : ''}
-      <span class="mut small" style="margin-left:auto">${S.odds_status.running ? 'Checking Betcha prices… (about 30s a game)' : (S.odds_status.last ? 'Betcha prices checked ' + esc(S.odds_status.last) : '')}</span>
-      ${ACCT ? '' : `<button class="ghost small" onclick="checkOdds()" ${S.odds_status.running ? 'disabled' : ''}>Check Betcha prices</button>
+  const head = `<div class="row"><b style="font-size:16px">${r ? 'Best bets · ' + esc(r.for_day) : 'Best bets'}</b>
+      ${r ? `<span class="mut small">scanned ${esc(r.made)}</span>` : ''}
+      ${WEB ? '' : `<span style="margin-left:auto"></span><button class="ghost small" onclick="checkOdds()" ${S.odds_status.running ? 'disabled' : ''}>${S.odds_status.running ? 'Checking…' : 'Check Betcha prices'}</button>
       <button class="ghost small" onclick="scanNow()">Rescan</button>`}</div>`;
-  if (!r) return `<div class="card">${head}<div class="mut" style="margin-top:8px">First scan runs before ${S.settings.notify_hour}:00 tonight.</div></div>`;
+  if (!r) return `<div class="card">${head}<div class="mut" style="margin-top:8px">No picks yet.</div></div>`;
+  const src = (q) => q.estimated ? 'est.' : priceWord(q).trim();
   return `<div class="card pick">${head}
-    <div class="mut small" style="margin-top:4px">Most likely to win by the stats · football (result, goals, BTTS, halves, corners, cards) + NBA, NFL and NHL (win, line, total) · singles · odds ${S.settings.min_odds}–${S.settings.max_odds} · one per game.</div>
-    ${r.message ? `<div class="mut" style="margin-top:8px">${esc(r.message)}</div>` : ''}
-    ${r.picks.map(q => `<div style="border-top:1px solid var(--line);margin-top:12px;padding-top:12px">
-      <div class="row"><span class="big" style="font-size:22px;color:${q.rank===1?'var(--acc)':'var(--text)'}">#${q.rank}</span>
-        <div><div style="font-size:17px;font-weight:600"><span class="tag" style="font-size:13px;background:#1f3a2a;color:var(--acc);margin-right:6px">${esc(q.label)}</span>${esc(q.home)} v ${esc(q.away)}</div>
-        <div class="mut small">${esc(q.day)} · ${esc(q.league)} · ${esc(q.kickoff_local)} · Confidence ${esc(q.confidence)}</div></div>
-        <div style="margin-left:auto;text-align:right"><div class="big" style="font-size:26px">${pct(q.p)}</div>${q.p_betcha ? `<div class="small mut">model ${pct(q.p_model)} · ${srcWord(q)} ${pct(q.p_betcha)}</div>` : ''}<div class="small">${q.estimated ? '<span style="color:var(--warn)">est.</span> ' : priceWord(q)}@ ${n2(q.price)} · price edge ${edgeTxt(q.edge)}</div></div></div>
-      <ul class="pros">${q.why.map(w=>`<li>${esc(w)}</li>`).join('')}</ul>
-      ${q.risk ? `<ul class="cons"><li>Risk: ${esc(q.risk)}</li></ul>` : ''}
+    ${r.message && !r.picks.length ? `<div class="mut" style="margin-top:8px">${esc(r.message)}</div>` : ''}
+    ${r.picks.map(q => `<div class="pk">
+      <div class="row" style="align-items:flex-start;flex-wrap:nowrap">
+        <span class="rk ${q.rank === 1 ? 'one' : ''}">#${q.rank}</span>
+        <div style="min-width:0"><div class="pl">${esc(q.label)}</div>
+          <div>${esc(q.home)} v ${esc(q.away)}</div>
+          <div class="mut small">${esc(q.league)} · ${esc(q.kickoff_local)}</div></div>
+        <div class="pr"><div class="big">${pct(q.p)}</div><div class="small mut">${src(q)} @ <b style="color:var(--text)">${n2(q.price)}</b></div><div class="small">edge ${edgeTxt(q.edge)}</div></div></div>
+      <details class="why"><summary>Why</summary><ul>${q.p_betcha ? `<li>Model ${pct(q.p_model)} · ${srcWord(q)} price ${pct(q.p_betcha)}</li>` : ''}${q.why.slice(q.p_betcha ? 1 : 0).map(w => `<li>${esc(w)}</li>`).join('')}</ul></details>
       ${betBox(q, q.price)}</div>`).join('')}
     ${outlook(r.picks)}
-    ${r.more && r.more.length ? `<div style="border-top:1px solid var(--line);margin-top:14px;padding-top:10px"><b>Next most likely</b>
-      <table style="margin-top:6px"><tr><th>#</th><th>Bet</th><th>Match</th><th>Kick-off</th><th>Chance</th><th>Odds</th><th>Price edge</th><th></th></tr>
-      ${r.more.slice(0, 12).map((q, n) => `<tr><td class="mut"><b>#${q.rank || (r.picks.length + n + 1)}</b></td><td>${esc(q.label)}</td><td>${esc(q.home)} v ${esc(q.away)}</td><td class="mut">${esc(q.kickoff_local)}</td><td><b>${pct(q.p)}</b>${q.p_betcha ? ` <span class="mut small">${srcWord(q)} ${pct(q.p_betcha)}</span>` : ''}</td><td>${q.estimated?'est. ':''}${n2(q.price)}</td><td>${edgeTxt(q.edge)}</td>
+    ${r.more && r.more.length ? `<div class="sec"><b>Next best</b>
+      <table style="margin-top:6px"><tr><th>#</th><th>Bet</th><th>Chance</th><th>Odds</th><th>Edge</th><th></th></tr>
+      ${r.more.slice(0, 12).map((q, n) => `<tr><td class="mut">${q.rank || (r.picks.length + n + 1)}</td><td><b>${esc(q.label)}</b><div class="mut small">${esc(q.home)} v ${esc(q.away)} · ${esc(q.kickoff_local)}</div></td><td><b>${pct(q.p)}</b></td><td>${q.estimated ? 'est. ' : ''}${n2(q.price)}</td><td>${edgeTxt(q.edge)}</td>
         <td><button class="ghost small" onclick="toggleMk(${reg(q)})">Bet</button></td></tr>
-        ${openMk === q.id ? `<tr><td colspan="8">${betBox(q, q.price)}</td></tr>` : ''}`).join('')}</table></div>` : ''}
+        ${openMk === q.id ? `<tr><td colspan="6">${betBox(q, q.price)}</td></tr>` : ''}`).join('')}</table></div>` : ''}
   </div>`;
 }
 // How the app's chances hold up: settled bets (real + paper) grouped by the chance the app gave them.
@@ -486,8 +495,7 @@ function calib(all) {
     const avg = g.length ? g.reduce((t, x) => t + x.p, 0) / g.length : 0;
     return g.length ? `<tr><td>Rated ${n}</td><td><b>won ${w} of ${g.length}</b> (${pct(w / g.length)})</td><td class="mut">app said ${pct(avg)} on average</td></tr>` : '';
   }).join('');
-  return `<div class="card"><b>Are the app's chances right?</b>
-    <div class="small mut" style="margin-top:2px">Settled bets (real and paper) grouped by the chance the app gave them. Needs about 30 bets before it means much.</div>
+  return `<div class="card"><b>Are the app's chances right?</b> <span class="mut small">needs ~30 bets</span>
     ${bands ? `<table style="margin-top:6px">${bands}</table>` : '<div class="mut" style="margin-top:6px">No settled bets yet.</div>'}</div>`;
 }
 let mGroup = 'All';
@@ -532,9 +540,9 @@ function liveCell(x) {
 }
 function unitHint(q) {
   if (typeof q.edge !== 'number' || !(q.p > 0)) return null;
-  if (q.edge < 0) return {u: 0.5, why: "the price is a bit short of the app's chance"};
-  if (q.edge >= 0.04 && q.p >= 0.55 && q.confidence !== 'Low') return {u: 2, why: "the app's chance clearly beats the price (+" + Math.round(q.edge * 100) + '%)'};
-  return {u: 1, why: 'a small edge over the price'};
+  if (q.edge < 0) return {u: 0.5, short: 'no edge'};
+  if (q.edge >= 0.04 && q.p >= 0.55 && q.confidence !== 'Low') return {u: 2, short: 'strong edge'};
+  return {u: 1, short: 'small edge'};
 }
 function betBox(a, defOdds) {
   const i = reg(a);
@@ -546,7 +554,7 @@ function betBox(a, defOdds) {
     <label>Betcha odds</label><input type="number" step="0.01" min="1" value="${odds}" oninput="pay(${i})" onchange="setOdds(${i}, this.value)">
     <label>Stake $</label><input type="number" step="1" min="1" value="${stake}" oninput="pay(${i})">
     <span class="small">${[0.5,1,2].map(u => `<button class="ghost small${hint && hint.u === u ? ' sugg' : ''}" onclick="setUnits(${i},${u})">${u}u</button>`).join(' ')}</span>
-    ${hint ? `<span class="small hint">Hint: <b>${hint.u}u</b> - ${hint.why}</span>` : ''}
+    ${hint ? `<span class="small hint">Hint <b>${hint.u}u</b> · ${hint.short}</span>` : ''}
     <span class="payout" id="po${i}">${payText(odds, stake)}</span>
     <button class="btn" onclick="place(${i}, false)">Place bet</button>
     <button class="paper" onclick="place(${i}, true)">Paper bet</button>
@@ -609,7 +617,7 @@ function sportCard(sp) {
       ${cell(g, h2h[0])}${cell(g, h2h[1])}${cell(g, line[0])}${cell(g, line[1])}${cell(g, tot[0])}${cell(g, tot[1])}</tr>
       ${open ? `<tr><td colspan="8">${betBox({...open, fixture: g.id, home: g.home, away: g.away, kickoff: g.kickoff, league: g.league}, open.price)}</td></tr>` : ''}`;
   }).join('');
-  return `<div class="card"><b>${sp} - next 3 days</b><div class="small mut" style="margin-top:2px">Chance = the model blended with the US bookies' price (DraftKings). Check Betcha's price before betting.</div>
+  return `<div class="card"><b>${sp}</b> <span class="mut small">next 3 days · US bookie prices</span>
     ${games.length ? `<table style="margin-top:8px"><tr><th>Time</th><th>Game</th><th colspan="2">To win</th><th colspan="2">Line</th><th colspan="2">Total</th></tr>${rows}</table>` : '<div class="mut" style="margin-top:8px">No games in the next 3 days (or not enough results yet to rate the teams).</div>'}</div>`;
 }
 function fixtureRows(list) {
@@ -680,7 +688,7 @@ function renderNow() {
           <td><button class="ghost small" onclick="delBet(${reg(x)})">✕</button></td></tr>`).join('') || `<tr><td class="mut" colspan="10">No ${paper?'paper ':''}bets yet.</td></tr>`}</table></div>`;
     };
     v.innerHTML = section('Real bets', S.bets.filter(x => !x.paper), false) + section('Paper bets', S.bets.filter(x => x.paper), true)
-      + calib(S.bets) + `<div class="small mut">Results settle automatically once the score is published, and you get ${ACCT ? 'an email' : 'a phone notification'}.</div>`;
+      + calib(S.bets);
   } else if (view === 'settings' && ACCT) {
     const st = S.settings, m = S.me || {};
     const admin = m.admin ? `<div class="card"><b>Picks (for everyone)</b><table style="margin-top:6px">
