@@ -380,5 +380,22 @@
     "units": 1,
     "paper": true,
     "rank": 1
+  },
+  {
+    "id": "NHL|20261216|Minnesota Wild|Toronto Maple Leafs|S:H2H::HOME",
+    "div": "NHL",
+    "home": "Minnesota Wild",
+    "away": "Toronto Maple Leafs",
+    "kickoff": "2026-12-16T01:00:00Z",
+    "odds": 1.52,
+    "stake": 25,
+    "p": 0.6436418991880202,
+    "placed": "15/12/26 17:27",
+    "market": "S:H2H::HOME",
+    "label": "Minnesota Wild to win",
+    "updated": "2026-12-15T04:27:46.677Z",
+    "units": 1,
+    "paper": true,
+    "rank": 2
   }
 ]
