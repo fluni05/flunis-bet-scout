@@ -23,4 +23,3 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           FBS_CACHE: ${{ github.workspace }}/.fdcache
           BRAIN_PREVIEW: "1"
-          FBS_UFC_DAYS: "45"
