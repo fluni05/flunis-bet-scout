@@ -4,7 +4,7 @@
   "site_url": "https://flunis-bet-scout.pages.dev",
   "min_odds": 1.5,
   "max_odds": 1.9,
-  "notify_hour": 18,
+  "notify_hour": 8,
   "window_hours": 24,
-  "updated": "2026-12-11T20:43:02.513Z"
+  "updated": "2026-12-15T20:59:39.000Z"
 }

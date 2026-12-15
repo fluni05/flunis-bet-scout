@@ -76,6 +76,7 @@
   .pk { border-top:1px solid var(--line); margin-top:12px; padding-top:12px; }
   .pk .rk { font-size:20px; font-weight:800; color:var(--mut); min-width:34px; }
   .pk .rk.one { color:var(--acc); }
+  .pk .vtag { font-size:10px; font-weight:700; color:#facc15; text-transform:uppercase; letter-spacing:.5px; }
   .pk .pl { font-size:16px; font-weight:700; color:var(--acc); }
   .pk .pr { margin-left:auto; text-align:right; white-space:nowrap; padding-left:8px; }
   .pk .pr .big { font-size:24px; }
@@ -472,7 +473,7 @@ function tomorrowCard(r) {
     ${r.message && !r.picks.length ? `<div class="mut" style="margin-top:8px">${esc(r.message)}</div>` : ''}
     ${r.picks.map(q => `<div class="pk">
       <div class="row" style="align-items:flex-start;flex-wrap:nowrap">
-        <span class="rk ${q.rank === 1 ? 'one' : ''}">#${q.rank}</span>
+        <span class="rk ${q.rank === 1 ? 'one' : ''}">#${q.rank}${q.value ? '<div class="vtag">value</div>' : ''}</span>
         <div style="min-width:0"><div class="pl">${esc(q.label)}</div>
           <div>${esc(q.home)} v ${esc(q.away)}</div>
           <div class="mut small">${esc(q.league)} · ${esc(q.kickoff_local)}</div></div>
@@ -695,7 +696,7 @@ function renderNow() {
       <tr><td>Tomorrow's picks are made at (24h)</td><td><input id="s_hour" type="number" min="0" max="23.5" step="0.5" value="${st.notify_hour}"></td></tr>
       <tr><td>Min odds</td><td><input id="s_min" type="number" step="0.01" value="${st.min_odds}"></td></tr>
       <tr><td>Max odds</td><td><input id="s_max" type="number" step="0.01" value="${st.max_odds}"></td></tr>
-      <tr><td>Today window (hours ahead)</td><td><input id="s_win" type="number" value="${st.window_hours}"></td></tr></table></div>
+</table></div>
       <div class="card"><div class="row"><b>Invite your mates</b><button class="ghost small" style="margin-left:auto" onclick="invites(true)">+ New invite code</button></div>
       <div class="small mut" style="margin:4px 0 8px">Each code works once. Send a mate the website link and a code.</div><div id="inv" class="mut">Loading…</div></div>` : '';
     v.innerHTML = `<div class="card"><b>Your account</b><table style="margin-top:6px">
@@ -718,10 +719,9 @@ function renderNow() {
     setTimeout(showWebsite, 0);
     const st = S.settings;
     v.innerHTML = `<div class="card"><table>
-      <tr><td>Daily notification time (24h)</td><td><input id="s_hour" type="number" min="0" max="23.5" step="0.5" value="${st.notify_hour}"></td></tr>
+      <tr><td>Daily picks time (24h)</td><td><input id="s_hour" type="number" min="0" max="23.5" step="0.5" value="${st.notify_hour}"></td></tr>
       <tr><td>Min odds</td><td><input id="s_min" type="number" step="0.01" value="${st.min_odds}"></td></tr>
       <tr><td>Max odds</td><td><input id="s_max" type="number" step="0.01" value="${st.max_odds}"></td></tr>
-      <tr><td>Today window (hours ahead)</td><td><input id="s_win" type="number" value="${st.window_hours}"></td></tr>
       <tr><td>Starting fund ($)</td><td><input id="s_bank" type="number" value="${st.bankroll}"></td></tr>
       <tr><td>1 unit = % of current fund</td><td><input id="s_unit" type="number" step="0.5" value="${st.unit_pct}"> <span class="mut small">now $${S.fund.unit_real} a unit (fund $${S.fund.real.toFixed(0)})</span></td></tr>
       ${WEB ? '' : `<tr><td>Phone notifications (ntfy topic)</td><td><input id="s_ntfy" placeholder="optional" value="${esc(st.ntfy_topic)}"></td></tr>
@@ -749,11 +749,11 @@ async function saveSettings() {
   if (ACCT) {
     const g = (id) => ($('#' + id) || {}).value;
     await api('/api/settings', {name: g('s_name'), bankroll: g('s_bank'), unit_pct: g('s_unit'), daily: $('#s_daily').value, daily_hour: g('s_dhour'), email_results: $('#s_er').checked,
-      ...(S.me && S.me.admin ? {notify_hour: g('s_hour'), min_odds: g('s_min'), max_odds: g('s_max'), window_hours: g('s_win')} : {})});
+      ...(S.me && S.me.admin ? {notify_hour: g('s_hour'), min_odds: g('s_min'), max_odds: g('s_max')} : {})});
     dayMode = ''; lastSig = ''; await load(); return;
   }
   await api('/api/settings', {notify_hour:$('#s_hour').value, min_odds:$('#s_min').value, max_odds:$('#s_max').value,
-    window_hours:$('#s_win').value, bankroll:$('#s_bank').value, unit_pct:$('#s_unit').value,
+    bankroll:$('#s_bank').value, unit_pct:$('#s_unit').value,
     ...(WEB ? {} : {github_repo:$('#s_repo').value, github_token:$('#s_tok').value, ntfy_topic:$('#s_ntfy').value, run_at_startup:$('#s_start').checked})});
   await load();
 }
