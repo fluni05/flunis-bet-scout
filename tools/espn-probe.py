@@ -29,3 +29,27 @@ for u in ['https://site.api.espn.com/apis/site/v2/sports/mma/ufc/rankings',
     if 'rankings' in d and d['rankings']:
         r = d['rankings'][0]
         print('   first ranking', json.dumps(r)[:1500])
+# UFC fights: card, results, odds
+B = 'https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard'
+d = get(B)
+print('== UFC scoreboard keys', list(d.keys()), 'events', len(d.get('events', [])))
+for e in d.get('events', [])[:1]:
+    print(' event', e.get('id'), e.get('name'), e.get('date'), 'comps', len(e.get('competitions', [])))
+    for c in e['competitions'][:3]:
+        print('  bout', c.get('id'), c.get('date'), c.get('type'), json.dumps(c.get('status'))[:150])
+        for x in c['competitors']:
+            print('    ', x.get('id'), x.get('athlete', {}).get('displayName'), x.get('winner'), json.dumps(x.get('records'))[:120])
+        print('    odds', json.dumps(c.get('odds'))[:300])
+        o = get(f"https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/{e['id']}/competitions/{c['id']}/odds")
+        print('    core odds', json.dumps(o)[:900])
+d = get(B + '?dates=20261101-20261215')
+print('== UFC range', 'error' in d, len(d.get('events', [])))
+d = get(B + '?dates=20261206')
+print('== UFC 6 Dec', [(e.get('name'), len(e.get('competitions', []))) for e in d.get('events', [])])
+for e in d.get('events', [])[:1]:
+    c = e['competitions'][0]
+    print('   ', json.dumps(c)[:1500])
+d = get('https://site.api.espn.com/apis/site/v2/sports/mma/ufc/calendar')
+print('== calendar', json.dumps(d)[:400])
+d = get('https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/calendar/ondays')
+print('== core calendar', json.dumps(d)[:600])
