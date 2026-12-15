@@ -99,7 +99,7 @@
     <button data-v="bets">My bets</button>
     <button data-v="settings">Settings</button>
   </nav>
-  <div class="fundrow"><div id="fund" class="small" style="color:var(--mut)"></div><button class="scout" id="scout" style="display:none">Scan for locks</button></div>
+  <div class="fundrow"><div id="fund" class="small" style="color:var(--mut)"></div><button class="scout" id="scout" style="display:none">Scan</button></div>
   <div class="status"><div id="status">Loading…</div><button class="ghost small" id="refresh">Refresh data</button></div>
 </header>
 <main id="view"></main>
@@ -411,9 +411,9 @@ function fromNow(r) {
     message: picks.length ? r.message : 'No more games today with a pick in your odds range - try Tomorrow.'};
 }
 function scout() {
-  scoutAt = Date.now(); dayMode = 'today'; view = 'today'; openId = null; nav();
+  scoutAt = Date.now(); if (!dayMode) dayMode = 'today'; view = 'today'; openId = null; nav();
   const b = $('#scout'); b.textContent = 'Scanning…'; b.disabled = true;
-  load().catch(() => {}).finally(() => { b.textContent = 'Scan for locks'; b.disabled = false; lastSig = ''; render(); });
+  load().catch(() => {}).finally(() => { b.textContent = 'Scan'; b.disabled = false; lastSig = ''; render(); });
 }
 // Plays the top picks 10,000 times (each game independent) to show how a day - and a month of days
 // like it - is likely to go at 1 unit a bet. Uses the app's chances, and Betcha's for comparison.
@@ -641,7 +641,7 @@ function renderNow() {
         let h = S.upcoming ? `<div class="chips"><button class="${dayMode === 'today' ? 'on' : ''}" onclick="dayMode='today';render()">Today's games from now</button>
           <button class="${dayMode === 'tomorrow' ? 'on' : ''}" onclick="dayMode='tomorrow';render()">Tomorrow's games</button></div>` : '';
         h += sportChips();
-        h += tomorrowCard(onlySports(dayMode === 'today' && S.upcoming ? fromNow(S.upcoming) : S.tomorrow));
+        h += tomorrowCard(onlySports(dayMode === 'today' && S.upcoming ? fromNow(S.upcoming) : (S.tomorrow_fresh || S.tomorrow)));
     h += `<div class="small mut" style="margin-top:4px">Other games and their BTTS chances are under All fixtures.</div>`;
     v.innerHTML = h;
   } else if (view === 'fixtures') {
