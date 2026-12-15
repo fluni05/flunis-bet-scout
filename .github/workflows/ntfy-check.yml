@@ -1,0 +1,19 @@
+name: Notification check
+on: workflow_dispatch
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: What went out on the soccer ntfy channel in the last 2 days (titles only)
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          curl -s "https://ntfy.sh/$NTFY_TOPIC/json?poll=1&since=48h" | python3 -c "
+          import json,sys,datetime
+          for l in sys.stdin:
+            m=json.loads(l)
+            if m.get('event')!='message': continue
+            t=datetime.datetime.fromtimestamp(m['time'],datetime.timezone(datetime.timedelta(hours=13)))
+            print(t.strftime('%a %d %b %H:%M'), '|', m.get('title','')[:80])
+          "
