@@ -374,12 +374,13 @@
     "stake": 25,
     "p": 0.6752134238562226,
     "placed": "15/12/26 17:27",
+    "paper": true,
     "market": "S:H2H::AWAY",
     "label": "San Antonio Spurs to win",
-    "updated": "2026-12-15T04:27:45.454Z",
+    "group": "Other sports",
     "units": 1,
-    "paper": true,
-    "rank": 1
+    "rank": 1,
+    "updated": "2026-12-15T04:27:45.454Z"
   },
   {
     "id": "NHL|20261216|Minnesota Wild|Toronto Maple Leafs|S:H2H::HOME",
@@ -391,12 +392,13 @@
     "stake": 25,
     "p": 0.6436418991880202,
     "placed": "15/12/26 17:27",
+    "paper": true,
     "market": "S:H2H::HOME",
     "label": "Minnesota Wild to win",
-    "updated": "2026-12-15T04:27:46.677Z",
+    "group": "Other sports",
     "units": 1,
-    "paper": true,
-    "rank": 2
+    "rank": 2,
+    "updated": "2026-12-15T04:27:46.677Z"
   },
   {
     "id": "NHL|20261216|Buffalo Sabres|Calgary Flames|S:LINE::AWAY::1.5",
@@ -408,11 +410,12 @@
     "stake": 25,
     "p": 0.6257648923840945,
     "placed": "15/12/26 17:27",
+    "paper": true,
     "market": "S:LINE::AWAY::1.5",
     "label": "Calgary Flames +1.5 (line)",
-    "updated": "2026-12-15T04:27:48.653Z",
+    "group": "Other sports",
     "units": 1,
-    "paper": true,
-    "rank": 3
+    "rank": 3,
+    "updated": "2026-12-15T04:27:48.653Z"
   }
 ]
