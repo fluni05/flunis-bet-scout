@@ -384,9 +384,10 @@ const edgeTxt = e => `<span style="color:${e>=0?'var(--acc)':'var(--bad)'}">${e>
 // ---- the "Scan for locks" button: best bets in games still to start today (the cloud refreshes these every 10 minutes)
 let dayMode = '', scoutAt = 0;
 // ---- which sports to search (ticked on this phone; remembered)
-const SPORTS = ['Football', 'NBA', 'NFL', 'NHL'];
-const sportOf = (q) => { const d = (q.id || '').split('|')[0]; return ['NBA', 'NFL', 'NHL'].includes(d) ? d : 'Football'; };
-let sportsOn = (() => { try { const v = JSON.parse(localStorage.getItem('fbs_sports')); if (Array.isArray(v) && v.length) return v; } catch (e) {} return SPORTS.slice(); })();
+const SPORTS = ['Football', 'NBA', 'NFL', 'NHL', 'UFC'];
+const sportOf = (q) => { const d = (q.id || '').split('|')[0]; return ['NBA', 'NFL', 'NHL', 'UFC'].includes(d) ? d : 'Football'; };
+let sportsOn = (() => { try { let v = JSON.parse(localStorage.getItem('fbs_sports'));
+  if (Array.isArray(v) && v.length) { if (!localStorage.getItem('fbs_ufc')) { v = [...new Set([...v, 'UFC'])]; localStorage.setItem('fbs_ufc', '1'); localStorage.setItem('fbs_sports', JSON.stringify(v)); } return v; } } catch (e) {} return SPORTS.slice(); })();
 function setSport(sp, on) {
   sportsOn = on ? [...new Set([...sportsOn, sp])] : sportsOn.filter((x) => x !== sp);
   if (!sportsOn.length) sportsOn = [sp]; // at least one
@@ -605,21 +606,23 @@ async function scanNow() { await api('/api/scan-now', {}); $('#status').textCont
 
 // NBA / NFL / NHL games: win, line and total for each, with the chance, the price and a Bet button
 function sportCard(sp) {
-  const games = (S.sports || []).filter((g) => g.sport === sp);
+  const games = (S.sports || []).filter((g) => g.sport === sp), fight = sp === 'UFC';
   const cell = (g, i) => { const q = g.markets[i]; if (!q) return '<td class="mut">–</td>';
-    const b = {...q, fixture: g.id, home: g.home, away: g.away, kickoff: g.kickoff, league: g.league, price_from: 'US bookies'};
+    const b = {...q, fixture: g.id, home: g.home, away: g.away, kickoff: g.kickoff, league: g.league, price_from: fight ? 'bookies' : 'US bookies'};
     return `<td><div class="small">${esc(q.label)}</div><b>${pct(q.p)}</b> ${q.price > 1 ? `<span class="mut small">@ ${n2(q.price)}</span> ${edgeTxt(q.edge)}` : ''}
       ${q.price > 1 ? `<button class="ghost small" onclick="toggleMk(${reg(b)})">Bet</button>` : ''}</td>`; };
   const rows = games.map((g) => {
     const idx = (pre) => g.markets.map((q, i) => q.key.startsWith(pre) ? i : -1).filter((i) => i >= 0);
     const [h2h, line, tot] = [idx('S:H2H'), idx('S:LINE'), idx('S:TOT')];
     const open = g.markets.find((q) => q.id === openMk);
-    return `<tr><td class="mut">${esc(g.kickoff_local)}</td><td><b>${esc(g.away)}</b> at <b>${esc(g.home)}</b>${g.priced ? '' : ' <span class="mut small">(no prices yet)</span>'}</td>
-      ${cell(g, h2h[0])}${cell(g, h2h[1])}${cell(g, line[0])}${cell(g, line[1])}${cell(g, tot[0])}${cell(g, tot[1])}</tr>
+    const who = fight ? `<b>${esc(g.home)}</b> v <b>${esc(g.away)}</b>${g.event ? ` <span class="mut small">${esc(g.event)}</span>` : ''}` : `<b>${esc(g.away)}</b> at <b>${esc(g.home)}</b>`;
+    return `<tr><td class="mut">${esc(g.kickoff_local)}</td><td>${who}${g.priced ? '' : ' <span class="mut small">(no prices yet)</span>'}</td>
+      ${cell(g, h2h[0])}${cell(g, h2h[1])}${fight ? '' : cell(g, line[0]) + cell(g, line[1]) + cell(g, tot[0]) + cell(g, tot[1])}</tr>
       ${open ? `<tr><td colspan="8">${betBox({...open, fixture: g.id, home: g.home, away: g.away, kickoff: g.kickoff, league: g.league}, open.price)}</td></tr>` : ''}`;
   }).join('');
-  return `<div class="card"><b>${sp}</b> <span class="mut small">next 3 days · US bookie prices</span>
-    ${games.length ? `<table style="margin-top:8px"><tr><th>Time</th><th>Game</th><th colspan="2">To win</th><th colspan="2">Line</th><th colspan="2">Total</th></tr>${rows}</table>` : '<div class="mut" style="margin-top:8px">No games in the next 3 days (or not enough results yet to rate the teams).</div>'}</div>`;
+  const head = fight ? '<th>Time</th><th>Fight</th><th colspan="2">To win</th>' : '<th>Time</th><th>Game</th><th colspan="2">To win</th><th colspan="2">Line</th><th colspan="2">Total</th>';
+  return `<div class="card"><b>${sp}</b> <span class="mut small">${fight ? 'next 9 days · bookies avg' : 'next 3 days · US bookie prices'}</span>
+    ${games.length ? `<table style="margin-top:8px"><tr>${head}</tr>${rows}</table>` : `<div class="mut" style="margin-top:8px">${fight ? 'No UFC card in the next 9 days.' : 'No games in the next 3 days.'}</div>`}</div>`;
 }
 function fixtureRows(list) {
   const best = a => { let b = null; for (const [k, pr] of Object.entries(a.prices || {})) { const e = a.markets[k] * pr - 1; if (!b || e > b.e) b = {k, e, pr}; } return b; };
@@ -661,12 +664,30 @@ function renderNow() {
       <select onchange="window._lf=this.value;render()"><option value="">All leagues</option>${leagues.map(l=>`<option ${l===f?'selected':''}>${esc(l)}</option>`).join('')}</select></div>
       ${fixtureRows(list)}</div>` : '') + SPORTS.filter((sp) => sp !== 'Football' && sportsOn.includes(sp)).map(sportCard).join('');
   } else if (view === 'tables') {
-    const div = window._td || 'E0';
-    v.innerHTML = `<div class="card"><select onchange="window._td=this.value;render()">${Object.entries(S.leagues).map(([k,l])=>`<option value="${k}" ${k===div?'selected':''}>${esc(l)}</option>`).join('')}</select><div id="tbl" class="mut">Loading…</div></div>`;
-    api('/api/table?div=' + div).then(rows => {
-      $('#tbl').innerHTML = `<table><tr><th>#</th><th>Team</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GF</th><th>GA</th><th>GD</th><th>Pts</th><th>BTTS</th><th>Form</th></tr>
-        ${rows.map(r=>`<tr><td>${r.pos}</td><td>${esc(r.team)}</td><td>${r.p}</td><td>${r.w}</td><td>${r.d}</td><td>${r.l}</td><td>${r.gf}</td><td>${r.ga}</td><td>${r.gd}</td><td><b>${r.pts}</b></td><td>${r.btts_pct}%</td><td>${form(r.form)}</td></tr>`).join('')}</table>`;
-    });
+    const ts = window._ts || 'Football';
+    const tabsH = `<div class="chips">${SPORTS.map((sp) => `<button class="${sp === ts ? 'on' : ''}" onclick="window._ts='${sp}';render()">${sp}</button>`).join('')}</div>`;
+    if (ts === 'Football') {
+      const div = window._td || 'E0';
+      v.innerHTML = tabsH + `<div class="card"><select onchange="window._td=this.value;render()">${Object.entries(S.leagues).map(([k,l])=>`<option value="${k}" ${k===div?'selected':''}>${esc(l)}</option>`).join('')}</select><div id="tbl" class="mut">Loading…</div></div>`;
+      api('/api/table?div=' + div).then(rows => {
+        $('#tbl').innerHTML = `<table><tr><th>#</th><th>Team</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GF</th><th>GA</th><th>GD</th><th>Pts</th><th>BTTS</th><th>Form</th></tr>
+          ${rows.map(r=>`<tr><td>${r.pos}</td><td>${esc(r.team)}</td><td>${r.p}</td><td>${r.w}</td><td>${r.d}</td><td>${r.l}</td><td>${r.gf}</td><td>${r.ga}</td><td>${r.gd}</td><td><b>${r.pts}</b></td><td>${r.btts_pct}%</td><td>${form(r.form)}</td></tr>`).join('')}</table>`;
+      });
+    } else {
+      v.innerHTML = tabsH + `<div id="tbl" class="card mut">Loading…</div>`;
+      api('/api/table?div=' + ts).then(t => {
+        const gs = (t && t.groups) || [];
+        if (!gs.length) { $('#tbl').textContent = 'No table yet.'; return; }
+        const one = (g) => `<table><tr>${g.cols.map((c) => `<th>${esc(c)}</th>`).join('')}</tr>${g.rows.map((r) => `<tr>${r.map((x, i) => `<td>${i === 1 ? esc(x) : `<span class="${i === 0 ? 'mut' : ''}">${esc(x)}</span>`}</td>`).join('')}</tr>`).join('')}</table>`;
+        if (ts === 'UFC') {
+          const k = Math.min(window._ug || 0, gs.length - 1);
+          $('#tbl').innerHTML = `<select onchange="window._ug=+this.value;render()">${gs.map((g, i) => `<option value="${i}" ${i === k ? 'selected' : ''}>${esc(g.name)}</option>`).join('')}</select>${one(gs[k])}`;
+        } else {
+          $('#tbl').innerHTML = gs.map((g) => `<b>${esc(g.name)}</b>${one(g)}`).join('<div style="height:14px"></div>');
+        }
+        $('#tbl').classList.remove('mut');
+      });
+    }
   } else if (view === 'bets') {
     const section = (title, list, paper) => {
       const fund = paper ? S.fund.paper : S.fund.real, unit = paper ? S.fund.unit_paper : S.fund.unit_real;
