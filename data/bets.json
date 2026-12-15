@@ -335,13 +335,16 @@
     "stake": 25,
     "p": 0.653877553198328,
     "placed": "14/12/26 21:11",
+    "result": "LOST",
+    "score": "107-113",
+    "profit": -25,
     "paper": true,
     "market": "S:H2H::HOME",
     "label": "Houston Rockets to win",
     "group": "Other sports",
     "units": 0.96,
     "rank": 2,
-    "updated": "2026-12-14T08:11:58.115Z"
+    "updated": "2026-12-15T04:02:23.134066962Z"
   },
   {
     "id": "T1|20261214|Gaziantep|Besiktas|G:Both teams 3+ Corners::Yes",
