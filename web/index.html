@@ -681,7 +681,8 @@ function renderNow() {
         const one = (g) => `<table><tr>${g.cols.map((c) => `<th>${esc(c)}</th>`).join('')}</tr>${g.rows.map((r) => `<tr>${r.map((x, i) => `<td>${i === 1 ? esc(x) : `<span class="${i === 0 ? 'mut' : ''}">${esc(x)}</span>`}</td>`).join('')}</tr>`).join('')}</table>`;
         if (ts === 'UFC') {
           const k = Math.min(window._ug || 0, gs.length - 1);
-          $('#tbl').innerHTML = `<select onchange="window._ug=+this.value;render()">${gs.map((g, i) => `<option value="${i}" ${i === k ? 'selected' : ''}>${esc(g.name)}</option>`).join('')}</select>${one(gs[k])}`;
+          const short = (n) => n.replace(/ Division( Champions)?/, '').replace(/\s*\(Up to (\d+) pounds\)/, ' · $1 lb');
+          $('#tbl').innerHTML = `<select style="max-width:100%" onchange="window._ug=+this.value;render()">${gs.map((g, i) => `<option value="${i}" ${i === k ? 'selected' : ''}>${esc(short(g.name))}</option>`).join('')}</select>${one(gs[k])}`;
         } else {
           $('#tbl').innerHTML = gs.map((g) => `<b>${esc(g.name)}</b>${one(g)}`).join('<div style="height:14px"></div>');
         }
