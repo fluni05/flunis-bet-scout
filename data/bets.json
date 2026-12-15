@@ -363,5 +363,22 @@
     "rank": 3,
     "deleted": true,
     "updated": "2026-12-14T08:12:16.292Z"
+  },
+  {
+    "id": "NBA|20261216|Cleveland Cavaliers|San Antonio Spurs|S:H2H::AWAY",
+    "div": "NBA",
+    "home": "Cleveland Cavaliers",
+    "away": "San Antonio Spurs",
+    "kickoff": "2026-12-16T01:00:00Z",
+    "odds": 1.52,
+    "stake": 25,
+    "p": 0.6752134238562226,
+    "placed": "15/12/26 17:27",
+    "market": "S:H2H::AWAY",
+    "label": "San Antonio Spurs to win",
+    "updated": "2026-12-15T04:27:45.454Z",
+    "units": 1,
+    "paper": true,
+    "rank": 1
   }
 ]
