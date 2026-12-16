@@ -1,16 +1,17 @@
 # Fluni's Bet Scout - My bets
 
-_Updated Wed 16 Dec 5:48pm NZ_
+_Updated Wed 16 Dec 5:50pm NZ_
 
 ## Real bets
 
 **Record** 0–0 · **Strike** – · **Profit** +$0.00 · **ROI** –
 
-**Fund** $500 · **Available** $475 · **Pending** $25 · **1u** $25
+**Fund** $500 · **Available** $450 · **Pending** $50 · **1u** $25
 
 | # | Bet | Match | Odds | Stake | Result |
 |---|---|---|---|---|---|
-| #1 | Minnesota Timberwolves to win | Minnesota Timberwolves v Los Angeles Lakers<br>Thu 17 Dec 3:30pm | 1.68 | $25 | ⏳ Pending |
+| #1 | Match Handicap Atromitos +1.5 Goals (+1.5): Atromitos (+1.5) | Atromitos v AEK<br>Thu 17 Dec 6:00am | 1.57 | $25 | ⏳ Pending |
+| #2 | Minnesota Timberwolves to win | Minnesota Timberwolves v Los Angeles Lakers<br>Thu 17 Dec 3:30pm | 1.68 | $25 | ⏳ Pending |
 
 ## Paper bets
 
