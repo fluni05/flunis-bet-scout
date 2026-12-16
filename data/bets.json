@@ -520,7 +520,8 @@
     "group": "Other sports",
     "units": 1.09,
     "rank": 3,
-    "updated": "2026-12-16T02:05:03.279Z"
+    "updated": "2026-12-16T05:21:07.132Z",
+    "deleted": true
   },
   {
     "id": "NBA|20261217|Minnesota Timberwolves|Los Angeles Lakers|S:H2H::HOME",
