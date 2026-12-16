@@ -468,12 +468,12 @@
     "stake": 25,
     "p": 0.6377826046080524,
     "placed": "16/12/26 15:05",
+    "paper": true,
     "market": "G:Over/Under Total Goals First Half 1.5::Under 1.5",
     "label": "Over/Under Total Goals First Half 1.5: Under 1.5",
-    "updated": "2026-12-16T02:05:01.168Z",
     "units": 1.09,
-    "paper": true,
-    "rank": 1
+    "rank": 1,
+    "updated": "2026-12-16T02:05:01.168Z"
   },
   {
     "id": "NHL|20261217|Anaheim Ducks|Vancouver Canucks|S:TOT::OVER::6.5",
@@ -485,12 +485,12 @@
     "stake": 25,
     "p": 0.5808890662680571,
     "placed": "16/12/26 15:05",
+    "paper": true,
     "market": "S:TOT::OVER::6.5",
     "label": "Over 6.5",
-    "updated": "2026-12-16T02:05:02.121Z",
     "units": 1.09,
-    "paper": true,
-    "rank": 2
+    "rank": 2,
+    "updated": "2026-12-16T02:05:02.121Z"
   },
   {
     "id": "NHL|20261217|Vegas Golden Knights|San Jose Sharks|S:LINE::AWAY::1.5",
@@ -502,11 +502,11 @@
     "stake": 25,
     "p": 0.5763797525183849,
     "placed": "16/12/26 15:05",
+    "paper": true,
     "market": "S:LINE::AWAY::1.5",
     "label": "San Jose Sharks +1.5 (line)",
-    "updated": "2026-12-16T02:05:03.279Z",
     "units": 1.09,
-    "paper": true,
-    "rank": 3
+    "rank": 3,
+    "updated": "2026-12-16T02:05:03.279Z"
   }
 ]
