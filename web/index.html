@@ -318,7 +318,7 @@ async function load() {
   if (WEB) {
     const [st, bt] = await Promise.all([api('/api/state'), webGet('/bets').catch(() => null)]);
     S = st; useBets(bt); syncPending(); applyPending();
-  } else S = await api('/api/state');
+  } else { S = await api('/api/state'); try { const x = await api('/api/extras'); for (const k of ['upcoming', 'sports', 'live']) if (x[k]) S[k] = x[k]; } catch (e) {} }
   if (onAuth) { onAuth = false; lastSig = ''; for (const e of [document.querySelector('nav'), $('#refresh')]) if (e) e.style.display = ''; }
   $('#scout').style.display = S.upcoming ? '' : 'none';
   const pushed = WEB && S.web && S.web.pushed ? new Date(S.web.pushed) : null;
