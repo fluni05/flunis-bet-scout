@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "for_day": "Thursday 17 Dec",
-  "made": "16 Dec 17:51",
+  "made": "16 Dec 17:53",
   "picks": [
     {
       "rank": 1,
@@ -803,14 +803,14 @@
       "league": "Greece Super League",
       "kickoff": "2026-12-16T17:00:00Z",
       "kickoff_local": "Thu 6:00am",
-      "p": 0.5431744796362696,
-      "p_model": 0.531410002557778,
+      "p": 0.5431744853404156,
+      "p_model": 0.5314100139660698,
       "p_betcha": 0.5549389567147613,
       "price_from": "Betcha",
       "fair_odds": 1.84,
       "price": 1.7,
-      "edge": -0.0766033846183416,
-      "kelly": -0.10943340659763086,
+      "edge": -0.07660337492129354,
+      "kelly": -0.10943339274470507,
       "why": [
         "Chance 54%: model says 53%, Betcha price says 55%",
         "53% chance of over 2.5 goals (model 47%, recent form 58%, bookies 55%)",
@@ -1093,14 +1093,14 @@
       "league": "Greece Super League",
       "kickoff": "2026-12-16T17:00:00Z",
       "kickoff_local": "Thu 6:00am",
-      "p": 0.5221651496258526,
-      "p_model": 0.5343863930813839,
+      "p": 0.5221651832533944,
+      "p_model": 0.5343864603364676,
       "p_betcha": 0.5099439061703211,
       "price_from": "Betcha",
       "fair_odds": 1.92,
       "price": 1.85,
-      "edge": -0.033994473192172636,
-      "kelly": -0.039993497873144275,
+      "edge": -0.03399441098122025,
+      "kelly": -0.03999342468378852,
       "why": [
         "Chance 52%: model says 53%, Betcha price says 51%",
         "53% chance both score (model 50%, recent form 59%, bookies 53%)",
@@ -1410,5 +1410,5 @@
   "checked": 2,
   "message": "",
   "notified": true,
-  "stamp": "2026-12-16T04:51:39.1260191Z"
+  "stamp": "2026-12-16T04:53:19.1402078Z"
 }
