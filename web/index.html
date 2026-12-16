@@ -352,16 +352,13 @@ function detail(a) {
     <div class="row"><h2 style="margin:0">${esc(a.home)} vs ${esc(a.away)}</h2>
       <span class="tag">${esc(a.league)}</span><span class="mut">${ko(a.kickoff)}</span></div>
     <div class="row" style="margin:10px 0">
-      <div><div class="mut small">BTTS chance</div><div class="big">${pct(a.p)}</div></div>
-      <div><div class="mut small">Fair odds</div><div class="big" style="color:var(--text)">${n2(a.fair_odds)}</div></div>
-      <div><div class="mut small">Betcha BTTS Yes</div>${oddsInput(a)}</div>
-      ${a.betcha ? `<div><div class="mut small">Edge</div><div class="big" style="color:${a.p*a.betcha-1>=0?'var(--acc)':'var(--bad)'}">${Math.round((a.p*a.betcha-1)*100)}%</div></div>` : ''}
+      ${[['Home win', 'G:Match Result::HOME'], ['Draw', 'G:Match Result::Draw'], ['Away win', 'G:Match Result::AWAY'], ['Over 2.5', 'O25'], ['BTTS', 'BTTS_Y']].map(([t, k]) =>
+        (a.markets || {})[k] == null ? '' : `<div><div class="mut small">${t}</div><div class="big" style="color:var(--text)">${pct(a.markets[k])}</div>${(a.prices || {})[k] ? `<div class="mut small">@ ${n2(a.prices[k])}</div>` : ''}</div>`).join('')}
     </div>
-
-    <div class="small mut">Goal model ${pct(a.p_model)} · Recent form ${pct(a.p_form)} · Bookie O/U market ${pct(a.p_market)} · Confidence ${a.confidence}</div>
+    ${marketsTable(a)}
     <div class="grid2" style="margin-top:12px">
-      <div><b>For BTTS</b><ul class="pros">${a.pros.map(x=>`<li>${esc(x)}</li>`).join('') || '<li style="color:var(--mut)">Nothing stands out</li>'}</ul></div>
-      <div><b>Against BTTS</b><ul class="cons">${a.cons.map(x=>`<li>${esc(x)}</li>`).join('') || '<li style="color:var(--mut)">Nothing stands out</li>'}</ul></div>
+      <div><b>BTTS: for</b><ul class="pros">${a.pros.map(x=>`<li>${esc(x)}</li>`).join('') || '<li style="color:var(--mut)">Nothing stands out</li>'}</ul></div>
+      <div><b>BTTS: against</b><ul class="cons">${a.cons.map(x=>`<li>${esc(x)}</li>`).join('') || '<li style="color:var(--mut)">Nothing stands out</li>'}</ul></div>
     </div>
     <table style="margin-top:12px">
       <tr><th></th><th>${esc(a.home)} (home)</th><th>${esc(a.away)} (away)</th></tr>
@@ -374,7 +371,6 @@ function detail(a) {
       <tr><td>Shots on target</td><td>${n2(s.home_sot_home)}</td><td>${n2(s.away_sot_away)}</td></tr>
       <tr><td>xG per game</td><td>${n2(s.home_xg_home)}</td><td>${n2(s.away_xg_away)}</td></tr>
     </table>
-    ${marketsTable(a)}
     <div class="small mut" style="margin-top:6px">Last 10 home games for ${esc(a.home)}, last 10 away games for ${esc(a.away)}. League BTTS rate ${pct(s.league_btts)}.</div>
     ${a.h2h.length ? `<div style="margin-top:10px"><b>Head to head</b> <span class="mut small">${a.h2h.map(h=>`${h.date} ${esc(h.home)} ${h.score} ${esc(h.away)}`).join(' · ')}</span></div>` : ''}
   </div>`;
@@ -628,13 +624,17 @@ function sportCard(sp) {
     ${games.length ? `<table style="margin-top:8px"><tr>${head}</tr>${rows}</table>` : `<div class="mut" style="margin-top:8px">${fight ? 'No UFC card in the next 9 days.' : 'No games in the next 3 days.'}</div>`}</div>`;
 }
 function fixtureRows(list) {
-  const best = a => { let b = null; for (const [k, pr] of Object.entries(a.prices || {})) { const e = a.markets[k] * pr - 1; if (!b || e > b.e) b = {k, e, pr}; } return b; };
-  return `<table><tr><th>Kick-off (NZ)</th><th>Match</th><th>League</th><th>BTTS</th><th>Over 2.5</th><th>Corners</th><th>Best price edge at Betcha</th><th>Conf.</th></tr>
-    ${list.map(a => { const b = best(a), c = (a.market_info||{}).corners; return `<tr class="click" onclick="toggle(${reg(a)})">
-      <td class="mut">${ko(a.kickoff)}</td><td>${esc(a.home)} v ${esc(a.away)}</td><td class="mut small">${esc(a.league)}</td>
-      <td>${bar(a.p)}</td><td>${pct((a.markets||{}).O25)}</td><td>${c ? c.exp.toFixed(1) : '–'}</td>
-      <td class="small">${b ? `${esc((a.labels||{})[b.k] || mlabel(b.k))} @ ${n2(b.pr)} ${edgeTxt(b.e)}` : '<span class="mut">not priced</span>'}</td><td class="small mut">${a.confidence}</td></tr>
-      ${openId === a.id ? `<tr><td colspan="8">${detail(a)}</td></tr>` : ''}`; }).join('')}</table>`;
+  const best = a => { let b = null; for (const [k, pr] of Object.entries(a.prices || {})) { const e = (a.markets[k] || 0) * pr - 1; if (a.markets[k] && (!b || e > b.e)) b = {k, e, pr}; } return b; };
+  const mk = (a, ...keys) => { for (const k of keys) if ((a.markets || {})[k] != null) return {p: a.markets[k], pr: (a.prices || {})[k]}; return null; };
+  const cell = (m) => m ? `<td><b>${pct(m.p)}</b>${m.pr ? ` <span class="mut small">@ ${n2(m.pr)}</span>` : ''}</td>` : '<td class="mut">–</td>';
+  const rows = list.slice().sort((x, y) => Date.parse(x.kickoff) - Date.parse(y.kickoff));
+  return `<table><tr><th>Kick-off (NZ)</th><th>Match</th><th>League</th><th>Home</th><th>Draw</th><th>Away</th><th>Over 2.5</th><th>BTTS</th><th>Corners</th><th>Best value</th></tr>
+    ${rows.map(a => { const b = best(a), c = (a.market_info||{}).corners; return `<tr class="click" onclick="toggle(${reg(a)})">
+      <td class="mut">${ko(a.kickoff)}</td><td><b>${esc(a.home)}</b> v <b>${esc(a.away)}</b></td><td class="mut small">${esc(a.league)}</td>
+      ${cell(mk(a, 'G:Match Result::HOME'))}${cell(mk(a, 'G:Match Result::Draw'))}${cell(mk(a, 'G:Match Result::AWAY'))}
+      ${cell(mk(a, 'O25', 'G:Over/Under Total Goals 2.5::Over 2.5'))}${cell(mk(a, 'BTTS_Y'))}<td>${c ? c.exp.toFixed(1) : '–'}</td>
+      <td class="small">${b ? `${esc((a.labels||{})[b.k] || mlabel(b.k))} @ ${n2(b.pr)} ${edgeTxt(b.e)}` : '<span class="mut">no prices yet</span>'}</td></tr>
+      ${openId === a.id ? `<tr><td colspan="10">${detail(a)}</td></tr>` : ''}`; }).join('') || '<tr><td class="mut" colspan="10">No football fixtures listed yet.</td></tr>'}</table>`;
 }
 
 // Re-drawing the page replaces the tables, which used to snap a sideways-scrolled table back to the start.
@@ -682,7 +682,7 @@ function renderNow() {
     const leagues = [...new Set(S.fixtures.map(a => a.league))].sort();
     const f = window._lf || '';
     const list = S.fixtures.filter(a => !f || a.league === f);
-    v.innerHTML = sportChips() + (sportsOn.includes('Football') ? `<div class="card"><div class="row"><b>Football - upcoming fixtures by BTTS chance</b>
+    v.innerHTML = sportChips() + (sportsOn.includes('Football') ? `<div class="card"><div class="row"><b>Football</b> <span class="mut small">tap a game for every market</span>
       <select onchange="window._lf=this.value;render()"><option value="">All leagues</option>${leagues.map(l=>`<option ${l===f?'selected':''}>${esc(l)}</option>`).join('')}</select></div>
       ${fixtureRows(list)}</div>` : '') + SPORTS.filter((sp) => sp !== 'Football' && sportsOn.includes(sp)).map(sportCard).join('');
   } else if (view === 'tables') {
