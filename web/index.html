@@ -321,7 +321,8 @@ async function load() {
   } else S = await api('/api/state');
   if (onAuth) { onAuth = false; lastSig = ''; for (const e of [document.querySelector('nav'), $('#refresh')]) if (e) e.style.display = ''; }
   $('#scout').style.display = S.upcoming ? '' : 'none';
-  $('#status').textContent = WEB ? (S.updated ? 'Updated ' + String(S.updated).replace(/^.* /, '') : S.status) : S.status + (S.updated ? ' · ' + S.updated : '');
+  const pushed = WEB && S.web && S.web.pushed ? new Date(S.web.pushed) : null;
+  $('#status').textContent = WEB ? (pushed && !isNaN(pushed) ? 'Updated ' + pushed.toTimeString().slice(0, 5) : S.updated ? 'Updated ' + String(S.updated).replace(/^.* /, '') : S.status) : S.status + (S.updated ? ' · ' + S.updated : '');
   if (S.fund) $('#fund').innerHTML = `Fund <b style="color:var(--text)">$${S.fund.real.toFixed(0)}</b> &nbsp;|&nbsp; Available <b style="color:var(--text)">$${S.fund.avail_real.toFixed(0)}</b> &nbsp;|&nbsp; 1u = <b style="color:var(--acc)">$${S.fund.unit_real}</b>`;
   const sig = JSON.stringify(S) + '|' + PENDING.length + '|' + view;
   if (sig !== lastSig) { lastSig = sig; render(); }
@@ -787,7 +788,17 @@ $('#refresh').onclick = async () => { await api('/api/refresh', {}); setTimeout(
 { const h = location.hash.slice(1); if (['today', 'fixtures', 'tables', 'bets', 'settings'].includes(h)) { view = h; nav(); } }
 if (WEB) {
   $('#refresh').textContent = 'Refresh';
-  $('#refresh').onclick = () => { $('#refresh').textContent = 'Refreshing…'; location.reload(); }; // a full reload (home-screen apps have no browser reload)
+  // ask the cloud for fresh data, then show it as soon as it's published (or reload the page after ~3 min)
+  $('#refresh').onclick = async () => {
+    const btn = $('#refresh'), before = S && S.web && S.web.pushed;
+    btn.textContent = 'Updating…'; btn.disabled = true;
+    await webSend({id: Date.now().toString(36) + Math.random().toString(36).slice(2, 7), path: '/api/refresh', body: {}, at: Date.now()});
+    for (let i = 0; i < 36; i++) {
+      await new Promise((r) => setTimeout(r, 5000));
+      try { const st = await webGet('/state'); if (st && st.web && st.web.pushed !== before) { location.reload(); return; } } catch (e) {}
+    }
+    location.reload();
+  };
   if (ACCT) {
     addEventListener('hashchange', () => { if (location.hash.startsWith('#reset=')) { RESET = location.hash.slice(7); authScreen('reset'); } });
     const h = location.hash;
