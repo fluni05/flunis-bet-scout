@@ -550,8 +550,9 @@
     "placed": "16/12/26 17:49",
     "market": "G:Match Handicap HOME +1.5 Goals (+1.5)::HOME (+1.5)",
     "label": "Match Handicap Atromitos +1.5 Goals (+1.5): Atromitos (+1.5)",
-    "updated": "2026-12-16T04:49:48.785Z",
+    "group": "Result",
     "units": 1,
-    "rank": 1
+    "rank": 1,
+    "updated": "2026-12-16T04:49:48.785Z"
   }
 ]
