@@ -520,8 +520,8 @@
     "group": "Other sports",
     "units": 1.09,
     "rank": 3,
-    "updated": "2026-12-16T05:21:07.132Z",
-    "deleted": true
+    "deleted": true,
+    "updated": "2026-12-16T05:21:07.132Z"
   },
   {
     "id": "NBA|20261217|Minnesota Timberwolves|Los Angeles Lakers|S:H2H::HOME",
@@ -584,12 +584,13 @@
     "stake": 25,
     "p": 0.6404340242115374,
     "placed": "16/12/26 18:21",
+    "paper": true,
     "market": "G:Match Handicap HOME +2.0 Goals (+2)::HOME (+2)",
     "label": "Match Handicap Atromitos +2.0 Goals (+2): Atromitos (+2)",
-    "updated": "2026-12-16T05:21:15.083Z",
+    "group": "Result",
     "units": 0.96,
-    "paper": true,
-    "rank": 1
+    "rank": 1,
+    "updated": "2026-12-16T05:21:15.083Z"
   },
   {
     "id": "NBA|20261217|Minnesota Timberwolves|Los Angeles Lakers|S:H2H::HOME",
@@ -601,11 +602,12 @@
     "stake": 25,
     "p": 0.6160903906621915,
     "placed": "16/12/26 18:21",
+    "paper": true,
     "market": "S:H2H::HOME",
     "label": "Minnesota Timberwolves to win",
-    "updated": "2026-12-16T05:21:16.137Z",
+    "group": "Other sports",
     "units": 0.96,
-    "paper": true,
-    "rank": 2
+    "rank": 2,
+    "updated": "2026-12-16T05:21:16.137Z"
   }
 ]
