@@ -393,13 +393,16 @@
     "stake": 25,
     "p": 0.6436418991880202,
     "placed": "15/12/26 17:27",
+    "result": "WON",
+    "score": "3-2",
+    "profit": 13,
     "paper": true,
     "market": "S:H2H::HOME",
     "label": "Minnesota Wild to win",
     "group": "Other sports",
     "units": 1,
     "rank": 2,
-    "updated": "2026-12-15T04:27:46.677Z"
+    "updated": "2026-12-16T03:50:30.37520684Z"
   },
   {
     "id": "NHL|20261216|Buffalo Sabres|Calgary Flames|S:LINE::AWAY::1.5",
