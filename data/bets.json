@@ -411,13 +411,16 @@
     "stake": 25,
     "p": 0.6257648923840945,
     "placed": "15/12/26 17:27",
+    "result": "WON",
+    "score": "4-3",
+    "profit": 13,
     "paper": true,
     "market": "S:LINE::AWAY::1.5",
     "label": "Calgary Flames +1.5 (line)",
     "group": "Other sports",
     "units": 1,
     "rank": 3,
-    "updated": "2026-12-15T20:47:57.005Z"
+    "updated": "2026-12-16T03:00:32.944942787Z"
   },
   {
     "id": "NHL|20261216|Columbus Blue Jackets|Carolina Hurricanes|S:TOT::UNDER::6.5",
@@ -450,13 +453,16 @@
     "stake": 25,
     "p": 0.5898991784534501,
     "placed": "16/12/26 11:16",
+    "result": "WON",
+    "score": "4-3",
+    "profit": 18.5,
     "paper": true,
     "market": "S:H2H::HOME",
     "label": "Buffalo Sabres to win",
     "group": "Other sports",
     "units": 1,
     "rank": 2,
-    "updated": "2026-12-15T22:16:36.866Z"
+    "updated": "2026-12-16T03:00:33.377734657Z"
   },
   {
     "id": "G1|20261216|Atromitos|AEK|G:Over/Under Total Goals First Half 1.5::Under 1.5",
