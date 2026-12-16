@@ -537,5 +537,21 @@
     "units": 1,
     "rank": 2,
     "updated": "2026-12-16T04:49:12.376Z"
+  },
+  {
+    "id": "G1|20261216|Atromitos|AEK|G:Match Handicap HOME +1.5 Goals (+1.5)::HOME (+1.5)",
+    "div": "G1",
+    "home": "Atromitos",
+    "away": "AEK",
+    "kickoff": "2026-12-16T17:00:00Z",
+    "odds": 1.57,
+    "stake": 25,
+    "p": 0.6404311877839588,
+    "placed": "16/12/26 17:49",
+    "market": "G:Match Handicap HOME +1.5 Goals (+1.5)::HOME (+1.5)",
+    "label": "Match Handicap Atromitos +1.5 Goals (+1.5): Atromitos (+1.5)",
+    "updated": "2026-12-16T04:49:48.785Z",
+    "units": 1,
+    "rank": 1
   }
 ]
