@@ -429,13 +429,16 @@
     "stake": 25,
     "p": 0.573322632830571,
     "placed": "16/12/26 09:48",
+    "result": "LOST",
+    "score": "2-5 · decided live 13:12 - 2nd",
+    "profit": -25,
     "paper": true,
     "market": "S:TOT::UNDER::6.5",
     "label": "Under 6.5",
     "group": "Other sports",
     "units": 1,
     "rank": 3,
-    "updated": "2026-12-15T22:16:42.711Z"
+    "updated": "2026-12-16T01:18:55.040755108Z"
   },
   {
     "id": "NHL|20261216|Buffalo Sabres|Calgary Flames|S:H2H::HOME",
