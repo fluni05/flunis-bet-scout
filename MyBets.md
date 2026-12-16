@@ -1,14 +1,16 @@
 # Fluni's Bet Scout - My bets
 
-_Updated Wed 16 Dec 4:51pm NZ_
+_Updated Wed 16 Dec 5:48pm NZ_
 
 ## Real bets
 
 **Record** 0–0 · **Strike** – · **Profit** +$0.00 · **ROI** –
 
-**Fund** $500 · **Available** $500 · **Pending** $0 · **1u** $25
+**Fund** $500 · **Available** $475 · **Pending** $25 · **1u** $25
 
-_No bets yet._
+| # | Bet | Match | Odds | Stake | Result |
+|---|---|---|---|---|---|
+| #1 | Minnesota Timberwolves to win | Minnesota Timberwolves v Los Angeles Lakers<br>Thu 17 Dec 3:30pm | 1.68 | $25 | ⏳ Pending |
 
 ## Paper bets
 
