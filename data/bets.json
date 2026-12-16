@@ -457,5 +457,22 @@
     "units": 1,
     "rank": 2,
     "updated": "2026-12-15T22:16:36.866Z"
+  },
+  {
+    "id": "G1|20261216|Atromitos|AEK|G:Over/Under Total Goals First Half 1.5::Under 1.5",
+    "div": "G1",
+    "home": "Atromitos",
+    "away": "AEK",
+    "kickoff": "2026-12-16T17:00:00Z",
+    "odds": 1.51,
+    "stake": 25,
+    "p": 0.6377826046080524,
+    "placed": "16/12/26 15:05",
+    "market": "G:Over/Under Total Goals First Half 1.5::Under 1.5",
+    "label": "Over/Under Total Goals First Half 1.5: Under 1.5",
+    "updated": "2026-12-16T02:05:01.168Z",
+    "units": 1.09,
+    "paper": true,
+    "rank": 1
   }
 ]
