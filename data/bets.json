@@ -491,5 +491,22 @@
     "units": 1.09,
     "paper": true,
     "rank": 2
+  },
+  {
+    "id": "NHL|20261217|Vegas Golden Knights|San Jose Sharks|S:LINE::AWAY::1.5",
+    "div": "NHL",
+    "home": "Vegas Golden Knights",
+    "away": "San Jose Sharks",
+    "kickoff": "2026-12-17T03:00:00Z",
+    "odds": 1.82,
+    "stake": 25,
+    "p": 0.5763797525183849,
+    "placed": "16/12/26 15:05",
+    "market": "S:LINE::AWAY::1.5",
+    "label": "San Jose Sharks +1.5 (line)",
+    "updated": "2026-12-16T02:05:03.279Z",
+    "units": 1.09,
+    "paper": true,
+    "rank": 3
   }
 ]
