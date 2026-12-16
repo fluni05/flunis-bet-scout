@@ -326,6 +326,7 @@ async function load() {
   if (S.fund) $('#fund').innerHTML = `Fund <b style="color:var(--text)">$${S.fund.real.toFixed(0)}</b> &nbsp;|&nbsp; Available <b style="color:var(--text)">$${S.fund.avail_real.toFixed(0)}</b> &nbsp;|&nbsp; 1u = <b style="color:var(--acc)">$${S.fund.unit_real}</b>`;
   const sig = JSON.stringify(S) + '|' + PENDING.length + '|' + view;
   if (sig !== lastSig) { lastSig = sig; render(); }
+  if (restoreY != null) { const y = restoreY; restoreY = null; requestAnimationFrame(() => scrollTo(0, y)); setTimeout(() => scrollTo(0, y), 700); } // after Refresh
   if (S.loading || !S.updated || S.odds_status?.running) setTimeout(load, 2500);
   if (WEB && PENDING.length && !fastPoll) fastPoll = setTimeout(() => { fastPoll = null; load().catch(() => {}); }, 6000); // check often until saved
 }
@@ -383,7 +384,7 @@ const MLABEL = {BTTS_Y:'BTTS Yes', BTTS_N:'BTTS No', O25:'Over 2.5 goals', U25:'
 const mlabel = k => MLABEL[k] || (k.startsWith('CO_') ? 'Over ' + k.slice(3) + ' corners' : k.startsWith('CU_') ? 'Under ' + k.slice(3) + ' corners' : k);
 const edgeTxt = e => `<span style="color:${e>=0?'var(--acc)':'var(--bad)'}">${e>=0?'+':''}${Math.round(e*100)}%</span>`;
 // ---- the "Scan for locks" button: best bets in games still to start today (the cloud refreshes these every 10 minutes)
-let dayMode = '', scoutAt = 0;
+let dayMode = '', scoutAt = 0, restoreY = null;
 // ---- which sports to search (ticked on this phone; remembered)
 const SPORTS = ['Football', 'NBA', 'NFL', 'NHL', 'UFC'];
 const sportOf = (q) => { const d = (q.id || '').split('|')[0]; return ['NBA', 'NFL', 'NHL', 'UFC'].includes(d) ? d : 'Football'; };
@@ -786,6 +787,8 @@ document.querySelectorAll('nav button[data-v]').forEach(b => b.onclick = () => {
 $('#scout').onclick = scout;
 $('#refresh').onclick = async () => { await api('/api/refresh', {}); setTimeout(load, 800); };
 { const h = location.hash.slice(1); if (['today', 'fixtures', 'tables', 'bets', 'settings'].includes(h)) { view = h; nav(); } }
+try { const b = JSON.parse(localStorage.getItem('fbs_back') || 'null'); localStorage.removeItem('fbs_back');
+  if (b && Date.now() - b.at < 10 * 60000) { view = b.view || view; window._ts = b.ts; window._td = b.td; window._ug = b.ug; dayMode = b.dm || dayMode; restoreY = b.y || 0; nav(); } } catch (e) {}
 if (WEB) {
   $('#refresh').textContent = 'Refresh';
   // ask the cloud for fresh data, then show it as soon as it's published (or reload the page after ~3 min)
@@ -793,11 +796,12 @@ if (WEB) {
     const btn = $('#refresh'), before = S && S.web && S.web.pushed;
     btn.textContent = 'Updating…'; btn.disabled = true;
     await webSend({id: Date.now().toString(36) + Math.random().toString(36).slice(2, 7), path: '/api/refresh', body: {}, at: Date.now()});
+    const reload = () => { try { localStorage.setItem('fbs_back', JSON.stringify({view, y: scrollY, ts: window._ts, td: window._td, ug: window._ug, dm: dayMode, at: Date.now()})); } catch (e) {} location.reload(); };
     for (let i = 0; i < 36; i++) {
       await new Promise((r) => setTimeout(r, 5000));
-      try { const st = await webGet('/state'); if (st && st.web && st.web.pushed !== before) { location.reload(); return; } } catch (e) {}
+      try { const st = await webGet('/state'); if (st && st.web && st.web.pushed !== before) { reload(); return; } } catch (e) {}
     }
-    location.reload();
+    reload();
   };
   if (ACCT) {
     addEventListener('hashchange', () => { if (location.hash.startsWith('#reset=')) { RESET = location.hash.slice(7); authScreen('reset'); } });
