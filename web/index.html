@@ -846,6 +846,8 @@ if (WEB) {
   setInterval(() => { if (!openId && !onAuth && document.visibilityState === 'visible') load().catch(() => {}); }, 60000);
   setInterval(() => { if (view === 'bets' && S && S.live && Object.keys(S.live).length && document.visibilityState === 'visible') render(); }, 30000); // live clocks tick
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && !onAuth) load().catch(() => {}); });
+  // coming back from Betcha: if the page came back empty or stale, load it again
+  addEventListener('pageshow', (e) => { if (e.persisted) { if (!$('#view') || !$('#view').innerHTML.trim()) location.reload(); else load().catch(() => {}); } });
 } else {
   load();
   setInterval(() => { if (view === 'today' && !openId) load(); }, 300000);
