@@ -483,7 +483,8 @@
     "group": "Goals",
     "units": 1.09,
     "rank": 1,
-    "updated": "2026-12-16T02:05:01.168Z"
+    "updated": "2026-12-16T05:04:15.524Z",
+    "deleted": true
   },
   {
     "id": "NHL|20261217|Anaheim Ducks|Vancouver Canucks|S:TOT::OVER::6.5",
