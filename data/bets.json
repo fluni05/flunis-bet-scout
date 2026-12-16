@@ -555,7 +555,8 @@
     "group": "Result",
     "units": 1,
     "rank": 1,
-    "updated": "2026-12-16T04:57:19.592Z"
+    "started": true,
+    "updated": "2026-12-16T17:02:05Z"
   },
   {
     "id": "NHL|20261217|Anaheim Ducks|Vancouver Canucks|S:TOT::OVER::6.5",
@@ -590,7 +591,8 @@
     "group": "Result",
     "units": 0.96,
     "rank": 1,
-    "updated": "2026-12-16T05:21:15.083Z"
+    "started": true,
+    "updated": "2026-12-16T17:02:05Z"
   },
   {
     "id": "NBA|20261217|Minnesota Timberwolves|Los Angeles Lakers|S:H2H::HOME",
