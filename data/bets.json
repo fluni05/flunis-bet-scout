@@ -590,5 +590,22 @@
     "units": 0.96,
     "paper": true,
     "rank": 1
+  },
+  {
+    "id": "NBA|20261217|Minnesota Timberwolves|Los Angeles Lakers|S:H2H::HOME",
+    "div": "NBA",
+    "home": "Minnesota Timberwolves",
+    "away": "Los Angeles Lakers",
+    "kickoff": "2026-12-17T02:30:00Z",
+    "odds": 1.68,
+    "stake": 25,
+    "p": 0.6160903906621915,
+    "placed": "16/12/26 18:21",
+    "market": "S:H2H::HOME",
+    "label": "Minnesota Timberwolves to win",
+    "updated": "2026-12-16T05:21:16.137Z",
+    "units": 0.96,
+    "paper": true,
+    "rank": 2
   }
 ]
