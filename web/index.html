@@ -31,7 +31,7 @@
   table { width:100%; border-collapse:collapse; }
   th, td { text-align:left; padding:7px 8px; border-bottom:1px solid var(--line); }
   th { color:var(--mut); font-weight:500; font-size:12px; }
-  tr.click { cursor:pointer; } tr.click:hover { background:#1d212a; }
+  tr.click, th.click { cursor:pointer; } th.click { user-select:none; } tr.click:hover { background:#1d212a; }
   input, select { background:#11141a; color:var(--text); border:1px solid var(--line); border-radius:6px; padding:6px 8px; font:inherit; }
   input.odds { width:72px; }
   button.btn { background:var(--acc); color:#06210f; border:0; border-radius:6px; padding:7px 12px; font-weight:600; cursor:pointer; }
@@ -640,6 +640,21 @@ function fixtureRows(list) {
 // Re-drawing the page replaces the tables, which used to snap a sideways-scrolled table back to the start.
 // Keep each table's sideways scroll across re-draws, and don't re-draw at all when nothing changed.
 let lastSig = '', lastView = '';
+// My bets: tap a column heading to sort by it, tap again to flip (remembered on this phone)
+let betSort = (() => { try { return JSON.parse(localStorage.getItem('fbs_betsort')) || {k: '', dir: -1}; } catch (e) { return {k: '', dir: -1}; } })();
+function setBetSort(k) {
+  betSort = betSort.k === k ? {k, dir: -betSort.dir} : {k, dir: ['bet', 'match', 'ko', 'result'].includes(k) ? 1 : -1};
+  try { localStorage.setItem('fbs_betsort', JSON.stringify(betSort)); } catch (e) {}
+  lastSig = ''; render();
+}
+function sortBets(b) {
+  const k = betSort.k;
+  if (!k) return b;
+  const resRank = (x) => x.result ? ({WON: 2, VOID: 3, LOST: 4}[x.result] || 5) : (S.live && S.live[x.id] ? 0 : 1);
+  const val = (x) => ({bet: (x.label || '').toLowerCase(), match: (x.home + ' ' + x.away).toLowerCase(), ko: Date.parse(x.kickoff) || 0, odds: x.odds || 0,
+    stake: x.stake || 0, payout: (x.stake || 0) * (x.odds || 0), p: x.p || 0, result: resRank(x) * 1e6 - (x.profit || 0)})[k];
+  return b.map((x, i) => [x, i]).sort(([x, i], [y, j]) => { const a = val(x), c = val(y); return (a < c ? -1 : a > c ? 1 : i - j) * (a === c ? 1 : betSort.dir); }).map(([x]) => x);
+}
 let keepOpen = new Set(); // "Why" dropdowns left open (kept across re-renders and Refresh)
 function render() {
   const tabs = () => [...document.querySelectorAll('#view table')];
@@ -699,7 +714,7 @@ function renderNow() {
   } else if (view === 'bets') {
     const section = (title, list, paper) => {
       const fund = paper ? S.fund.paper : S.fund.real, unit = paper ? S.fund.unit_paper : S.fund.unit_real;
-      const b = list.slice().reverse().sort((x, y) => (!!x.result - !!y.result) || ((y.p || 0) - (x.p || 0))), done = b.filter(x => x.result), won = done.filter(x => x.result === 'WON');
+      const b = sortBets(list.slice().reverse().sort((x, y) => (!!x.result - !!y.result) || ((y.p || 0) - (x.p || 0)))), done = b.filter(x => x.result), won = done.filter(x => x.result === 'WON');
       const staked = done.reduce((t,x)=>t+x.stake,0), profit = done.reduce((t,x)=>t+(x.profit||0),0);
       const pending = b.filter(x => !x.result).reduce((t,x)=>t+x.stake,0);
       return `<div class="card"><div class="row"><b style="font-size:16px">${title}</b>
@@ -712,7 +727,8 @@ function renderNow() {
           <div><div class="mut small">Fund</div><div class="big" style="font-size:22px;color:var(--text)">$${fund.toFixed(0)}</div></div>
           <div><div class="mut small">Available</div><div class="big" style="font-size:22px;color:var(--text)">$${(paper ? S.fund.avail_paper : S.fund.avail_real).toFixed(0)}</div></div>
           <div><div class="mut small">1 unit</div><div class="big" style="font-size:22px;color:var(--acc)">$${unit}</div></div></div></div>
-        ${breakdown(done)}<table style="margin-top:10px"><tr><th>#</th><th>Bet</th><th>Match</th><th>Kick-off</th><th>Odds</th><th>Stake</th><th>Payout</th><th>Model</th><th>Result</th><th></th></tr>
+        ${breakdown(done)}<table style="margin-top:10px"><tr><th>#</th>${[['bet','Bet'],['match','Match'],['ko','Kick-off'],['odds','Odds'],['stake','Stake'],['payout','Payout'],['p','Model'],['result','Result']].map(([k, t]) =>
+          `<th class="click" style="white-space:nowrap" onclick="setBetSort('${k}')">${t}${betSort.k === k ? (betSort.dir > 0 ? ' ▲' : ' ▼') : ''}</th>`).join('')}<th></th></tr>
         ${b.map((x, n)=>`<tr><td class="mut"><b>#${n + 1}</b></td><td>${esc(x.label || mlabel(x.id.split('|')[4] || 'BTTS_Y'))}</td><td>${esc(x.home)} v ${esc(x.away)}</td><td class="mut">${x.kickoff && x.kickoff.length > 5 ? ko(x.kickoff) : ''}</td><td>${n2(x.odds)}</td><td>$${x.stake}${x.units ? ' <span class="mut small">' + x.units + 'u</span>' : ''}</td><td>$${(x.stake*x.odds).toFixed(2)}</td><td>${pct(x.p)}</td>
           <td class="${x.result==='WON'?'won':x.result==='VOID'?'mut':x.result?'lost':'mut'}">${x.result ? x.result+' '+String(x.score || '').replace('decided live', 'secured live').replace('decided at', 'secured at')+' ('+(x.profit>=0?'+$':'-$')+Math.abs(x.profit).toFixed(2)+')' : (x.saving ? '⏳ Saving…' : liveCell(x))}</td>
           <td><button class="ghost small" onclick="delBet(${reg(x)})">✕</button></td></tr>`).join('') || `<tr><td class="mut" colspan="10">No ${paper?'paper ':''}bets yet.</td></tr>`}</table></div>`;
