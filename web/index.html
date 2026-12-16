@@ -481,7 +481,7 @@ function tomorrowCard(r) {
           <div>${esc(q.home)} v ${esc(q.away)}</div>
           <div class="mut small">${esc(q.league)} · ${esc(q.kickoff_local)}</div></div>
         <div class="pr"><div class="big">${pct(q.p)}</div><div class="small mut">${src(q)} @ <b style="color:var(--text)">${n2(q.price)}</b></div><div class="small">edge ${edgeTxt(q.edge)}</div></div></div>
-      <details class="why"><summary>Why</summary><ul>${q.p_betcha ? `<li>Model ${pct(q.p_model)} · ${srcWord(q)} price ${pct(q.p_betcha)}</li>` : ''}${q.why.slice(q.p_betcha ? 1 : 0).map(w => `<li>${esc(w)}</li>`).join('')}</ul></details>
+      <details class="why" data-k="${esc(q.id || '')}"><summary>Why</summary><ul>${q.p_betcha ? `<li>Model ${pct(q.p_model)} · ${srcWord(q)} price ${pct(q.p_betcha)}</li>` : ''}${q.why.slice(q.p_betcha ? 1 : 0).map(w => `<li>${esc(w)}</li>`).join('')}</ul></details>
       ${betBox(q, q.price)}</div>`).join('')}
     ${outlook(r.picks)}
     ${r.more && r.more.length ? `<div class="sec"><b>Next best</b>
@@ -640,12 +640,16 @@ function fixtureRows(list) {
 // Re-drawing the page replaces the tables, which used to snap a sideways-scrolled table back to the start.
 // Keep each table's sideways scroll across re-draws, and don't re-draw at all when nothing changed.
 let lastSig = '', lastView = '';
+let keepOpen = new Set(); // "Why" dropdowns left open (kept across re-renders and Refresh)
 function render() {
   const tabs = () => [...document.querySelectorAll('#view table')];
-  const xs = view === lastView ? tabs().map((t) => t.scrollLeft) : [];
+  const xs = view === lastView ? tabs().map((t) => t.scrollLeft) : (window._xs || []);
+  if (S && S.updated) window._xs = null;
+  document.querySelectorAll('#view details[data-k]').forEach((d) => { if (d.open) keepOpen.add(d.dataset.k); else keepOpen.delete(d.dataset.k); });
   renderNow();
   lastView = view;
   tabs().forEach((t, i) => { if (xs[i]) t.scrollLeft = xs[i]; });
+  document.querySelectorAll('#view details[data-k]').forEach((d) => { if (keepOpen.has(d.dataset.k)) d.open = true; });
 }
 function renderNow() {
   REG = [];
@@ -788,7 +792,8 @@ $('#scout').onclick = scout;
 $('#refresh').onclick = async () => { await api('/api/refresh', {}); setTimeout(load, 800); };
 { const h = location.hash.slice(1); if (['today', 'fixtures', 'tables', 'bets', 'settings'].includes(h)) { view = h; nav(); } }
 try { const b = JSON.parse(localStorage.getItem('fbs_back') || 'null'); localStorage.removeItem('fbs_back');
-  if (b && Date.now() - b.at < 10 * 60000) { view = b.view || view; window._ts = b.ts; window._td = b.td; window._ug = b.ug; dayMode = b.dm || dayMode; restoreY = b.y || 0; nav(); } } catch (e) {}
+  if (b && Date.now() - b.at < 10 * 60000) { view = b.view || view; window._ts = b.ts; window._td = b.td; window._ug = b.ug; window._lf = b.lf; dayMode = b.dm || dayMode;
+    openId = b.openId || null; openMk = b.openMk || null; if (b.mGroup) mGroup = b.mGroup; keepOpen = new Set(b.open || []); window._xs = b.xs || null; restoreY = b.y || 0; nav(); } } catch (e) {}
 if (WEB) {
   $('#refresh').textContent = 'Refresh';
   // ask the cloud for fresh data, then show it as soon as it's published (or reload the page after ~3 min)
@@ -796,7 +801,12 @@ if (WEB) {
     const btn = $('#refresh'), before = S && S.web && S.web.pushed;
     btn.textContent = 'Updating…'; btn.disabled = true;
     await webSend({id: Date.now().toString(36) + Math.random().toString(36).slice(2, 7), path: '/api/refresh', body: {}, at: Date.now()});
-    const reload = () => { try { localStorage.setItem('fbs_back', JSON.stringify({view, y: scrollY, ts: window._ts, td: window._td, ug: window._ug, dm: dayMode, at: Date.now()})); } catch (e) {} location.reload(); };
+    const reload = () => {
+      document.querySelectorAll('#view details[data-k]').forEach((d) => { if (d.open) keepOpen.add(d.dataset.k); else keepOpen.delete(d.dataset.k); });
+      try { localStorage.setItem('fbs_back', JSON.stringify({view, y: scrollY, ts: window._ts, td: window._td, ug: window._ug, lf: window._lf, dm: dayMode, openId, openMk, mGroup,
+        open: [...keepOpen], xs: [...document.querySelectorAll('#view table')].map((t) => t.scrollLeft), at: Date.now()})); } catch (e) {}
+      location.reload();
+    };
     for (let i = 0; i < 36; i++) {
       await new Promise((r) => setTimeout(r, 5000));
       try { const st = await webGet('/state'); if (st && st.web && st.web.pushed !== before) { reload(); return; } } catch (e) {}
