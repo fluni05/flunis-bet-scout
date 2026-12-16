@@ -553,8 +553,7 @@
     "group": "Result",
     "units": 1,
     "rank": 1,
-    "updated": "2026-12-16T04:57:19.592Z",
-    "deleted": false
+    "updated": "2026-12-16T04:57:19.592Z"
   },
   {
     "id": "NHL|20261217|Anaheim Ducks|Vancouver Canucks|S:TOT::OVER::6.5",
@@ -568,6 +567,7 @@
     "placed": "16/12/26 17:51",
     "market": "S:TOT::OVER::6.5",
     "label": "Over 6.5",
+    "group": "Other sports",
     "units": 1,
     "rank": 3,
     "updated": "2026-12-16T04:51:21.602Z"
