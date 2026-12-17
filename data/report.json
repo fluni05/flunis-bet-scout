@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "for_day": "Friday 18 Dec",
-  "made": "17 Dec 19:10",
+  "made": "17 Dec 19:17",
   "picks": [
     {
       "rank": 1,
@@ -211,14 +211,14 @@
       "league": "England League Two",
       "kickoff": "2026-12-17T20:00:00Z",
       "kickoff_local": "Fri 9:00am",
-      "p": 0.6099441740064098,
-      "p_model": 0.6189990318248613,
+      "p": 0.6099441067304141,
+      "p_model": 0.6189988972728702,
       "p_betcha": 0.6008893161879582,
       "price_from": "Betcha",
       "fair_odds": 1.64,
       "price": 1.57,
-      "edge": -0.042387646809936674,
-      "kelly": -0.0743642926490117,
+      "edge": -0.04238775243324977,
+      "kelly": -0.07436447795306976,
       "why": [
         "Chance 61%: model says 62%, Betcha price says 60%",
         "62% chance both score (model 59%, recent form 73%, bookies 54%)",
@@ -431,10 +431,10 @@
     {
       "rank": 14,
       "day": "Tomorrow",
-      "id": "E3|20261217|Crewe|Salford|G:Double Chance::HOME or Draw",
+      "id": "E3|20261217|Crewe|Salford|G:Match Handicap HOME +1.0 Goal (+1)::HOME (+1)",
       "fixture": "E3|20261217|Crewe|Salford",
-      "market": "G:Double Chance::HOME or Draw",
-      "label": "Double Chance: Crewe or Draw",
+      "market": "G:Match Handicap HOME +1.0 Goal (+1)::HOME (+1)",
+      "label": "Match Handicap Crewe +1.0 Goal (+1): Crewe (+1)",
       "group": "Result",
       "home": "Crewe",
       "away": "Salford",
@@ -499,10 +499,10 @@
     {
       "rank": 16,
       "day": "Tomorrow",
-      "id": "E3|20261217|Crewe|Salford|G:Match Handicap HOME +1.0 Goal (+1)::HOME (+1)",
+      "id": "E3|20261217|Crewe|Salford|G:Double Chance::HOME or Draw",
       "fixture": "E3|20261217|Crewe|Salford",
-      "market": "G:Match Handicap HOME +1.0 Goal (+1)::HOME (+1)",
-      "label": "Match Handicap Crewe +1.0 Goal (+1): Crewe (+1)",
+      "market": "G:Double Chance::HOME or Draw",
+      "label": "Double Chance: Crewe or Draw",
       "group": "Result",
       "home": "Crewe",
       "away": "Salford",
@@ -613,14 +613,14 @@
       "league": "England League Two",
       "kickoff": "2026-12-17T20:00:00Z",
       "kickoff_local": "Fri 9:00am",
-      "p": 0.5636567412950708,
-      "p_model": 0.5555581938537208,
+      "p": 0.5636566607990814,
+      "p_model": 0.5555580328617419,
       "p_betcha": 0.5717552887364208,
       "price_from": "Betcha",
       "fair_odds": 1.77,
       "price": 1.65,
-      "edge": -0.06996637686313323,
-      "kelly": -0.10764057978943575,
+      "edge": -0.06996650968151574,
+      "kelly": -0.10764078412540885,
       "why": [
         "Chance 56%: model says 56%, Betcha price says 57%",
         "56% chance of over 2.5 goals (model 57%, recent form 54%, bookies 56%)",
@@ -1411,5 +1411,5 @@
   "checked": 13,
   "message": "",
   "notified": true,
-  "stamp": "2026-12-17T06:10:14.7030749Z"
+  "stamp": "2026-12-17T06:17:55.6328015Z"
 }
