@@ -650,8 +650,7 @@
     "group": "Other sports",
     "units": 0.95,
     "rank": 1,
-    "updated": "2026-12-17T22:16:42.996Z",
-    "deleted": false
+    "updated": "2026-12-17T22:16:42.996Z"
   },
   {
     "id": "NHL|20261218|Columbus Blue Jackets|Seattle Kraken|S:LINE::AWAY::1.5",
@@ -699,11 +698,12 @@
     "stake": 21,
     "p": 0.6146096713652331,
     "placed": "18/12/26 11:16",
+    "paper": true,
     "market": "S:H2H::AWAY",
     "label": "Carolina Hurricanes to win",
-    "updated": "2026-12-17T22:16:44.344Z",
+    "group": "Other sports",
     "units": 0.95,
-    "paper": true,
-    "rank": 3
+    "rank": 3,
+    "updated": "2026-12-17T22:16:44.344Z"
   }
 ]
