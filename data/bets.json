@@ -650,7 +650,8 @@
     "group": "Other sports",
     "units": 0.95,
     "rank": 1,
-    "updated": "2026-12-17T22:16:42.996Z"
+    "close": 1.51,
+    "updated": "2026-12-17T23:01:12Z"
   },
   {
     "id": "NHL|20261218|Columbus Blue Jackets|Seattle Kraken|S:LINE::AWAY::1.5",
@@ -668,7 +669,8 @@
     "group": "Other sports",
     "units": 0.95,
     "rank": 3,
-    "updated": "2026-12-17T22:15:44.373Z"
+    "close": 1.65,
+    "updated": "2026-12-17T23:01:12Z"
   },
   {
     "id": "NHL|20261218|Tampa Bay Lightning|Calgary Flames|S:LINE::AWAY::1.5",
