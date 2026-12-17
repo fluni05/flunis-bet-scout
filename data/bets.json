@@ -669,7 +669,8 @@
     "group": "Other sports",
     "units": 0.95,
     "rank": 3,
-    "updated": "2026-12-17T19:02:49.895Z"
+    "updated": "2026-12-17T22:15:44.373Z",
+    "deleted": false
   },
   {
     "id": "NHL|20261218|Tampa Bay Lightning|Calgary Flames|S:LINE::AWAY::1.5",
