@@ -539,7 +539,8 @@
     "group": "Other sports",
     "units": 1,
     "rank": 2,
-    "updated": "2026-12-16T04:49:12.376Z"
+    "started": true,
+    "updated": "2026-12-17T02:48:25Z"
   },
   {
     "id": "G1|20261216|Atromitos|AEK|G:Match Handicap HOME +1.5 Goals (+1.5)::HOME (+1.5)",
@@ -618,6 +619,7 @@
     "group": "Other sports",
     "units": 0.96,
     "rank": 2,
-    "updated": "2026-12-16T05:21:16.137Z"
+    "started": true,
+    "updated": "2026-12-17T02:48:26Z"
   }
 ]
