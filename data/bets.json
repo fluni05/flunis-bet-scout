@@ -650,7 +650,8 @@
     "group": "Other sports",
     "units": 0.95,
     "rank": 1,
-    "updated": "2026-12-17T19:02:47.548Z"
+    "updated": "2026-12-17T22:15:42.239Z",
+    "deleted": false
   },
   {
     "id": "NHL|20261218|Columbus Blue Jackets|Seattle Kraken|S:LINE::AWAY::1.5",
