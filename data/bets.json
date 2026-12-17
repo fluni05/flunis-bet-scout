@@ -650,5 +650,22 @@
     "units": 0.95,
     "paper": true,
     "rank": 1
+  },
+  {
+    "id": "NHL|20261218|Columbus Blue Jackets|Seattle Kraken|S:LINE::AWAY::1.5",
+    "div": "NHL",
+    "home": "Columbus Blue Jackets",
+    "away": "Seattle Kraken",
+    "kickoff": "2026-12-18T00:00:00Z",
+    "odds": 1.65,
+    "stake": 21,
+    "p": 0.6317552887364208,
+    "placed": "18/12/26 08:02",
+    "market": "S:LINE::AWAY::1.5",
+    "label": "Seattle Kraken +1.5 (line)",
+    "updated": "2026-12-17T19:02:49.895Z",
+    "units": 0.95,
+    "paper": true,
+    "rank": 3
   }
 ]
