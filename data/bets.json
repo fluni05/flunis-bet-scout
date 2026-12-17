@@ -502,7 +502,8 @@
     "group": "Other sports",
     "units": 1.09,
     "rank": 2,
-    "updated": "2026-12-16T02:05:02.121Z"
+    "started": true,
+    "updated": "2026-12-17T02:12:05Z"
   },
   {
     "id": "NHL|20261217|Vegas Golden Knights|San Jose Sharks|S:LINE::AWAY::1.5",
@@ -576,7 +577,8 @@
     "group": "Other sports",
     "units": 1,
     "rank": 3,
-    "updated": "2026-12-16T04:59:06.638Z"
+    "started": true,
+    "updated": "2026-12-17T02:12:06Z"
   },
   {
     "id": "G1|20261216|Atromitos|AEK|G:Match Handicap HOME +2.0 Goals (+2)::HOME (+2)",
