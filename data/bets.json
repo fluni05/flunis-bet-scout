@@ -537,13 +537,16 @@
     "stake": 25,
     "p": 0.6160903906621915,
     "placed": "16/12/26 17:46",
+    "result": "LOST",
+    "score": "118-121",
+    "profit": -25,
     "market": "S:H2H::HOME",
     "label": "Minnesota Timberwolves to win",
     "group": "Other sports",
     "units": 1,
     "rank": 2,
     "started": true,
-    "updated": "2026-12-17T02:48:25Z"
+    "updated": "2026-12-17T05:20:30.872958364Z"
   },
   {
     "id": "G1|20261216|Atromitos|AEK|G:Match Handicap HOME +1.5 Goals (+1.5)::HOME (+1.5)",
@@ -619,6 +622,9 @@
     "stake": 25,
     "p": 0.6160903906621915,
     "placed": "16/12/26 18:21",
+    "result": "LOST",
+    "score": "118-121",
+    "profit": -25,
     "paper": true,
     "market": "S:H2H::HOME",
     "label": "Minnesota Timberwolves to win",
@@ -626,6 +632,6 @@
     "units": 0.96,
     "rank": 2,
     "started": true,
-    "updated": "2026-12-17T02:48:26Z"
+    "updated": "2026-12-17T05:20:30.966193068Z"
   }
 ]
