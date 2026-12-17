@@ -496,6 +496,9 @@
     "stake": 25,
     "p": 0.5808890662680571,
     "placed": "16/12/26 15:05",
+    "result": "LOST",
+    "score": "4-2",
+    "profit": -25,
     "paper": true,
     "market": "S:TOT::OVER::6.5",
     "label": "Over 6.5",
@@ -503,7 +506,7 @@
     "units": 1.09,
     "rank": 2,
     "started": true,
-    "updated": "2026-12-17T02:12:05Z"
+    "updated": "2026-12-17T04:50:30.267578888Z"
   },
   {
     "id": "NHL|20261217|Vegas Golden Knights|San Jose Sharks|S:LINE::AWAY::1.5",
@@ -573,13 +576,16 @@
     "stake": 25,
     "p": 0.5844816974728332,
     "placed": "16/12/26 17:51",
+    "result": "LOST",
+    "score": "4-2",
+    "profit": -25,
     "market": "S:TOT::OVER::6.5",
     "label": "Over 6.5",
     "group": "Other sports",
     "units": 1,
     "rank": 3,
     "started": true,
-    "updated": "2026-12-17T02:12:06Z"
+    "updated": "2026-12-17T04:50:30.478472543Z"
   },
   {
     "id": "G1|20261216|Atromitos|AEK|G:Match Handicap HOME +2.0 Goals (+2)::HOME (+2)",
