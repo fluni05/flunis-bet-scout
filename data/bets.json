@@ -633,5 +633,22 @@
     "rank": 2,
     "started": true,
     "updated": "2026-12-17T05:20:30.966193068Z"
+  },
+  {
+    "id": "NHL|20261218|Boston Bruins|St. Louis Blues|S:LINE::AWAY::1.5",
+    "div": "NHL",
+    "home": "Boston Bruins",
+    "away": "St. Louis Blues",
+    "kickoff": "2026-12-18T00:00:00Z",
+    "odds": 1.51,
+    "stake": 21,
+    "p": 0.663949939570986,
+    "placed": "18/12/26 08:02",
+    "market": "S:LINE::AWAY::1.5",
+    "label": "St. Louis Blues +1.5 (line)",
+    "updated": "2026-12-17T19:02:47.548Z",
+    "units": 0.95,
+    "paper": true,
+    "rank": 1
   }
 ]
