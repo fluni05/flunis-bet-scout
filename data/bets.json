@@ -644,12 +644,13 @@
     "stake": 21,
     "p": 0.663949939570986,
     "placed": "18/12/26 08:02",
+    "paper": true,
     "market": "S:LINE::AWAY::1.5",
     "label": "St. Louis Blues +1.5 (line)",
-    "updated": "2026-12-17T19:02:47.548Z",
+    "group": "Other sports",
     "units": 0.95,
-    "paper": true,
-    "rank": 1
+    "rank": 1,
+    "updated": "2026-12-17T19:02:47.548Z"
   },
   {
     "id": "NHL|20261218|Columbus Blue Jackets|Seattle Kraken|S:LINE::AWAY::1.5",
@@ -661,12 +662,13 @@
     "stake": 21,
     "p": 0.6317552887364208,
     "placed": "18/12/26 08:02",
+    "paper": true,
     "market": "S:LINE::AWAY::1.5",
     "label": "Seattle Kraken +1.5 (line)",
-    "updated": "2026-12-17T19:02:49.895Z",
+    "group": "Other sports",
     "units": 0.95,
-    "paper": true,
-    "rank": 3
+    "rank": 3,
+    "updated": "2026-12-17T19:02:49.895Z"
   },
   {
     "id": "NHL|20261218|Tampa Bay Lightning|Calgary Flames|S:LINE::AWAY::1.5",
@@ -678,11 +680,12 @@
     "stake": 21,
     "p": 0.5816300438148279,
     "placed": "18/12/26 08:02",
+    "paper": true,
     "market": "S:LINE::AWAY::1.5",
     "label": "Calgary Flames +1.5 (line)",
-    "updated": "2026-12-17T19:02:48.752Z",
+    "group": "Other sports",
     "units": 0.95,
-    "paper": true,
-    "rank": 2
+    "rank": 2,
+    "updated": "2026-12-17T19:02:48.752Z"
   }
 ]
