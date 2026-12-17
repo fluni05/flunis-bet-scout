@@ -470,6 +470,8 @@ function tomorrowCard(r) {
   const src = (q) => q.estimated ? 'est.' : priceWord(q).trim();
   return `<div class="card pick">${head}
     ${r.message && !r.picks.length ? `<div class="mut" style="margin-top:8px">${esc(r.message)}</div>` : ''}
+    ${r.no_top ? `<div class="pk"><div class="row" style="align-items:flex-start;flex-wrap:nowrap"><span class="rk one">#1</span>
+      <div><div class="pl">No bet today</div><div class="mut small">Nothing 70%+ likely at $1.45+</div></div></div></div>` : ''}
     ${r.picks.map(q => `<div class="pk">
       <div class="row" style="align-items:flex-start;flex-wrap:nowrap">
         <span class="rk ${q.rank === 1 ? 'one' : ''}">#${q.rank}${q.value ? '<div class="vtag">value</div>' : ''}</span>
@@ -732,10 +734,12 @@ function renderNow() {
           <div><div class="mut small">Pending</div><div class="big" style="font-size:22px;color:var(--text)">$${pending.toFixed(0)}</div></div>
           <div><div class="mut small">Fund</div><div class="big" style="font-size:22px;color:var(--text)">$${fund.toFixed(0)}</div></div>
           <div><div class="mut small">Available</div><div class="big" style="font-size:22px;color:var(--text)">$${(paper ? S.fund.avail_paper : S.fund.avail_real).toFixed(0)}</div></div>
-          <div><div class="mut small">1 unit</div><div class="big" style="font-size:22px;color:var(--acc)">$${unit}</div></div></div></div>
+          <div><div class="mut small">1 unit</div><div class="big" style="font-size:22px;color:var(--acc)">$${unit}</div></div>
+          ${(() => { const c = b.filter((x) => x.close > 1); if (!c.length) return ''; const beat = c.filter((x) => x.odds > x.close).length;
+            return `<div><div class="mut small">Beat closing price</div><div class="big" style="font-size:22px;color:${beat * 2 >= c.length ? 'var(--acc)' : 'var(--bad)'}">${beat}/${c.length}</div></div>`; })()}</div></div>
         ${breakdown(done)}<table style="margin-top:10px"><tr><th>#</th>${[['bet','Bet'],['match','Match'],['ko','Kick-off'],['odds','Odds'],['stake','Stake'],['payout','Payout'],['p','Model'],['result','Result']].map(([k, t]) =>
           `<th class="click" style="white-space:nowrap" onclick="setBetSort('${k}')">${t}${betSort.k === k ? (betSort.dir > 0 ? ' ▲' : ' ▼') : ''}</th>`).join('')}<th></th></tr>
-        ${b.map((x, n)=>`<tr><td class="mut"><b>#${n + 1}</b></td><td>${esc(x.label || mlabel(x.id.split('|')[4] || 'BTTS_Y'))}</td><td>${esc(x.home)} v ${esc(x.away)}</td><td class="mut">${x.kickoff && x.kickoff.length > 5 ? ko(x.kickoff) : ''}</td><td>${n2(x.odds)}</td><td>$${x.stake}${x.units ? ' <span class="mut small">' + x.units + 'u</span>' : ''}</td><td>$${(x.stake*x.odds).toFixed(2)}</td><td>${pct(x.p)}</td>
+        ${b.map((x, n)=>`<tr><td class="mut"><b>#${n + 1}</b></td><td>${esc(x.label || mlabel(x.id.split('|')[4] || 'BTTS_Y'))}</td><td>${esc(x.home)} v ${esc(x.away)}</td><td class="mut">${x.kickoff && x.kickoff.length > 5 ? ko(x.kickoff) : ''}</td><td style="white-space:nowrap">${n2(x.odds)}${x.close ? ` <span class="small ${x.close < x.odds ? 'won' : x.close > x.odds ? 'lost' : 'mut'}">→ ${n2(x.close)}</span>` : ''}</td><td>$${x.stake}${x.units ? ' <span class="mut small">' + x.units + 'u</span>' : ''}</td><td>$${(x.stake*x.odds).toFixed(2)}</td><td>${pct(x.p)}</td>
           <td class="${x.result==='WON'?'won':x.result==='VOID'?'mut':x.result?'lost':'mut'}">${x.result ? x.result+' '+String(x.score || '').replace('decided live', 'secured live').replace('decided at', 'secured at')+' ('+(x.profit>=0?'+$':'-$')+Math.abs(x.profit).toFixed(2)+')' : (x.saving ? '⏳ Saving…' : liveCell(x))}</td>
           <td style="white-space:nowrap">${x.result ? '' : `<button class="ghost small" onclick="api('/api/open-betcha', {id: A(${reg(x)}).id})">Watch ↗</button> `}<button class="ghost small" onclick="delBet(${reg(x)})">✕</button></td></tr>`).join('') || `<tr><td class="mut" colspan="10">No ${paper?'paper ':''}bets yet.</td></tr>`}</table></div>`;
     };
