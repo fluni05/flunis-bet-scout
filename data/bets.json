@@ -667,6 +667,9 @@
     "stake": 21,
     "p": 0.6317552887364208,
     "placed": "18/12/26 08:02",
+    "result": "WON",
+    "score": "4-3",
+    "profit": 13.65,
     "paper": true,
     "market": "S:LINE::AWAY::1.5",
     "label": "Seattle Kraken +1.5 (line)",
@@ -675,7 +678,7 @@
     "rank": 3,
     "started": true,
     "close": 1.65,
-    "updated": "2026-12-18T00:08:28Z"
+    "updated": "2026-12-18T02:41:22.931473134Z"
   },
   {
     "id": "NHL|20261218|Tampa Bay Lightning|Calgary Flames|S:LINE::AWAY::1.5",
