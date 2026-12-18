@@ -729,12 +729,13 @@
     "stake": 21,
     "p": 0.6099338160346411,
     "placed": "19/12/26 09:53",
+    "paper": true,
     "market": "S:LINE::AWAY::1.5",
     "label": "Seattle Kraken +1.5 (line)",
-    "updated": "2026-12-18T20:53:50.172Z",
+    "group": "Other sports",
     "units": 0.95,
-    "paper": true,
-    "rank": 1
+    "rank": 1,
+    "updated": "2026-12-18T20:53:50.172Z"
   },
   {
     "id": "NHL|20261219|Minnesota Wild|Anaheim Ducks|S:LINE::AWAY::1.5",
@@ -746,11 +747,12 @@
     "stake": 21,
     "p": 0.593684413207871,
     "placed": "19/12/26 09:53",
+    "paper": true,
     "market": "S:LINE::AWAY::1.5",
     "label": "Anaheim Ducks +1.5 (line)",
-    "updated": "2026-12-18T20:53:51.748Z",
+    "group": "Other sports",
     "units": 0.95,
-    "paper": true,
-    "rank": 2
+    "rank": 2,
+    "updated": "2026-12-18T20:53:51.748Z"
   }
 ]
