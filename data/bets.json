@@ -707,6 +707,9 @@
     "stake": 21,
     "p": 0.6146096713652331,
     "placed": "18/12/26 11:16",
+    "result": "LOST",
+    "score": "1-0",
+    "profit": -21,
     "paper": true,
     "market": "S:H2H::AWAY",
     "label": "Carolina Hurricanes to win",
@@ -714,6 +717,6 @@
     "units": 0.95,
     "rank": 3,
     "started": true,
-    "updated": "2026-12-18T02:07:03Z"
+    "updated": "2026-12-18T04:50:50.846204849Z"
   }
 ]
