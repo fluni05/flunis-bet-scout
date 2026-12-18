@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "for_day": "Saturday 19 Dec",
-  "made": "18 Dec 19:22",
+  "made": "18 Dec 19:29",
   "picks": [
     {
       "rank": 1,
@@ -154,7 +154,7 @@
       "kickoff": "2026-12-18T19:00:00Z",
       "kickoff_local": "Sat 8:00am",
       "p": 0.6608893161879581,
-      "p_model": 0.7209990902832674,
+      "p_model": 0.7209991960984391,
       "p_betcha": 0.6008893161879582,
       "price_from": "Betcha",
       "fair_odds": 1.51,
@@ -188,7 +188,7 @@
       "kickoff": "2026-12-18T19:00:00Z",
       "kickoff_local": "Sat 8:00am",
       "p": 0.6608893161879581,
-      "p_model": 0.7773694320623921,
+      "p_model": 0.7773690725106346,
       "p_betcha": 0.6008893161879582,
       "price_from": "Betcha",
       "fair_odds": 1.51,
@@ -243,10 +243,10 @@
     {
       "rank": 8,
       "day": "Tomorrow",
-      "id": "E2|20261218|Cambridge|Stevenage|G:Over/Under AWAY Total Goals 0.5::Over 0.5",
+      "id": "E2|20261218|Cambridge|Stevenage|G:AWAY to Score::Yes",
       "fixture": "E2|20261218|Cambridge|Stevenage",
-      "market": "G:Over/Under AWAY Total Goals 0.5::Over 0.5",
-      "label": "Over/Under Stevenage Total Goals 0.5: Over 0.5",
+      "market": "G:AWAY to Score::Yes",
+      "label": "Stevenage to Score: Yes",
       "group": "Goals",
       "home": "Cambridge",
       "away": "Stevenage",
@@ -277,10 +277,10 @@
     {
       "rank": 9,
       "day": "Tomorrow",
-      "id": "E2|20261218|Cambridge|Stevenage|G:AWAY to Score::Yes",
+      "id": "E2|20261218|Cambridge|Stevenage|G:Over/Under AWAY Total Goals 0.5::Over 0.5",
       "fixture": "E2|20261218|Cambridge|Stevenage",
-      "market": "G:AWAY to Score::Yes",
-      "label": "Stevenage to Score: Yes",
+      "market": "G:Over/Under AWAY Total Goals 0.5::Over 0.5",
+      "label": "Over/Under Stevenage Total Goals 0.5: Over 0.5",
       "group": "Goals",
       "home": "Cambridge",
       "away": "Stevenage",
@@ -1454,5 +1454,5 @@
   "checked": 12,
   "message": "",
   "notified": true,
-  "stamp": "2026-12-18T06:22:01.9728742Z"
+  "stamp": "2026-12-18T06:29:52.8820597Z"
 }
