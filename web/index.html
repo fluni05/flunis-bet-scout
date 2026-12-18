@@ -471,7 +471,7 @@ function tomorrowCard(r) {
   return `<div class="card pick">${head}
     ${r.message && !r.picks.length ? `<div class="mut" style="margin-top:8px">${esc(r.message)}</div>` : ''}
     ${r.no_top ? `<div class="pk"><div class="row" style="align-items:flex-start;flex-wrap:nowrap"><span class="rk one">#1</span>
-      <div><div class="pl">No bet today</div><div class="mut small">Nothing 70%+ likely at $1.45+</div></div></div></div>` : ''}
+      <div><div class="pl">No bet today</div><div class="mut small">Nothing 62%+ likely with an edge</div></div></div></div>` : ''}
     ${r.picks.map(q => `<div class="pk">
       <div class="row" style="align-items:flex-start;flex-wrap:nowrap">
         <span class="rk ${q.rank === 1 ? 'one' : ''}">#${q.rank}${q.value ? '<div class="vtag">value</div>' : ''}</span>
