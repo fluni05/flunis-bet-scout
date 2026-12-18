@@ -644,6 +644,9 @@
     "stake": 21,
     "p": 0.663949939570986,
     "placed": "18/12/26 08:02",
+    "result": "WON",
+    "score": "3-5",
+    "profit": 10.71,
     "paper": true,
     "market": "S:LINE::AWAY::1.5",
     "label": "St. Louis Blues +1.5 (line)",
@@ -652,7 +655,7 @@
     "rank": 1,
     "started": true,
     "close": 1.49,
-    "updated": "2026-12-18T00:07:22Z"
+    "updated": "2026-12-18T02:32:55.579462384Z"
   },
   {
     "id": "NHL|20261218|Columbus Blue Jackets|Seattle Kraken|S:LINE::AWAY::1.5",
