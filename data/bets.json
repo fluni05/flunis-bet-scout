@@ -718,5 +718,22 @@
     "rank": 3,
     "started": true,
     "updated": "2026-12-18T04:50:50.846204849Z"
+  },
+  {
+    "id": "NHL|20261219|Pittsburgh Penguins|Seattle Kraken|S:LINE::AWAY::1.5",
+    "div": "NHL",
+    "home": "Pittsburgh Penguins",
+    "away": "Seattle Kraken",
+    "kickoff": "2026-12-19T00:00:00Z",
+    "odds": 1.68,
+    "stake": 21,
+    "p": 0.6099338160346411,
+    "placed": "19/12/26 09:53",
+    "market": "S:LINE::AWAY::1.5",
+    "label": "Seattle Kraken +1.5 (line)",
+    "updated": "2026-12-18T20:53:50.172Z",
+    "units": 0.95,
+    "paper": true,
+    "rank": 1
   }
 ]
