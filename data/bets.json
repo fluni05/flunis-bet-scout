@@ -735,8 +735,9 @@
     "group": "Other sports",
     "units": 0.95,
     "rank": 1,
+    "started": true,
     "close": 1.65,
-    "updated": "2026-12-18T23:51:01Z"
+    "updated": "2026-12-19T00:08:49Z"
   },
   {
     "id": "NHL|20261219|Minnesota Wild|Anaheim Ducks|S:LINE::AWAY::1.5",
