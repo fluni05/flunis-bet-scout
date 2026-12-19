@@ -729,6 +729,9 @@
     "stake": 21,
     "p": 0.6099338160346411,
     "placed": "19/12/26 09:53",
+    "result": "WON",
+    "score": "5-4",
+    "profit": 14.28,
     "paper": true,
     "market": "S:LINE::AWAY::1.5",
     "label": "Seattle Kraken +1.5 (line)",
@@ -737,7 +740,7 @@
     "rank": 1,
     "started": true,
     "close": 1.65,
-    "updated": "2026-12-19T00:08:49Z"
+    "updated": "2026-12-19T02:50:31.916713815Z"
   },
   {
     "id": "NHL|20261219|Minnesota Wild|Anaheim Ducks|S:LINE::AWAY::1.5",
