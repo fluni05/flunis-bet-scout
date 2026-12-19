@@ -1,6 +1,6 @@
 # Fluni's Bet Scout - My bets
 
-_Updated Fri 18 Dec 5:52pm NZ_
+_Updated Sat 19 Dec 5:04pm NZ_
 
 ## Real bets
 
@@ -16,9 +16,9 @@ _Updated Fri 18 Dec 5:52pm NZ_
 
 ## Paper bets
 
-**Record** 9–7 · **Strike** 56% · **Profit** -$59.07 · **ROI** -16%
+**Record** 11–7 · **Strike** 61% · **Profit** -$31.14 · **ROI** -8%
 
-**Fund** $441 · **Available** $441 · **Pending** $0 · **1u** $22
+**Fund** $469 · **Available** $469 · **Pending** $0 · **1u** $23
 
 | # | Bet | Match | Odds | Stake | Result |
 |---|---|---|---|---|---|
@@ -35,7 +35,9 @@ _Updated Fri 18 Dec 5:52pm NZ_
 | #11 | Over/Under Total Goals First Half 1.5: Under 1.5 | Leicester v Sheffield Weds<br>Fri 11 Dec 9:00am | 1.57 | $13 | ✅ WON 2-0 (+$7.41) |
 | #12 | Minnesota Timberwolves to win | Minnesota Timberwolves v Los Angeles Lakers<br>Thu 17 Dec 3:30pm | 1.68 | $25 | ❌ LOST 118-121 (-$25.00) |
 | #13 | Carolina Hurricanes to win | Utah Mammoth v Carolina Hurricanes<br>Fri 18 Dec 3:00pm | 1.52 | $21 | ❌ LOST 1-0 (-$21.00) |
-| #14 | Buffalo Sabres to win | Buffalo Sabres v Calgary Flames<br>Wed 16 Dec 1:00pm | 1.74 | $25 | ✅ WON 4-3 (+$18.50) |
-| #15 | Over 6.5 | Anaheim Ducks v Vancouver Canucks<br>Thu 17 Dec 3:00pm | 1.68 | $25 | ❌ LOST 4-2 (-$25.00) |
-| #16 | Under 6.5 | Columbus Blue Jackets v Carolina Hurricanes<br>Wed 16 Dec 1:00pm | 1.77 | $25 | ❌ LOST 2-5 · decided live 13:12 - 2nd (-$25.00) |
+| #14 | Seattle Kraken +1.5 (line) | Pittsburgh Penguins v Seattle Kraken<br>Sat 19 Dec 1:00pm | 1.68 | $21 | ✅ WON 5-4 (+$14.28) |
+| #15 | Anaheim Ducks +1.5 (line) | Minnesota Wild v Anaheim Ducks<br>Sat 19 Dec 2:00pm | 1.65 | $21 | ✅ WON 3-2 (+$13.65) |
+| #16 | Buffalo Sabres to win | Buffalo Sabres v Calgary Flames<br>Wed 16 Dec 1:00pm | 1.74 | $25 | ✅ WON 4-3 (+$18.50) |
+| #17 | Over 6.5 | Anaheim Ducks v Vancouver Canucks<br>Thu 17 Dec 3:00pm | 1.68 | $25 | ❌ LOST 4-2 (-$25.00) |
+| #18 | Under 6.5 | Columbus Blue Jackets v Carolina Hurricanes<br>Wed 16 Dec 1:00pm | 1.77 | $25 | ❌ LOST 2-5 · decided live 13:12 - 2nd (-$25.00) |
 
