@@ -739,7 +739,6 @@
     "units": 0.95,
     "rank": 1,
     "started": true,
-    "close": 1.65,
     "updated": "2026-12-19T02:50:31.916713815Z"
   },
   {
@@ -762,7 +761,6 @@
     "units": 0.95,
     "rank": 2,
     "started": true,
-    "close": 1.62,
     "updated": "2026-12-19T03:50:34.287311342Z"
   }
 ]
