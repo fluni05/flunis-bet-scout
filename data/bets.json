@@ -817,6 +817,9 @@
     "stake": 21,
     "p": 0.6105431641640973,
     "placed": "20/12/26 16:13",
+    "result": "VOID",
+    "score": "13-13",
+    "profit": 0,
     "paper": true,
     "market": "S:H2H::HOME",
     "label": "Pittsburgh Steelers to win",
@@ -825,7 +828,7 @@
     "rank": 2,
     "started": true,
     "close": 1.7,
-    "updated": "2026-12-20T18:04:13Z"
+    "updated": "2026-12-20T21:40:45.580818896Z"
   },
   {
     "id": "NHL|20261221|Edmonton Oilers|Anaheim Ducks|S:H2H::HOME",
