@@ -844,5 +844,43 @@
     "units": 0.91,
     "rank": 3,
     "updated": "2026-12-20T03:13:52.350Z"
+  },
+  {
+    "id": "NBA|20261221|Milwaukee Bucks|Golden State Warriors|S:H2H::AWAY",
+    "div": "NBA",
+    "home": "Milwaukee Bucks",
+    "away": "Golden State Warriors",
+    "kickoff": "2026-12-21T01:00:00Z",
+    "odds": 1.65,
+    "stake": 23,
+    "p": 0.6001237352331125,
+    "placed": "21/12/26 08:01",
+    "paper": true,
+    "market": "S:H2H::AWAY",
+    "label": "Golden State Warriors to win",
+    "group": "Other sports",
+    "units": 1,
+    "rank": 2,
+    "auto": true,
+    "updated": "2026-12-20T19:01:01.14743585Z"
+  },
+  {
+    "id": "SP1|20261220|La Coruna|Real Madrid|G:To Win Both Halves::Neither",
+    "div": "SP1",
+    "home": "La Coruna",
+    "away": "Real Madrid",
+    "kickoff": "2026-12-20T20:00:00Z",
+    "odds": 1.52,
+    "stake": 23,
+    "p": 0.6425056325981001,
+    "placed": "21/12/26 08:01",
+    "paper": true,
+    "market": "G:To Win Both Halves::Neither",
+    "label": "To Win Both Halves: Neither",
+    "group": "Result",
+    "units": 1,
+    "rank": 3,
+    "auto": true,
+    "updated": "2026-12-20T19:01:01.147445153Z"
   }
 ]
