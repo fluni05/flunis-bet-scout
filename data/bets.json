@@ -796,5 +796,22 @@
     "units": 0.91,
     "paper": true,
     "rank": 1
+  },
+  {
+    "id": "NFL|20261220|Pittsburgh Steelers|Baltimore Ravens|S:H2H::HOME",
+    "div": "NFL",
+    "home": "Pittsburgh Steelers",
+    "away": "Baltimore Ravens",
+    "kickoff": "2026-12-20T18:00:00Z",
+    "odds": 1.71,
+    "stake": 21,
+    "p": 0.6105431641640973,
+    "placed": "20/12/26 16:13",
+    "market": "S:H2H::HOME",
+    "label": "Pittsburgh Steelers to win",
+    "updated": "2026-12-20T03:13:51.330Z",
+    "units": 0.91,
+    "paper": true,
+    "rank": 2
   }
 ]
