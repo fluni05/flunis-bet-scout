@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
-  "for_day": "next 24 hours (to Mon 4pm)",
-  "made": "20 Dec 16:43",
+  "for_day": "next 24 hours (to Mon 5pm)",
+  "made": "20 Dec 17:02",
   "picks": [
     {
       "rank": 2,
@@ -82,14 +82,14 @@
       "league": "Germany Bundesliga",
       "kickoff": "2026-12-20T14:30:00Z",
       "kickoff_local": "Mon 3:30am",
-      "p": 0.6452299047117915,
-      "p_model": 0.6832348324408587,
+      "p": 0.6452297712397933,
+      "p_model": 0.6832344510922924,
       "p_betcha": 0.6247657128576783,
       "price_from": "bookies",
       "fair_odds": 1.55,
       "price": 1.51,
-      "edge": -0.025702843885194726,
-      "kelly": -0.05039773310822495,
+      "edge": -0.02570304542791213,
+      "kelly": -0.05039812829002378,
       "why": [
         "Chance 65%: model says 68%, bookies price says 62%",
         "68% chance of over 2.5 goals (model 74%, recent form 70%, bookies 62%)",
@@ -181,14 +181,14 @@
       "league": "Scotland Premiership",
       "kickoff": "2026-12-20T14:30:00Z",
       "kickoff_local": "Mon 3:30am",
-      "p": 0.6431142654554612,
-      "p_model": 0.669454954311201,
+      "p": 0.6431141639593028,
+      "p_model": 0.6694546643221769,
       "p_betcha": 0.6289308176100629,
       "price_from": "bookies",
       "fair_odds": 1.55,
       "price": 1.5,
-      "edge": -0.03532860181680819,
-      "kelly": -0.07065720363361638,
+      "edge": -0.03532875406104585,
+      "kelly": -0.0706575081220917,
       "why": [
         "Chance 64%: model says 67%, bookies price says 63%",
         "67% chance of over 2.5 goals (model 68%, recent form 72%, bookies 62%)",
@@ -203,11 +203,11 @@
     {
       "rank": 8,
       "day": "Next 24h",
-      "id": "I1|20261220|Genoa|Udinese|G:Which Half Will Produce the First Goal::First Half",
+      "id": "I1|20261220|Genoa|Udinese|G:Over/Under Total Goals First Half 0.5::Over 0.5",
       "fixture": "I1|20261220|Genoa|Udinese",
-      "market": "G:Which Half Will Produce the First Goal::First Half",
-      "label": "Which Half Will Produce the First Goal: First Half",
-      "group": "Halves",
+      "market": "G:Over/Under Total Goals First Half 0.5::Over 0.5",
+      "label": "Over/Under Total Goals First Half 0.5: Over 0.5",
+      "group": "Goals",
       "home": "Genoa",
       "away": "Udinese",
       "league": "Italy Serie A",
@@ -237,11 +237,11 @@
     {
       "rank": 9,
       "day": "Next 24h",
-      "id": "I1|20261220|Genoa|Udinese|G:Over/Under Total Goals First Half 0.5::Over 0.5",
+      "id": "I1|20261220|Genoa|Udinese|G:Which Half Will Produce the First Goal::First Half",
       "fixture": "I1|20261220|Genoa|Udinese",
-      "market": "G:Over/Under Total Goals First Half 0.5::Over 0.5",
-      "label": "Over/Under Total Goals First Half 0.5: Over 0.5",
-      "group": "Goals",
+      "market": "G:Which Half Will Produce the First Goal::First Half",
+      "label": "Which Half Will Produce the First Goal: First Half",
+      "group": "Halves",
       "home": "Genoa",
       "away": "Udinese",
       "league": "Italy Serie A",
@@ -542,10 +542,10 @@
     {
       "rank": 18,
       "day": "Next 24h",
-      "id": "T1|20261220|Genclerbirligi|Corum|G:Match Handicap HOME +1.0 Goal (+1)::HOME (+1)",
+      "id": "T1|20261220|Genclerbirligi|Corum|G:Double Chance::HOME or Draw",
       "fixture": "T1|20261220|Genclerbirligi|Corum",
-      "market": "G:Match Handicap HOME +1.0 Goal (+1)::HOME (+1)",
-      "label": "Match Handicap Genclerbirligi +1.0 Goal (+1): Genclerbirligi (+1)",
+      "market": "G:Double Chance::HOME or Draw",
+      "label": "Double Chance: Genclerbirligi or Draw",
       "group": "Result",
       "home": "Genclerbirligi",
       "away": "Corum",
@@ -576,10 +576,10 @@
     {
       "rank": 19,
       "day": "Next 24h",
-      "id": "T1|20261220|Genclerbirligi|Corum|G:Double Chance::HOME or Draw",
+      "id": "T1|20261220|Genclerbirligi|Corum|G:Match Handicap HOME +1.0 Goal (+1)::HOME (+1)",
       "fixture": "T1|20261220|Genclerbirligi|Corum",
-      "market": "G:Double Chance::HOME or Draw",
-      "label": "Double Chance: Genclerbirligi or Draw",
+      "market": "G:Match Handicap HOME +1.0 Goal (+1)::HOME (+1)",
+      "label": "Match Handicap Genclerbirligi +1.0 Goal (+1): Genclerbirligi (+1)",
       "group": "Result",
       "home": "Genclerbirligi",
       "away": "Corum",
@@ -746,6 +746,38 @@
     {
       "rank": 24,
       "day": "Next 24h",
+      "id": "NBA|20261221|Milwaukee Bucks|Golden State Warriors|S:H2H::AWAY",
+      "fixture": "NBA|20261221|Milwaukee Bucks|Golden State Warriors",
+      "market": "S:H2H::AWAY",
+      "label": "Golden State Warriors to win",
+      "group": "NBA",
+      "home": "Milwaukee Bucks",
+      "away": "Golden State Warriors",
+      "league": "NBA",
+      "kickoff": "2026-12-21T01:00:00Z",
+      "kickoff_local": "Mon 2:00pm",
+      "p": 0.6345805109119299,
+      "p_model": 0.6528079930126829,
+      "p_betcha": 0.6247657128576783,
+      "price_from": "US bookies",
+      "fair_odds": 1.58,
+      "price": 1.51,
+      "edge": -0.04178342852298589,
+      "kelly": -0.08192829122154095,
+      "why": [
+        "Chance 63%: model says 65%, US bookies' price says 62%",
+        "Ratings: Milwaukee Bucks 1283 v Golden State Warriors 1472 (home edge counted)",
+        "ESPN's model gives Milwaukee Bucks 36% to win",
+        "Expected score Milwaukee Bucks 112 - 116 Golden State Warriors",
+        "Price is Draft Kings's (US) - check Betcha's before betting"
+      ],
+      "risk": "Medium",
+      "confidence": "Medium",
+      "estimated": false
+    },
+    {
+      "rank": 25,
+      "day": "Next 24h",
       "id": "EC|20261220|Halifax|Solihull|G:Goal to be Scored in Both Halves::Yes",
       "fixture": "EC|20261220|Halifax|Solihull",
       "market": "G:Goal to be Scored in Both Halves::Yes",
@@ -778,7 +810,7 @@
       "estimated": false
     },
     {
-      "rank": 25,
+      "rank": 26,
       "day": "Next 24h",
       "id": "SP2|20261220|Andorra|Cadiz|G:AWAY to Score::Yes",
       "fixture": "SP2|20261220|Andorra|Cadiz",
@@ -812,7 +844,7 @@
       "estimated": false
     },
     {
-      "rank": 26,
+      "rank": 27,
       "day": "Next 24h",
       "id": "SP2|20261220|Andorra|Cadiz|G:Over/Under AWAY Total Goals 0.5::Over 0.5",
       "fixture": "SP2|20261220|Andorra|Cadiz",
@@ -846,7 +878,7 @@
       "estimated": false
     },
     {
-      "rank": 27,
+      "rank": 28,
       "day": "Next 24h",
       "id": "SP1|20261220|Getafe|Levante|G:Over/Under First Half AWAY Total Goals 0.5::Under 0.5",
       "fixture": "SP1|20261220|Getafe|Levante",
@@ -880,7 +912,7 @@
       "estimated": false
     },
     {
-      "rank": 28,
+      "rank": 29,
       "day": "Next 24h",
       "id": "P1|20261220|Estrela|Maritimo|G:Second Half Double Chance::HOME or AWAY",
       "fixture": "P1|20261220|Estrela|Maritimo",
@@ -914,7 +946,7 @@
       "estimated": false
     },
     {
-      "rank": 29,
+      "rank": 30,
       "day": "Next 24h",
       "id": "SP1|20261220|Vallecano|Malaga|G:Both Teams to Score and Either Team to Win::No",
       "fixture": "SP1|20261220|Vallecano|Malaga",
@@ -948,7 +980,7 @@
       "estimated": false
     },
     {
-      "rank": 30,
+      "rank": 31,
       "day": "Next 24h",
       "id": "T1|20261220|Genclerbirligi|Corum|G:Second Half Double Chance::HOME or AWAY",
       "fixture": "T1|20261220|Genclerbirligi|Corum",
@@ -982,7 +1014,7 @@
       "estimated": false
     },
     {
-      "rank": 31,
+      "rank": 32,
       "day": "Next 24h",
       "id": "I2|20261220|Catanzaro|Arezzo|G:Over/Under AWAY Total Goals 0.5::Over 0.5",
       "fixture": "I2|20261220|Catanzaro|Arezzo",
@@ -1016,7 +1048,7 @@
       "estimated": false
     },
     {
-      "rank": 32,
+      "rank": 33,
       "day": "Next 24h",
       "id": "I2|20261220|Catanzaro|Arezzo|G:AWAY to Score::Yes",
       "fixture": "I2|20261220|Catanzaro|Arezzo",
@@ -1050,7 +1082,7 @@
       "estimated": false
     },
     {
-      "rank": 33,
+      "rank": 34,
       "day": "Next 24h",
       "id": "NHL|20261220|Buffalo Sabres|Los Angeles Kings|S:LINE::AWAY::1.5",
       "fixture": "NHL|20261220|Buffalo Sabres|Los Angeles Kings",
@@ -1081,7 +1113,7 @@
       "estimated": false
     },
     {
-      "rank": 34,
+      "rank": 35,
       "day": "Next 24h",
       "id": "G1|20261220|OFI Crete|Kalamata|G:Over/Under First Half AWAY Total Goals 0.5::Under 0.5",
       "fixture": "G1|20261220|OFI Crete|Kalamata",
@@ -1115,7 +1147,7 @@
       "estimated": false
     },
     {
-      "rank": 35,
+      "rank": 36,
       "day": "Next 24h",
       "id": "T1|20261220|Samsunspor|Gaziantep|G:Both Teams to Score and Either Team to Win::No",
       "fixture": "T1|20261220|Samsunspor|Gaziantep",
@@ -1149,7 +1181,7 @@
       "estimated": false
     },
     {
-      "rank": 36,
+      "rank": 37,
       "day": "Next 24h",
       "id": "E0|20261220|Brighton|Ipswich|G:Goal to be Scored in Both Halves::Yes",
       "fixture": "E0|20261220|Brighton|Ipswich",
@@ -1183,7 +1215,7 @@
       "estimated": false
     },
     {
-      "rank": 37,
+      "rank": 38,
       "day": "Next 24h",
       "id": "SP2|20261220|Tenerife|Oviedo|G:Over/Under First Half AWAY Total Goals 0.5::Under 0.5",
       "fixture": "SP2|20261220|Tenerife|Oviedo",
@@ -1217,7 +1249,7 @@
       "estimated": false
     },
     {
-      "rank": 38,
+      "rank": 39,
       "day": "Next 24h",
       "id": "EC|20261220|Halifax|Solihull|O25",
       "fixture": "EC|20261220|Halifax|Solihull",
@@ -1229,14 +1261,14 @@
       "league": "England National League",
       "kickoff": "2026-12-20T12:00:00Z",
       "kickoff_local": "Mon 1:00am",
-      "p": 0.6300642477863571,
-      "p_model": 0.6399043840824747,
+      "p": 0.6300640726398761,
+      "p_model": 0.6399038836639575,
       "p_betcha": 0.6247657128576783,
       "price_from": "bookies",
       "fair_odds": 1.59,
       "price": 1.51,
-      "edge": -0.04860298584260081,
-      "kelly": -0.09529997224039374,
+      "edge": -0.048603250313787094,
+      "kelly": -0.09530049081134724,
       "why": [
         "Chance 63%: model says 64%, bookies price says 62%",
         "64% chance of over 2.5 goals (model 69%, recent form 61%, bookies 61%)",
@@ -1249,7 +1281,7 @@
       "estimated": false
     },
     {
-      "rank": 39,
+      "rank": 40,
       "day": "Next 24h",
       "id": "D2|20261220|Heidenheim|Braunschweig|G:First Half Double Chance::HOME or AWAY",
       "fixture": "D2|20261220|Heidenheim|Braunschweig",
@@ -1283,7 +1315,7 @@
       "estimated": false
     },
     {
-      "rank": 40,
+      "rank": 41,
       "day": "Next 24h",
       "id": "N1|20261220|Feyenoord|Twente|G:Second Half Double Chance::AWAY or Draw",
       "fixture": "N1|20261220|Feyenoord|Twente",
@@ -1317,7 +1349,7 @@
       "estimated": false
     },
     {
-      "rank": 41,
+      "rank": 42,
       "day": "Next 24h",
       "id": "D2|20261220|Heidenheim|Braunschweig|G:Over/Under AWAY Total Goals 1.5::Under 1.5",
       "fixture": "D2|20261220|Heidenheim|Braunschweig",
@@ -1351,7 +1383,7 @@
       "estimated": false
     },
     {
-      "rank": 42,
+      "rank": 43,
       "day": "Next 24h",
       "id": "N1|20261220|Go Ahead Eagles|Ajax|G:Over/Under AWAY Total Goals 2.5::Under 2.5",
       "fixture": "N1|20261220|Go Ahead Eagles|Ajax",
@@ -1383,45 +1415,11 @@
       "risk": "",
       "confidence": "High",
       "estimated": false
-    },
-    {
-      "rank": 43,
-      "day": "Next 24h",
-      "id": "D2|20261220|Hannover|Kaiserslautern|G:Second Half Double Chance::AWAY or Draw",
-      "fixture": "D2|20261220|Hannover|Kaiserslautern",
-      "market": "G:Second Half Double Chance::AWAY or Draw",
-      "label": "Second Half Double Chance: Kaiserslautern or Draw",
-      "group": "Halves",
-      "home": "Hannover",
-      "away": "Kaiserslautern",
-      "league": "Germany 2. Bundesliga",
-      "kickoff": "2026-12-20T12:30:00Z",
-      "kickoff_local": "Mon 1:30am",
-      "p": 0.6287324417766849,
-      "p_model": 0.628364029514697,
-      "p_betcha": 0.6289308176100629,
-      "price_from": "bookies est",
-      "fair_odds": 1.59,
-      "price": 1.5,
-      "edge": -0.05690133733497271,
-      "kelly": -0.11380267466994543,
-      "why": [
-        "Chance 63%: model says 63%, bookies est price says 63%",
-        "63% chance this wins",
-        "Expected goals 1.60 v 1.29 (stats blended with bookies' average)",
-        "Win chances: Hannover 44% · draw 25% · Kaiserslautern 31%",
-        "Table: Hannover 11th v Kaiserslautern 4th · form DWWDL v WDLWD",
-        "45% of goals in this league come in the first half",
-        "Hannover scored in 90% of recent home games"
-      ],
-      "risk": "",
-      "confidence": "High",
-      "estimated": false
     }
   ],
   "checked": 0,
   "message": "Prices are the bookies' average (or worked out from it) - Betcha's can be a few cents different. No corners or cards picks without Betcha prices.",
   "notified": true,
-  "stamp": "2026-12-20T03:43:29.250151Z",
+  "stamp": "2026-12-20T04:02:43.9685094Z",
   "no_top": true
 }
