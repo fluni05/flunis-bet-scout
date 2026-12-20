@@ -773,12 +773,13 @@
     "stake": 21,
     "p": 0.6393170843771091,
     "placed": "20/12/26 16:13",
+    "paper": true,
     "market": "G:Match Handicap HOME +1.0 Goal (+1)::HOME (+1)",
     "label": "Match Handicap Genclerbirligi +1.0 Goal (+1): Genclerbirligi (+1)",
-    "updated": "2026-12-20T03:13:44.126Z",
+    "group": "Result",
     "units": 0.91,
-    "paper": true,
-    "rank": 1
+    "rank": 1,
+    "updated": "2026-12-20T03:13:44.126Z"
   },
   {
     "id": "B1|20261220|Standard|Anderlecht|G:Second Half Double Chance::HOME or Draw",
@@ -790,12 +791,13 @@
     "stake": 21,
     "p": 0.6548322042136393,
     "placed": "20/12/26 16:13",
+    "paper": true,
     "market": "G:Second Half Double Chance::HOME or Draw",
     "label": "Second Half Double Chance: Standard or Draw",
-    "updated": "2026-12-20T03:13:50.223Z",
+    "group": "Halves",
     "units": 0.91,
-    "paper": true,
-    "rank": 1
+    "rank": 1,
+    "updated": "2026-12-20T03:13:50.223Z"
   },
   {
     "id": "NFL|20261220|Pittsburgh Steelers|Baltimore Ravens|S:H2H::HOME",
@@ -807,12 +809,13 @@
     "stake": 21,
     "p": 0.6105431641640973,
     "placed": "20/12/26 16:13",
+    "paper": true,
     "market": "S:H2H::HOME",
     "label": "Pittsburgh Steelers to win",
-    "updated": "2026-12-20T03:13:51.330Z",
+    "group": "Other sports",
     "units": 0.91,
-    "paper": true,
-    "rank": 2
+    "rank": 2,
+    "updated": "2026-12-20T03:13:51.330Z"
   },
   {
     "id": "NHL|20261221|Edmonton Oilers|Anaheim Ducks|S:H2H::HOME",
@@ -824,11 +827,12 @@
     "stake": 21,
     "p": 0.6007571454674747,
     "placed": "20/12/26 16:13",
+    "paper": true,
     "market": "S:H2H::HOME",
     "label": "Edmonton Oilers to win",
-    "updated": "2026-12-20T03:13:52.350Z",
+    "group": "Other sports",
     "units": 0.91,
-    "paper": true,
-    "rank": 3
+    "rank": 3,
+    "updated": "2026-12-20T03:13:52.350Z"
   }
 ]
