@@ -773,6 +773,9 @@
     "stake": 21,
     "p": 0.6393170843771091,
     "placed": "20/12/26 16:13",
+    "result": "WON",
+    "score": "2-1",
+    "profit": 10.5,
     "paper": true,
     "market": "G:Match Handicap HOME +1.0 Goal (+1)::HOME (+1)",
     "label": "Match Handicap Genclerbirligi +1.0 Goal (+1): Genclerbirligi (+1)",
@@ -780,7 +783,7 @@
     "units": 0.91,
     "rank": 1,
     "started": true,
-    "updated": "2026-12-20T10:33:34Z"
+    "updated": "2026-12-20T12:27:56.742751575Z"
   },
   {
     "id": "B1|20261220|Standard|Anderlecht|G:Second Half Double Chance::HOME or Draw",
