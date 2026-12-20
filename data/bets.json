@@ -823,8 +823,9 @@
     "group": "Other sports",
     "units": 0.91,
     "rank": 2,
+    "started": true,
     "close": 1.7,
-    "updated": "2026-12-20T17:00:49Z"
+    "updated": "2026-12-20T18:04:13Z"
   },
   {
     "id": "NHL|20261221|Edmonton Oilers|Anaheim Ducks|S:H2H::HOME",
