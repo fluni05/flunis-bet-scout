@@ -779,5 +779,22 @@
     "units": 0.91,
     "paper": true,
     "rank": 1
+  },
+  {
+    "id": "B1|20261220|Standard|Anderlecht|G:Second Half Double Chance::HOME or Draw",
+    "div": "B1",
+    "home": "Standard",
+    "away": "Anderlecht",
+    "kickoff": "2026-12-20T12:30:00Z",
+    "odds": 1.52,
+    "stake": 21,
+    "p": 0.6548322042136393,
+    "placed": "20/12/26 16:13",
+    "market": "G:Second Half Double Chance::HOME or Draw",
+    "label": "Second Half Double Chance: Standard or Draw",
+    "updated": "2026-12-20T03:13:50.223Z",
+    "units": 0.91,
+    "paper": true,
+    "rank": 1
   }
 ]
