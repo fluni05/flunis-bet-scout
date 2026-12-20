@@ -813,5 +813,22 @@
     "units": 0.91,
     "paper": true,
     "rank": 2
+  },
+  {
+    "id": "NHL|20261221|Edmonton Oilers|Anaheim Ducks|S:H2H::HOME",
+    "div": "NHL",
+    "home": "Edmonton Oilers",
+    "away": "Anaheim Ducks",
+    "kickoff": "2026-12-21T00:00:00Z",
+    "odds": 1.7,
+    "stake": 21,
+    "p": 0.6007571454674747,
+    "placed": "20/12/26 16:13",
+    "market": "S:H2H::HOME",
+    "label": "Edmonton Oilers to win",
+    "updated": "2026-12-20T03:13:52.350Z",
+    "units": 0.91,
+    "paper": true,
+    "rank": 3
   }
 ]
