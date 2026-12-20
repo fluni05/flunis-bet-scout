@@ -795,6 +795,9 @@
     "stake": 21,
     "p": 0.6548322042136393,
     "placed": "20/12/26 16:13",
+    "result": "LOST",
+    "score": "0-2 (HT 0-1)",
+    "profit": -21,
     "paper": true,
     "market": "G:Second Half Double Chance::HOME or Draw",
     "label": "Second Half Double Chance: Standard or Draw",
@@ -802,7 +805,7 @@
     "units": 0.91,
     "rank": 1,
     "started": true,
-    "updated": "2026-12-20T12:35:17Z"
+    "updated": "2026-12-20T14:30:34.977106553Z"
   },
   {
     "id": "NFL|20261220|Pittsburgh Steelers|Baltimore Ravens|S:H2H::HOME",
