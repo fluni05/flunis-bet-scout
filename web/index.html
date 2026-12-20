@@ -739,7 +739,7 @@ function renderNow() {
             return `<div><div class="mut small">Beat closing price</div><div class="big" style="font-size:22px;color:${beat * 2 >= c.length ? 'var(--acc)' : 'var(--bad)'}">${beat}/${c.length}</div></div>`; })()}</div></div>
         ${breakdown(done)}<table style="margin-top:10px"><tr><th>#</th>${[['bet','Bet'],['match','Match'],['ko','Kick-off'],['odds','Odds'],['stake','Stake'],['payout','Payout'],['p','Model'],['result','Result']].map(([k, t]) =>
           `<th class="click" style="white-space:nowrap" onclick="setBetSort('${k}')">${t}${betSort.k === k ? (betSort.dir > 0 ? ' ▲' : ' ▼') : ''}</th>`).join('')}<th></th></tr>
-        ${b.map((x, n)=>`<tr><td class="mut"><b>#${n + 1}</b></td><td>${esc(x.label || mlabel(x.id.split('|')[4] || 'BTTS_Y'))}</td><td>${esc(x.home)} v ${esc(x.away)}</td><td class="mut">${x.kickoff && x.kickoff.length > 5 ? ko(x.kickoff) : ''}</td><td style="white-space:nowrap">${n2(x.odds)}${x.close ? ` <span class="small ${x.close < x.odds ? 'won' : x.close > x.odds ? 'lost' : 'mut'}">→ ${n2(x.close)}</span>` : ''}</td><td>$${x.stake}${x.units ? ' <span class="mut small">' + x.units + 'u</span>' : ''}</td><td>$${(x.stake*x.odds).toFixed(2)}</td><td>${pct(x.p)}</td>
+        ${b.map((x, n)=>`<tr><td class="mut"><b>#${n + 1}</b></td><td>${esc(x.label || mlabel(x.id.split('|')[4] || 'BTTS_Y'))}${x.auto ? ' <span class="mut small">auto</span>' : ''}</td><td>${esc(x.home)} v ${esc(x.away)}</td><td class="mut">${x.kickoff && x.kickoff.length > 5 ? ko(x.kickoff) : ''}</td><td style="white-space:nowrap">${n2(x.odds)}${x.close ? ` <span class="small ${x.close < x.odds ? 'won' : x.close > x.odds ? 'lost' : 'mut'}">→ ${n2(x.close)}</span>` : ''}</td><td>$${x.stake}${x.units ? ' <span class="mut small">' + x.units + 'u</span>' : ''}</td><td>$${(x.stake*x.odds).toFixed(2)}</td><td>${pct(x.p)}</td>
           <td class="${x.result==='WON'?'won':x.result==='VOID'?'mut':x.result?'lost':'mut'}">${x.result ? x.result+' '+String(x.score || '').replace('decided live', 'secured live').replace('decided at', 'secured at')+' ('+(x.profit>=0?'+$':'-$')+Math.abs(x.profit).toFixed(2)+')' : (x.saving ? '⏳ Saving…' : liveCell(x))}</td>
           <td style="white-space:nowrap">${x.result ? '' : `<button class="ghost small" onclick="api('/api/open-betcha', {id: A(${reg(x)}).id})">Watch ↗</button> `}<button class="ghost small" onclick="delBet(${reg(x)})">✕</button></td></tr>`).join('') || `<tr><td class="mut" colspan="10">No ${paper?'paper ':''}bets yet.</td></tr>`}</table></div>`;
     };
@@ -775,6 +775,7 @@ function renderNow() {
     const st = S.settings;
     v.innerHTML = `<div class="card"><table>
       <tr><td>Daily picks time (24h)</td><td><input id="s_hour" type="number" min="0" max="23.5" step="0.5" value="${st.notify_hour}"></td></tr>
+      <tr><td>Auto paper-bet the daily top 3</td><td><input id="s_auto" type="checkbox" ${st.auto_paper ? 'checked' : ''}></td></tr>
       <tr><td>Min odds</td><td><input id="s_min" type="number" step="0.01" value="${st.min_odds}"></td></tr>
       <tr><td>Max odds</td><td><input id="s_max" type="number" step="0.01" value="${st.max_odds}"></td></tr>
       <tr><td>Starting fund ($)</td><td><input id="s_bank" type="number" value="${st.bankroll}"></td></tr>
@@ -807,7 +808,7 @@ async function saveSettings() {
       ...(S.me && S.me.admin ? {notify_hour: g('s_hour'), min_odds: g('s_min'), max_odds: g('s_max')} : {})});
     dayMode = ''; lastSig = ''; await load(); return;
   }
-  await api('/api/settings', {notify_hour:$('#s_hour').value, min_odds:$('#s_min').value, max_odds:$('#s_max').value,
+  await api('/api/settings', {notify_hour:$('#s_hour').value, auto_paper:$('#s_auto').checked, min_odds:$('#s_min').value, max_odds:$('#s_max').value,
     bankroll:$('#s_bank').value, unit_pct:$('#s_unit').value,
     ...(WEB ? {} : {github_repo:$('#s_repo').value, github_token:$('#s_tok').value, ntfy_topic:$('#s_ntfy').value, run_at_startup:$('#s_start').checked})});
   await load();
