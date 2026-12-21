@@ -840,6 +840,9 @@
     "stake": 21,
     "p": 0.6007571454674747,
     "placed": "20/12/26 16:13",
+    "result": "WON",
+    "score": "3-2",
+    "profit": 14.7,
     "paper": true,
     "market": "S:H2H::HOME",
     "label": "Edmonton Oilers to win",
@@ -848,7 +851,7 @@
     "rank": 3,
     "started": true,
     "close": 1.74,
-    "updated": "2026-12-21T00:08:04Z"
+    "updated": "2026-12-21T02:50:53.778752634Z"
   },
   {
     "id": "NBA|20261221|Milwaukee Bucks|Golden State Warriors|S:H2H::AWAY",
