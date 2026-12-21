@@ -884,6 +884,9 @@
     "stake": 23,
     "p": 0.6425056325981001,
     "placed": "21/12/26 08:01",
+    "result": "LOST",
+    "score": "0-3",
+    "profit": -23,
     "paper": true,
     "market": "G:To Win Both Halves::Neither",
     "label": "To Win Both Halves: Neither",
@@ -891,6 +894,6 @@
     "units": 1,
     "rank": 3,
     "auto": true,
-    "updated": "2026-12-20T19:01:01.147445153Z"
+    "updated": "2026-12-21T03:08:53.943653692Z"
   }
 ]
