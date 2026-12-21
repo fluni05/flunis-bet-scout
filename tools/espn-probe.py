@@ -3,8 +3,12 @@ def get(u):
     try:
         with urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), timeout=30) as r: return json.load(r)
     except Exception as e: return {'error': str(e)}
-B = 'https://site.api.espn.com/apis/site/v2/sports/soccer/'
-for q in ['eng.1/scoreboard?dates=20261216-20261226&limit=200', 'eng.1/scoreboard?dates=20261216-20261226', 'eng.1/scoreboard?dates=20261219', 'eng.1/scoreboard', 'ger.1/scoreboard?dates=20261216-20261226', 'gre.1/scoreboard?dates=20261216-20261226']:
-    d = get(B + q)
-    ev = d.get('events', [])
-    print(q, 'ERR ' + d['error'] if 'error' in d else '', len(ev), [(e['date'], e['name'], e['status']['type']['name']) for e in ev[:4]])
+for lg in ['esp.1', 'esp.copa_del_rey', 'esp.2']:
+    for d in ['20261220', '20261221']:
+        sb = get(f'https://site.api.espn.com/apis/site/v2/sports/soccer/{lg}/scoreboard?dates={d}')
+        for e in sb.get('events', []):
+            if 'Madrid' in e['name'] or 'Deportivo' in e['name'] or 'Coru' in e['name']:
+                c = e['competitions'][0]
+                print(lg, d, e['id'], e['name'], e['date'], e['status']['type']['name'], [(x['team']['displayName'], x.get('score')) for x in c['competitors']])
+                s = get(f'https://site.api.espn.com/apis/site/v2/sports/soccer/{lg}/summary?event=' + e['id'])
+                print('  header comp', json.dumps(s.get('header', {}).get('competitions', [{}])[0].get('competitors', [{}])[0].get('linescores'))[:300])
