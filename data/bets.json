@@ -915,8 +915,9 @@
     "group": "Other sports",
     "units": 1,
     "rank": 1,
+    "close": 1.74,
     "auto": true,
-    "updated": "2026-12-21T19:00:59.831642651Z"
+    "updated": "2026-12-21T23:00:56Z"
   },
   {
     "id": "NBA|20261222|New Orleans Pelicans|Memphis Grizzlies|S:H2H::AWAY",
