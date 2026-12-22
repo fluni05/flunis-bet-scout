@@ -986,8 +986,9 @@
     "group": "Other sports",
     "units": 1,
     "rank": 1,
+    "close": 1.54,
     "auto": true,
-    "updated": "2026-12-22T19:00:57.915069649Z"
+    "updated": "2026-12-22T23:00:56Z"
   },
   {
     "id": "NHL|20261223|Tampa Bay Lightning|St. Louis Blues|S:LINE::AWAY::1.5",
@@ -1005,8 +1006,9 @@
     "group": "Other sports",
     "units": 1,
     "rank": 2,
+    "close": 1.74,
     "auto": true,
-    "updated": "2026-12-22T19:00:57.915081858Z"
+    "updated": "2026-12-22T23:00:56Z"
   },
   {
     "id": "NHL|20261223|Minnesota Wild|Los Angeles Kings|S:LINE::AWAY::1.5",
