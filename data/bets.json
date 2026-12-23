@@ -986,9 +986,10 @@
     "group": "Other sports",
     "units": 1,
     "rank": 1,
+    "started": true,
     "close": 1.54,
     "auto": true,
-    "updated": "2026-12-22T23:00:56Z"
+    "updated": "2026-12-23T00:10:48Z"
   },
   {
     "id": "NHL|20261223|Tampa Bay Lightning|St. Louis Blues|S:LINE::AWAY::1.5",
