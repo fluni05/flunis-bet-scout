@@ -1,6 +1,6 @@
 # Fluni's Bet Scout - My bets
 
-_Updated Wed 23 Dec 12:00pm NZ_
+_Updated Wed 23 Dec 3:42pm NZ_
 
 ## Real bets
 
@@ -16,16 +16,16 @@ _Updated Wed 23 Dec 12:00pm NZ_
 
 ## Paper bets
 
-**Record** 16–10 · **Strike** 62% · **Profit** -$29.01 · **ROI** -5%
+**Record** 17–10 · **Strike** 63% · **Profit** -$16.05 · **ROI** -3%
 
-**Fund** $471 · **Available** $399 · **Pending** $72 · **1u** $24
+**Fund** $484 · **Available** $436 · **Pending** $48 · **1u** $24
 
 | # | Bet | Match | Odds | Stake | Result |
 |---|---|---|---|---|---|
-| #1 | Columbus Blue Jackets +1.5 (line) | Columbus Blue Jackets v Montreal Canadiens<br>Wed 23 Dec 1:00pm | 1.54 | $24 | ⏳ Pending |
-| #2 | St. Louis Blues +1.5 (line) | Tampa Bay Lightning v St. Louis Blues<br>Wed 23 Dec 1:00pm | 1.74 | $24 | ⏳ Pending |
-| #3 | Los Angeles Kings +1.5 (line) | Minnesota Wild v Los Angeles Kings<br>Wed 23 Dec 2:00pm | 1.65 | $24 | ⏳ Pending |
-| #4 | St. Louis Blues +1.5 (line) | Boston Bruins v St. Louis Blues<br>Fri 18 Dec 1:00pm | 1.51 | $21 | ✅ WON 3-5 (+$10.71) |
+| #1 | St. Louis Blues +1.5 (line) | Tampa Bay Lightning v St. Louis Blues<br>Wed 23 Dec 1:00pm | 1.74 | $24 | ⏳ Pending |
+| #2 | Los Angeles Kings +1.5 (line) | Minnesota Wild v Los Angeles Kings<br>Wed 23 Dec 2:00pm | 1.65 | $24 | ⏳ Pending |
+| #3 | St. Louis Blues +1.5 (line) | Boston Bruins v St. Louis Blues<br>Fri 18 Dec 1:00pm | 1.51 | $21 | ✅ WON 3-5 (+$10.71) |
+| #4 | Columbus Blue Jackets +1.5 (line) | Columbus Blue Jackets v Montreal Canadiens<br>Wed 23 Dec 1:00pm | 1.54 | $24 | ✅ WON 4-3 (+$12.96) |
 | #5 | Both teams 3+ Corners: Yes | Benfica v Sp Braga<br>Tue 15 Dec 9:15am | 1.53 | $25 | ✅ WON 2-2, 6 corners · decided live 68' (+$13.25) |
 | #6 | Second Half Double Chance: Standard or Draw | Standard v Anderlecht<br>Mon 21 Dec 1:30am | 1.52 | $21 | ❌ LOST 0-2 (HT 0-1) (-$21.00) |
 | #7 | Houston Rockets to win | Houston Rockets v New York Knicks<br>Tue 15 Dec 2:30pm | 1.56 | $25 | ❌ LOST 107-113 (-$25.00) |
