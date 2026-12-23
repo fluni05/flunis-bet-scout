@@ -1056,6 +1056,9 @@
     "stake": 24,
     "p": 0.5899430544937225,
     "placed": "23/12/26 08:00",
+    "result": "WON",
+    "score": "3-9",
+    "profit": 15.6,
     "paper": true,
     "market": "S:LINE::AWAY::1.5",
     "label": "Los Angeles Kings +1.5 (line)",
@@ -1065,6 +1068,6 @@
     "started": true,
     "close": 1.65,
     "auto": true,
-    "updated": "2026-12-23T01:08:45Z"
+    "updated": "2026-12-23T03:50:37.160458976Z"
   }
 ]
