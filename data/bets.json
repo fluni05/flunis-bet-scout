@@ -1028,8 +1028,9 @@
     "group": "Other sports",
     "units": 1,
     "rank": 3,
+    "started": true,
     "close": 1.65,
     "auto": true,
-    "updated": "2026-12-23T00:00:53Z"
+    "updated": "2026-12-23T01:08:45Z"
   }
 ]
