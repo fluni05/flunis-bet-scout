@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "for_day": "next 24 hours (to Thu 3pm)",
-  "made": "23 Dec 15:21",
+  "made": "23 Dec 15:23",
   "picks": [
     {
       "rank": 2,
@@ -1037,14 +1037,14 @@
       "league": "Scotland League Two",
       "kickoff": "2026-12-23T19:45:00Z",
       "kickoff_local": "Thu 8:45am",
-      "p": 0.5952946324177655,
-      "p_model": 0.5989414526045568,
+      "p": 0.5952946252562903,
+      "p_model": 0.5989414321431988,
       "p_betcha": 0.5933309600094933,
       "price_from": "bookies",
       "fair_odds": 1.68,
       "price": 1.59,
-      "edge": -0.05348153445575288,
-      "kelly": -0.09064666856907266,
+      "edge": -0.053481545842498424,
+      "kelly": -0.09064668786864138,
       "why": [
         "Chance 60%: model says 60%, bookies price says 59%",
         "60% chance of over 2.5 goals (model 66%, recent form 54%, bookies 58%)",
@@ -1429,6 +1429,6 @@
   "checked": 0,
   "message": "Prices are the bookies' average (or worked out from it) - Betcha's can be a few cents different. No corners or cards picks without Betcha prices.",
   "notified": true,
-  "stamp": "2026-12-23T02:21:04.5314341Z",
+  "stamp": "2026-12-23T02:23:41.1614759Z",
   "no_top": true
 }
