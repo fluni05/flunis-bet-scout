@@ -980,6 +980,9 @@
     "stake": 24,
     "p": 0.6625949522175937,
     "placed": "23/12/26 08:00",
+    "result": "WON",
+    "score": "4-3",
+    "profit": 12.96,
     "paper": true,
     "market": "S:LINE::HOME::1.5",
     "label": "Columbus Blue Jackets +1.5 (line)",
@@ -989,7 +992,7 @@
     "started": true,
     "close": 1.54,
     "auto": true,
-    "updated": "2026-12-23T00:10:48Z"
+    "updated": "2026-12-23T02:40:41.500886893Z"
   },
   {
     "id": "NHL|20261223|Tampa Bay Lightning|St. Louis Blues|S:LINE::AWAY::1.5",
