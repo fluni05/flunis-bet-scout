@@ -1099,6 +1099,9 @@
     "stake": 27,
     "p": 0.5806577956536983,
     "placed": "24/12/26 08:01",
+    "result": "LOST",
+    "score": "0-0 · decided at half-time",
+    "profit": -27,
     "paper": true,
     "market": "G:Goal to be Scored in Both Halves::Yes",
     "label": "Goal to be Scored in Both Halves: Yes",
@@ -1107,7 +1110,7 @@
     "rank": 2,
     "started": true,
     "auto": true,
-    "updated": "2026-12-23T19:31:59Z"
+    "updated": "2026-12-23T20:16:23.267663758Z"
   },
   {
     "id": "NBA|20261224|Orlando Magic|Charlotte Hornets|S:H2H::HOME",
