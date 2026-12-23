@@ -1032,6 +1032,9 @@
     "stake": 24,
     "p": 0.5921817393190197,
     "placed": "23/12/26 08:00",
+    "result": "WON",
+    "score": "1-2",
+    "profit": 17.76,
     "paper": true,
     "market": "S:LINE::AWAY::1.5",
     "label": "St. Louis Blues +1.5 (line)",
@@ -1041,7 +1044,7 @@
     "started": true,
     "close": 1.74,
     "auto": true,
-    "updated": "2026-12-23T00:07:21Z"
+    "updated": "2026-12-23T03:05:45.33644566Z"
   },
   {
     "id": "NHL|20261223|Minnesota Wild|Los Angeles Kings|S:LINE::AWAY::1.5",
