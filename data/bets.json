@@ -1105,8 +1105,9 @@
     "group": "Result",
     "units": 1,
     "rank": 2,
+    "started": true,
     "auto": true,
-    "updated": "2026-12-23T19:01:00.935209162Z"
+    "updated": "2026-12-23T19:31:59Z"
   },
   {
     "id": "NBA|20261224|Orlando Magic|Charlotte Hornets|S:H2H::HOME",
