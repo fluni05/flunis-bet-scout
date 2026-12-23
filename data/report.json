@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "for_day": "next 24 hours (to Fri 11am)",
-  "made": "24 Dec 11:21",
+  "made": "24 Dec 11:29",
   "picks": [
     {
       "rank": 1,
@@ -201,38 +201,6 @@
     {
       "rank": 7,
       "day": "Next 24h",
-      "id": "NBA|20261224|Orlando Magic|Charlotte Hornets|S:TOT::OVER::208.5",
-      "fixture": "NBA|20261224|Orlando Magic|Charlotte Hornets",
-      "market": "S:TOT::OVER::208.5",
-      "label": "Over 208.5 points",
-      "group": "NBA",
-      "home": "Orlando Magic",
-      "away": "Charlotte Hornets",
-      "league": "NBA",
-      "kickoff": "2026-12-24T00:00:00Z",
-      "kickoff_local": "Thu 1:00pm",
-      "p": 0.5544899606497831,
-      "p_model": 0.6605222592361689,
-      "p_betcha": 0.504489960649783,
-      "price_from": "US bookies",
-      "fair_odds": 1.8,
-      "price": 1.87,
-      "edge": 0.03689622641509449,
-      "kelly": 0.04240945564953389,
-      "why": [
-        "Chance 55%: model says 66%, US bookies' price says 50%",
-        "Ratings: Orlando Magic 1560 v Charlotte Hornets 1437 (home edge counted)",
-        "ESPN's model gives Orlando Magic 63% to win",
-        "Expected score Orlando Magic 110 - 106 Charlotte Hornets",
-        "Price is Draft Kings's (US) - check Betcha's before betting"
-      ],
-      "risk": "Medium",
-      "confidence": "Medium",
-      "estimated": false
-    },
-    {
-      "rank": 8,
-      "day": "Next 24h",
       "id": "NBA|20261224|Brooklyn Nets|San Antonio Spurs|S:LINE::HOME::11.5",
       "fixture": "NBA|20261224|Brooklyn Nets|San Antonio Spurs",
       "market": "S:LINE::HOME::11.5",
@@ -263,7 +231,7 @@
       "estimated": false
     },
     {
-      "rank": 9,
+      "rank": 8,
       "day": "Next 24h",
       "id": "NBA|20261224|Los Angeles Lakers|Denver Nuggets|S:TOT::UNDER::234.5",
       "fixture": "NBA|20261224|Los Angeles Lakers|Denver Nuggets",
@@ -295,7 +263,7 @@
       "estimated": false
     },
     {
-      "rank": 10,
+      "rank": 9,
       "day": "Next 24h",
       "id": "NBA|20261224|Atlanta Hawks|Detroit Pistons|S:H2H::HOME",
       "fixture": "NBA|20261224|Atlanta Hawks|Detroit Pistons",
@@ -327,39 +295,7 @@
       "estimated": false
     },
     {
-      "rank": 11,
-      "day": "Next 24h",
-      "id": "NBA|20261224|Miami Heat|Chicago Bulls|S:TOT::UNDER::236.5",
-      "fixture": "NBA|20261224|Miami Heat|Chicago Bulls",
-      "market": "S:TOT::UNDER::236.5",
-      "label": "Under 236.5 points",
-      "group": "NBA",
-      "home": "Miami Heat",
-      "away": "Chicago Bulls",
-      "league": "NBA",
-      "kickoff": "2026-12-24T00:30:00Z",
-      "kickoff_local": "Thu 1:30pm",
-      "p": 0.5395292650377228,
-      "p_model": 0.6046022589010396,
-      "p_betcha": 0.504489960649783,
-      "price_from": "US bookies",
-      "fair_odds": 1.85,
-      "price": 1.87,
-      "edge": 0.008919725620541774,
-      "kelly": 0.010252558184530773,
-      "why": [
-        "Chance 54%: model says 60%, US bookies' price says 50%",
-        "Ratings: Miami Heat 1633 v Chicago Bulls 1478 (home edge counted)",
-        "ESPN's model gives Miami Heat 76% to win",
-        "Expected score Miami Heat 117 - 114 Chicago Bulls",
-        "Price is Draft Kings's (US) - check Betcha's before betting"
-      ],
-      "risk": "Medium",
-      "confidence": "Medium",
-      "estimated": false
-    },
-    {
-      "rank": 12,
+      "rank": 10,
       "day": "Next 24h",
       "id": "NBA|20261224|Boston Celtics|Portland Trail Blazers|S:LINE::AWAY::10.5",
       "fixture": "NBA|20261224|Boston Celtics|Portland Trail Blazers",
@@ -391,7 +327,7 @@
       "estimated": false
     },
     {
-      "rank": 13,
+      "rank": 11,
       "day": "Next 24h",
       "id": "NBA|20261224|Orlando Magic|Charlotte Hornets|S:LINE::HOME::-3.5",
       "fixture": "NBA|20261224|Orlando Magic|Charlotte Hornets",
@@ -423,7 +359,7 @@
       "estimated": false
     },
     {
-      "rank": 14,
+      "rank": 12,
       "day": "Next 24h",
       "id": "NBA|20261224|LA Clippers|Golden State Warriors|S:LINE::HOME::4.5",
       "fixture": "NBA|20261224|LA Clippers|Golden State Warriors",
@@ -455,7 +391,7 @@
       "estimated": false
     },
     {
-      "rank": 15,
+      "rank": 13,
       "day": "Next 24h",
       "id": "NBA|20261224|Los Angeles Lakers|Denver Nuggets|S:LINE::HOME::-3.5",
       "fixture": "NBA|20261224|Los Angeles Lakers|Denver Nuggets",
@@ -487,7 +423,7 @@
       "estimated": false
     },
     {
-      "rank": 16,
+      "rank": 14,
       "day": "Next 24h",
       "id": "NBA|20261224|Sacramento Kings|Dallas Mavericks|S:LINE::AWAY::-6.5",
       "fixture": "NBA|20261224|Sacramento Kings|Dallas Mavericks",
@@ -519,7 +455,7 @@
       "estimated": false
     },
     {
-      "rank": 17,
+      "rank": 15,
       "day": "Next 24h",
       "id": "NBA|20261224|Washington Wizards|Cleveland Cavaliers|S:TOT::OVER::225.5",
       "fixture": "NBA|20261224|Washington Wizards|Cleveland Cavaliers",
@@ -551,7 +487,7 @@
       "estimated": false
     },
     {
-      "rank": 18,
+      "rank": 16,
       "day": "Next 24h",
       "id": "NBA|20261224|Philadelphia 76ers|Houston Rockets|S:TOT::OVER::224.5",
       "fixture": "NBA|20261224|Philadelphia 76ers|Houston Rockets",
@@ -583,7 +519,7 @@
       "estimated": false
     },
     {
-      "rank": 19,
+      "rank": 17,
       "day": "Next 24h",
       "id": "NBA|20261224|Atlanta Hawks|Detroit Pistons|S:LINE::AWAY::2.5",
       "fixture": "NBA|20261224|Atlanta Hawks|Detroit Pistons",
@@ -615,7 +551,7 @@
       "estimated": false
     },
     {
-      "rank": 20,
+      "rank": 18,
       "day": "Next 24h",
       "id": "NBA|20261224|Boston Celtics|Portland Trail Blazers|S:TOT::OVER::215.5",
       "fixture": "NBA|20261224|Boston Celtics|Portland Trail Blazers",
@@ -647,7 +583,7 @@
       "estimated": false
     },
     {
-      "rank": 21,
+      "rank": 19,
       "day": "Next 24h",
       "id": "NBA|20261224|Phoenix Suns|Indiana Pacers|S:LINE::HOME::-1.5",
       "fixture": "NBA|20261224|Phoenix Suns|Indiana Pacers",
@@ -679,7 +615,7 @@
       "estimated": false
     },
     {
-      "rank": 22,
+      "rank": 20,
       "day": "Next 24h",
       "id": "NBA|20261224|New York Knicks|Utah Jazz|S:LINE::AWAY::6.5",
       "fixture": "NBA|20261224|New York Knicks|Utah Jazz",
@@ -711,7 +647,7 @@
       "estimated": false
     },
     {
-      "rank": 23,
+      "rank": 21,
       "day": "Next 24h",
       "id": "NBA|20261224|Milwaukee Bucks|Minnesota Timberwolves|S:TOT::UNDER::227.5",
       "fixture": "NBA|20261224|Milwaukee Bucks|Minnesota Timberwolves",
@@ -743,7 +679,7 @@
       "estimated": false
     },
     {
-      "rank": 24,
+      "rank": 22,
       "day": "Next 24h",
       "id": "NBA|20261224|New Orleans Pelicans|Oklahoma City Thunder|S:LINE::HOME::2.5",
       "fixture": "NBA|20261224|New Orleans Pelicans|Oklahoma City Thunder",
@@ -775,7 +711,7 @@
       "estimated": false
     },
     {
-      "rank": 25,
+      "rank": 23,
       "day": "Next 24h",
       "id": "NBA|20261224|Memphis Grizzlies|Toronto Raptors|S:LINE::HOME::-6.5",
       "fixture": "NBA|20261224|Memphis Grizzlies|Toronto Raptors",
@@ -807,7 +743,7 @@
       "estimated": false
     },
     {
-      "rank": 26,
+      "rank": 24,
       "day": "Next 24h",
       "id": "NBA|20261224|Memphis Grizzlies|Toronto Raptors|S:TOT::UNDER::218.5",
       "fixture": "NBA|20261224|Memphis Grizzlies|Toronto Raptors",
@@ -839,7 +775,7 @@
       "estimated": false
     },
     {
-      "rank": 27,
+      "rank": 25,
       "day": "Next 24h",
       "id": "NBA|20261224|New Orleans Pelicans|Oklahoma City Thunder|S:TOT::UNDER::226.5",
       "fixture": "NBA|20261224|New Orleans Pelicans|Oklahoma City Thunder",
@@ -871,7 +807,7 @@
       "estimated": false
     },
     {
-      "rank": 28,
+      "rank": 26,
       "day": "Next 24h",
       "id": "NBA|20261224|Philadelphia 76ers|Houston Rockets|S:LINE::AWAY::-5.5",
       "fixture": "NBA|20261224|Philadelphia 76ers|Houston Rockets",
@@ -903,7 +839,7 @@
       "estimated": false
     },
     {
-      "rank": 29,
+      "rank": 27,
       "day": "Next 24h",
       "id": "NBA|20261224|Atlanta Hawks|Detroit Pistons|S:TOT::UNDER::219.5",
       "fixture": "NBA|20261224|Atlanta Hawks|Detroit Pistons",
@@ -935,7 +871,7 @@
       "estimated": false
     },
     {
-      "rank": 30,
+      "rank": 28,
       "day": "Next 24h",
       "id": "NBA|20261224|Miami Heat|Chicago Bulls|S:LINE::HOME::-8.5",
       "fixture": "NBA|20261224|Miami Heat|Chicago Bulls",
@@ -967,7 +903,7 @@
       "estimated": false
     },
     {
-      "rank": 31,
+      "rank": 29,
       "day": "Next 24h",
       "id": "NBA|20261224|LA Clippers|Golden State Warriors|S:TOT::OVER::228.5",
       "fixture": "NBA|20261224|LA Clippers|Golden State Warriors",
@@ -999,7 +935,39 @@
       "estimated": false
     },
     {
-      "rank": 32,
+      "rank": 30,
+      "day": "Next 24h",
+      "id": "NBA|20261224|Miami Heat|Chicago Bulls|S:TOT::OVER::235.5",
+      "fixture": "NBA|20261224|Miami Heat|Chicago Bulls",
+      "market": "S:TOT::OVER::235.5",
+      "label": "Over 235.5 points",
+      "group": "NBA",
+      "home": "Miami Heat",
+      "away": "Chicago Bulls",
+      "league": "NBA",
+      "kickoff": "2026-12-24T00:30:00Z",
+      "kickoff_local": "Thu 1:30pm",
+      "p": 0.4721040112877936,
+      "p_model": 0.41694224019945403,
+      "p_betcha": 0.5018065034122842,
+      "price_from": "US bookies",
+      "fair_odds": 2.12,
+      "price": 1.88,
+      "edge": -0.11244445877894804,
+      "kelly": -0.12777779406698642,
+      "why": [
+        "Chance 47%: model says 42%, US bookies' price says 50%",
+        "Ratings: Miami Heat 1633 v Chicago Bulls 1478 (home edge counted)",
+        "ESPN's model gives Miami Heat 76% to win",
+        "Expected score Miami Heat 117 - 114 Chicago Bulls",
+        "Price is Draft Kings's (US) - check Betcha's before betting"
+      ],
+      "risk": "Medium",
+      "confidence": "Medium",
+      "estimated": false
+    },
+    {
+      "rank": 31,
       "day": "Next 24h",
       "id": "NBA|20261224|Phoenix Suns|Indiana Pacers|S:TOT::UNDER::223.5",
       "fixture": "NBA|20261224|Phoenix Suns|Indiana Pacers",
@@ -1024,6 +992,38 @@
         "Ratings: Phoenix Suns 1558 v Indiana Pacers 1522 (home edge counted)",
         "ESPN's model gives Phoenix Suns 62% to win",
         "Expected score Phoenix Suns 114 - 113 Indiana Pacers",
+        "Price is Draft Kings's (US) - check Betcha's before betting"
+      ],
+      "risk": "Medium",
+      "confidence": "Medium",
+      "estimated": false
+    },
+    {
+      "rank": 32,
+      "day": "Next 24h",
+      "id": "NBA|20261224|Orlando Magic|Charlotte Hornets|S:TOT::UNDER::209.5",
+      "fixture": "NBA|20261224|Orlando Magic|Charlotte Hornets",
+      "market": "S:TOT::UNDER::209.5",
+      "label": "Under 209.5 points",
+      "group": "NBA",
+      "home": "Orlando Magic",
+      "away": "Charlotte Hornets",
+      "league": "NBA",
+      "kickoff": "2026-12-24T00:00:00Z",
+      "kickoff_local": "Thu 1:00pm",
+      "p": 0.45393490266228353,
+      "p_model": 0.36004693782835584,
+      "p_betcha": 0.504489960649783,
+      "price_from": "US bookies",
+      "fair_odds": 2.2,
+      "price": 1.87,
+      "edge": -0.1511417320215297,
+      "kelly": -0.17372612876037893,
+      "why": [
+        "Chance 45%: model says 36%, US bookies' price says 50%",
+        "Ratings: Orlando Magic 1560 v Charlotte Hornets 1437 (home edge counted)",
+        "ESPN's model gives Orlando Magic 63% to win",
+        "Expected score Orlando Magic 110 - 106 Charlotte Hornets",
         "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
@@ -1066,5 +1066,5 @@
   "checked": 0,
   "message": "Prices are the bookies' average (or worked out from it) - Betcha's can be a few cents different. No corners or cards picks without Betcha prices.",
   "notified": true,
-  "stamp": "2026-12-23T22:21:04.5429321Z"
+  "stamp": "2026-12-23T22:29:08.9931536Z"
 }
