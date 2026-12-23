@@ -1006,9 +1006,10 @@
     "group": "Other sports",
     "units": 1,
     "rank": 2,
+    "started": true,
     "close": 1.74,
     "auto": true,
-    "updated": "2026-12-22T23:00:56Z"
+    "updated": "2026-12-23T00:07:21Z"
   },
   {
     "id": "NHL|20261223|Minnesota Wild|Los Angeles Kings|S:LINE::AWAY::1.5",
