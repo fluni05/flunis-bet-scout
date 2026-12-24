@@ -1080,6 +1080,9 @@
     "stake": 27,
     "p": 0.6396169249580976,
     "placed": "24/12/26 08:01",
+    "result": "LOST",
+    "score": "110-132",
+    "profit": -27,
     "paper": true,
     "market": "S:H2H::HOME",
     "label": "Los Angeles Lakers to win",
@@ -1089,7 +1092,7 @@
     "started": true,
     "close": 1.68,
     "auto": true,
-    "updated": "2026-12-24T03:13:05Z"
+    "updated": "2026-12-24T05:40:34.758682431Z"
   },
   {
     "id": "SC1|20261223|Arbroath|Inverness C|G:Goal to be Scored in Both Halves::Yes",
