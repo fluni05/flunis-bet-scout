@@ -1086,9 +1086,10 @@
     "group": "Other sports",
     "units": 1,
     "rank": 1,
+    "started": true,
     "close": 1.68,
     "auto": true,
-    "updated": "2026-12-24T02:10:55Z"
+    "updated": "2026-12-24T03:13:05Z"
   },
   {
     "id": "SC1|20261223|Arbroath|Inverness C|G:Goal to be Scored in Both Halves::Yes",
