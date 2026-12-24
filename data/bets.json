@@ -1123,6 +1123,9 @@
     "stake": 27,
     "p": 0.6253380733599654,
     "placed": "24/12/26 08:01",
+    "result": "LOST",
+    "score": "114-129",
+    "profit": -27,
     "paper": true,
     "market": "S:H2H::HOME",
     "label": "Orlando Magic to win",
@@ -1132,6 +1135,6 @@
     "started": true,
     "close": 1.6,
     "auto": true,
-    "updated": "2026-12-24T00:12:08Z"
+    "updated": "2026-12-24T02:40:54.805523454Z"
   }
 ]
