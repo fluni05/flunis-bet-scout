@@ -1,34 +1,35 @@
 {
   "date": "2026-12-24",
-  "for_day": "next 24 hours (to Fri 4pm)",
-  "made": "24 Dec 16:30",
+  "for_day": "next 24 hours (to Fri 6pm)",
+  "made": "24 Dec 18:29",
   "picks": [
     {
       "rank": 1,
-      "day": "Sunday",
-      "id": "NHL|20261227|San Jose Sharks|Vegas Golden Knights|S:LINE::HOME::1.5",
-      "fixture": "NHL|20261227|San Jose Sharks|Vegas Golden Knights",
-      "market": "S:LINE::HOME::1.5",
-      "label": "San Jose Sharks +1.5 (line)",
-      "group": "NHL",
-      "home": "San Jose Sharks",
-      "away": "Vegas Golden Knights",
-      "league": "NHL",
-      "kickoff": "2026-12-27T03:00:00Z",
-      "kickoff_local": "Sun 4:00pm",
-      "p": 0.6290911832760051,
-      "p_model": 0.6955030264852413,
-      "p_betcha": 0.5933309600094933,
+      "day": "Saturday",
+      "id": "NBA|20261225|Los Angeles Lakers|Philadelphia 76ers|S:H2H::HOME",
+      "fixture": "NBA|20261225|Los Angeles Lakers|Philadelphia 76ers",
+      "market": "S:H2H::HOME",
+      "label": "Los Angeles Lakers to win",
+      "group": "NBA",
+      "home": "Los Angeles Lakers",
+      "away": "Philadelphia 76ers",
+      "league": "NBA",
+      "kickoff": "2026-12-25T22:00:00Z",
+      "kickoff_local": "Sat 11:00am",
+      "p": 0.6359603890776984,
+      "p_model": 0.7907249524613711,
+      "p_betcha": 0.5859603890776983,
       "price_from": "US bookies",
-      "fair_odds": 1.59,
-      "price": 1.59,
-      "edge": 0.000254981408848165,
-      "kelly": 0.0004321718794036694,
+      "fair_odds": 1.57,
+      "price": 1.61,
+      "edge": 0.023896226415094368,
+      "kelly": 0.03917414166408912,
       "why": [
-        "Chance 63%: model says 70%, US bookies' price says 59%",
-        "Ratings: San Jose Sharks 1472 v Vegas Golden Knights 1523 (home edge counted)",
-        "Expected goals 3.3 v 3.5",
-        "Price is DraftKings's (US) - check Betcha's before betting"
+        "Chance 64%: model says 79%, US bookies' price says 59%",
+        "Ratings: Los Angeles Lakers 1707 v Philadelphia 76ers 1454 (home edge counted)",
+        "ESPN's model gives Los Angeles Lakers 72% to win",
+        "Expected score Los Angeles Lakers 115 - 110 Philadelphia 76ers",
+        "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
       "confidence": "Medium",
@@ -60,7 +61,7 @@
         "Chance 62%: model says 71%, US bookies' price says 57%",
         "Ratings: Minnesota Wild 1542 v Winnipeg Jets 1483 (home edge counted)",
         "Expected goals 3.3 v 3.2",
-        "Price is DraftKings's (US) - check Betcha's before betting"
+        "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
       "confidence": "Medium",
@@ -91,7 +92,7 @@
         "Chance 60%: model says 65%, US bookies' price says 57%",
         "Ratings: Washington Capitals 1523 v Columbus Blue Jackets 1495 (home edge counted)",
         "Expected goals 3.6 v 3.0",
-        "Price is DraftKings's (US) - check Betcha's before betting"
+        "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
       "confidence": "Medium",
@@ -125,7 +126,7 @@
         "Ratings: Philadelphia Eagles 1319 v Houston Texans 1473 (home edge counted)",
         "ESPN's model gives Philadelphia Eagles 26% to win",
         "Expected score Philadelphia Eagles 19 - 24 Houston Texans",
-        "Price is DraftKings's (US) - check Betcha's before betting"
+        "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
       "confidence": "Medium",
@@ -157,7 +158,7 @@
         "Ratings: Philadelphia Eagles 1319 v Houston Texans 1473 (home edge counted)",
         "ESPN's model gives Philadelphia Eagles 26% to win",
         "Expected score Philadelphia Eagles 19 - 24 Houston Texans",
-        "Price is DraftKings's (US) - check Betcha's before betting"
+        "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
       "confidence": "Medium",
@@ -165,6 +166,38 @@
     },
     {
       "rank": 6,
+      "day": "Saturday",
+      "id": "NBA|20261226|Minnesota Timberwolves|Oklahoma City Thunder|S:H2H::HOME",
+      "fixture": "NBA|20261226|Minnesota Timberwolves|Oklahoma City Thunder",
+      "market": "S:H2H::HOME",
+      "label": "Minnesota Timberwolves to win",
+      "group": "NBA",
+      "home": "Minnesota Timberwolves",
+      "away": "Oklahoma City Thunder",
+      "league": "NBA",
+      "kickoff": "2026-12-26T01:00:00Z",
+      "kickoff_local": "Sat 2:00pm",
+      "p": 0.6314340539209804,
+      "p_model": 0.6881599954251644,
+      "p_betcha": 0.6008893161879582,
+      "price_from": "US bookies",
+      "fair_odds": 1.58,
+      "price": 1.57,
+      "edge": -0.008648535344060737,
+      "kelly": -0.015172869024667959,
+      "why": [
+        "Chance 63%: model says 69%, US bookies' price says 60%",
+        "Ratings: Minnesota Timberwolves 1597 v Oklahoma City Thunder 1515 (home edge counted)",
+        "ESPN's model gives Minnesota Timberwolves 67% to win",
+        "Expected score Minnesota Timberwolves 113 - 112 Oklahoma City Thunder",
+        "Price is Draft Kings's (US) - check Betcha's before betting"
+      ],
+      "risk": "Medium",
+      "confidence": "Medium",
+      "estimated": false
+    },
+    {
+      "rank": 7,
       "day": "Sunday",
       "id": "NHL|20261227|Montreal Canadiens|Toronto Maple Leafs|S:H2H::HOME",
       "fixture": "NHL|20261227|Montreal Canadiens|Toronto Maple Leafs",
@@ -188,14 +221,14 @@
         "Chance 63%: model says 65%, US bookies' price says 62%",
         "Ratings: Montreal Canadiens 1521 v Toronto Maple Leafs 1445 (home edge counted)",
         "Expected goals 3.0 v 2.5",
-        "Price is DraftKings's (US) - check Betcha's before betting"
+        "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
       "confidence": "Medium",
       "estimated": false
     },
     {
-      "rank": 7,
+      "rank": 8,
       "day": "Sunday",
       "id": "NHL|20261227|Nashville Predators|Detroit Red Wings|S:LINE::AWAY::1.5",
       "fixture": "NHL|20261227|Nashville Predators|Detroit Red Wings",
@@ -219,14 +252,45 @@
         "Chance 63%: model says 64%, US bookies' price says 62%",
         "Ratings: Nashville Predators 1503 v Detroit Red Wings 1475 (home edge counted)",
         "Expected goals 3.4 v 2.7",
-        "Price is DraftKings's (US) - check Betcha's before betting"
+        "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
       "confidence": "Medium",
       "estimated": false
     },
     {
-      "rank": 8,
+      "rank": 9,
+      "day": "Sunday",
+      "id": "NHL|20261227|San Jose Sharks|Vegas Golden Knights|S:LINE::HOME::1.5",
+      "fixture": "NHL|20261227|San Jose Sharks|Vegas Golden Knights",
+      "market": "S:LINE::HOME::1.5",
+      "label": "San Jose Sharks +1.5 (line)",
+      "group": "NHL",
+      "home": "San Jose Sharks",
+      "away": "Vegas Golden Knights",
+      "league": "NHL",
+      "kickoff": "2026-12-27T03:00:00Z",
+      "kickoff_local": "Sun 4:00pm",
+      "p": 0.6290911832760051,
+      "p_model": 0.6955030264852413,
+      "p_betcha": 0.5933309600094933,
+      "price_from": "US bookies",
+      "fair_odds": 1.59,
+      "price": 1.59,
+      "edge": 0.000254981408848165,
+      "kelly": 0.0004321718794036694,
+      "why": [
+        "Chance 63%: model says 70%, US bookies' price says 59%",
+        "Ratings: San Jose Sharks 1472 v Vegas Golden Knights 1523 (home edge counted)",
+        "Expected goals 3.3 v 3.5",
+        "Price is Draft Kings's (US) - check Betcha's before betting"
+      ],
+      "risk": "Medium",
+      "confidence": "Medium",
+      "estimated": false
+    },
+    {
+      "rank": 10,
       "day": "Sunday",
       "id": "NHL|20261227|Minnesota Wild|Winnipeg Jets|S:H2H::HOME",
       "fixture": "NHL|20261227|Minnesota Wild|Winnipeg Jets",
@@ -250,14 +314,14 @@
         "Chance 63%: model says 63%, US bookies' price says 62%",
         "Ratings: Minnesota Wild 1542 v Winnipeg Jets 1483 (home edge counted)",
         "Expected goals 3.3 v 3.2",
-        "Price is DraftKings's (US) - check Betcha's before betting"
+        "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
       "confidence": "Medium",
       "estimated": false
     },
     {
-      "rank": 9,
+      "rank": 11,
       "day": "Sunday",
       "id": "NHL|20261227|Calgary Flames|Vancouver Canucks|S:LINE::AWAY::1.5",
       "fixture": "NHL|20261227|Calgary Flames|Vancouver Canucks",
@@ -281,14 +345,14 @@
         "Chance 62%: model says 69%, US bookies' price says 58%",
         "Ratings: Calgary Flames 1443 v Vancouver Canucks 1385 (home edge counted)",
         "Expected goals 3.2 v 3.0",
-        "Price is DraftKings's (US) - check Betcha's before betting"
+        "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
       "confidence": "Medium",
       "estimated": false
     },
     {
-      "rank": 10,
+      "rank": 12,
       "day": "Saturday",
       "id": "NFL|20261225|Chicago Bears|Green Bay Packers|S:H2H::HOME",
       "fixture": "NFL|20261225|Chicago Bears|Green Bay Packers",
@@ -313,46 +377,14 @@
         "Ratings: Chicago Bears 1665 v Green Bay Packers 1541 (home edge counted)",
         "ESPN's model gives Chicago Bears 61% to win",
         "Expected score Chicago Bears 25 - 22 Green Bay Packers",
-        "Price is DraftKings's (US) - check Betcha's before betting"
+        "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
       "confidence": "Medium",
       "estimated": false
     },
     {
-      "rank": 11,
-      "day": "Saturday",
-      "id": "NBA|20261226|Minnesota Timberwolves|Oklahoma City Thunder|S:H2H::HOME",
-      "fixture": "NBA|20261226|Minnesota Timberwolves|Oklahoma City Thunder",
-      "market": "S:H2H::HOME",
-      "label": "Minnesota Timberwolves to win",
-      "group": "NBA",
-      "home": "Minnesota Timberwolves",
-      "away": "Oklahoma City Thunder",
-      "league": "NBA",
-      "kickoff": "2026-12-26T01:00:00Z",
-      "kickoff_local": "Sat 2:00pm",
-      "p": 0.6186228780377624,
-      "p_model": 0.6792817861064528,
-      "p_betcha": 0.5859603890776983,
-      "price_from": "US bookies",
-      "fair_odds": 1.62,
-      "price": 1.61,
-      "edge": -0.004017166359202462,
-      "kelly": -0.006585518621643379,
-      "why": [
-        "Chance 62%: model says 68%, US bookies' price says 59%",
-        "Ratings: Minnesota Timberwolves 1582 v Oklahoma City Thunder 1515 (home edge counted)",
-        "ESPN's model gives Minnesota Timberwolves 67% to win",
-        "Expected score Minnesota Timberwolves 114 - 112 Oklahoma City Thunder",
-        "Price is DraftKings's (US) - check Betcha's before betting"
-      ],
-      "risk": "Medium",
-      "confidence": "Medium",
-      "estimated": false
-    },
-    {
-      "rank": 12,
+      "rank": 13,
       "day": "Saturday",
       "id": "NBA|20261225|New York Knicks|San Antonio Spurs|S:H2H::AWAY",
       "fixture": "NBA|20261225|New York Knicks|San Antonio Spurs",
@@ -364,27 +396,27 @@
       "league": "NBA",
       "kickoff": "2026-12-25T17:00:00Z",
       "kickoff_local": "Sat 6:00am",
-      "p": 0.6166333493483724,
+      "p": 0.6143394411216411,
       "p_model": 0.6869497147555401,
-      "p_betcha": 0.5787706910522051,
+      "p_betcha": 0.5752416014726185,
       "price_from": "US bookies",
-      "fair_odds": 1.62,
-      "price": 1.63,
-      "edge": 0.005112359437847047,
-      "kelly": 0.00811485625055087,
+      "fair_odds": 1.63,
+      "price": 1.64,
+      "edge": 0.007516683439491301,
+      "kelly": 0.011744817874205159,
       "why": [
-        "Chance 62%: model says 69%, US bookies' price says 58%",
+        "Chance 61%: model says 69%, US bookies' price says 58%",
         "Ratings: New York Knicks 1417 v San Antonio Spurs 1711 (home edge counted)",
         "ESPN's model gives New York Knicks 41% to win",
         "Expected score New York Knicks 106 - 110 San Antonio Spurs",
-        "Price is DraftKings's (US) - check Betcha's before betting"
+        "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
       "confidence": "Medium",
       "estimated": false
     },
     {
-      "rank": 13,
+      "rank": 14,
       "day": "Sunday",
       "id": "NHL|20261227|Montreal Canadiens|Toronto Maple Leafs|S:LINE::AWAY::1.5",
       "fixture": "NHL|20261227|Montreal Canadiens|Toronto Maple Leafs",
@@ -408,14 +440,14 @@
         "Chance 61%: model says 67%, US bookies' price says 58%",
         "Ratings: Montreal Canadiens 1521 v Toronto Maple Leafs 1445 (home edge counted)",
         "Expected goals 3.0 v 2.5",
-        "Price is DraftKings's (US) - check Betcha's before betting"
+        "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
       "confidence": "Medium",
       "estimated": false
     },
     {
-      "rank": 14,
+      "rank": 15,
       "day": "Sunday",
       "id": "NHL|20261227|Calgary Flames|Vancouver Canucks|S:H2H::HOME",
       "fixture": "NHL|20261227|Calgary Flames|Vancouver Canucks",
@@ -439,14 +471,14 @@
         "Chance 61%: model says 62%, US bookies' price says 60%",
         "Ratings: Calgary Flames 1443 v Vancouver Canucks 1385 (home edge counted)",
         "Expected goals 3.2 v 3.0",
-        "Price is DraftKings's (US) - check Betcha's before betting"
+        "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
       "confidence": "Medium",
       "estimated": false
     },
     {
-      "rank": 15,
+      "rank": 16,
       "day": "Sunday",
       "id": "NHL|20261227|Washington Capitals|Columbus Blue Jackets|S:H2H::HOME",
       "fixture": "NHL|20261227|Washington Capitals|Columbus Blue Jackets",
@@ -470,14 +502,14 @@
         "Chance 60%: model says 58%, US bookies' price says 61%",
         "Ratings: Washington Capitals 1523 v Columbus Blue Jackets 1495 (home edge counted)",
         "Expected goals 3.6 v 3.0",
-        "Price is DraftKings's (US) - check Betcha's before betting"
+        "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
       "confidence": "Medium",
       "estimated": false
     },
     {
-      "rank": 16,
+      "rank": 17,
       "day": "Saturday",
       "id": "NFL|20261225|Denver Broncos|Buffalo Bills|S:H2H::AWAY",
       "fixture": "NFL|20261225|Denver Broncos|Buffalo Bills",
@@ -502,14 +534,14 @@
         "Ratings: Denver Broncos 1600 v Buffalo Bills 1714 (home edge counted)",
         "ESPN's model gives Denver Broncos 40% to win",
         "Expected score Denver Broncos 22 - 25 Buffalo Bills",
-        "Price is DraftKings's (US) - check Betcha's before betting"
+        "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
       "confidence": "Medium",
       "estimated": false
     },
     {
-      "rank": 17,
+      "rank": 18,
       "day": "Sunday",
       "id": "NHL|20261227|Nashville Predators|Detroit Red Wings|S:H2H::HOME",
       "fixture": "NHL|20261227|Nashville Predators|Detroit Red Wings",
@@ -533,14 +565,14 @@
         "Chance 58%: model says 58%, US bookies' price says 58%",
         "Ratings: Nashville Predators 1503 v Detroit Red Wings 1475 (home edge counted)",
         "Expected goals 3.4 v 2.7",
-        "Price is DraftKings's (US) - check Betcha's before betting"
+        "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
       "confidence": "Medium",
       "estimated": false
     },
     {
-      "rank": 18,
+      "rank": 19,
       "day": "Sunday",
       "id": "NHL|20261227|San Jose Sharks|Vegas Golden Knights|S:H2H::AWAY",
       "fixture": "NHL|20261227|San Jose Sharks|Vegas Golden Knights",
@@ -564,14 +596,14 @@
         "Chance 57%: model says 53%, US bookies' price says 59%",
         "Ratings: San Jose Sharks 1472 v Vegas Golden Knights 1523 (home edge counted)",
         "Expected goals 3.3 v 3.5",
-        "Price is DraftKings's (US) - check Betcha's before betting"
+        "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
       "confidence": "Medium",
       "estimated": false
     },
     {
-      "rank": 19,
+      "rank": 20,
       "day": "Sunday",
       "id": "NHL|20261227|Montreal Canadiens|Toronto Maple Leafs|S:TOT::UNDER::6.5",
       "fixture": "NHL|20261227|Montreal Canadiens|Toronto Maple Leafs",
@@ -595,38 +627,7 @@
         "Chance 57%: model says 63%, US bookies' price says 53%",
         "Ratings: Montreal Canadiens 1521 v Toronto Maple Leafs 1445 (home edge counted)",
         "Expected goals 3.0 v 2.5",
-        "Price is DraftKings's (US) - check Betcha's before betting"
-      ],
-      "risk": "Medium",
-      "confidence": "Medium",
-      "estimated": false
-    },
-    {
-      "rank": 20,
-      "day": "Sunday",
-      "id": "NHL|20261227|Nashville Predators|Detroit Red Wings|S:TOT::OVER::5.5",
-      "fixture": "NHL|20261227|Nashville Predators|Detroit Red Wings",
-      "market": "S:TOT::OVER::5.5",
-      "label": "Over 5.5 goals",
-      "group": "NHL",
-      "home": "Nashville Predators",
-      "away": "Detroit Red Wings",
-      "league": "NHL",
-      "kickoff": "2026-12-27T00:00:00Z",
-      "kickoff_local": "Sun 1:00pm",
-      "p": 0.5513891986178169,
-      "p_model": 0.5684887658870116,
-      "p_betcha": 0.5421817393190197,
-      "price_from": "US bookies",
-      "fair_odds": 1.81,
-      "price": 1.74,
-      "edge": -0.04058279440499868,
-      "kelly": -0.05484161406080903,
-      "why": [
-        "Chance 55%: model says 57%, US bookies' price says 54%",
-        "Ratings: Nashville Predators 1503 v Detroit Red Wings 1475 (home edge counted)",
-        "Expected goals 3.4 v 2.7",
-        "Price is DraftKings's (US) - check Betcha's before betting"
+        "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
       "confidence": "Medium",
@@ -634,6 +635,70 @@
     },
     {
       "rank": 21,
+      "day": "Saturday",
+      "id": "NBA|20261225|Los Angeles Lakers|Philadelphia 76ers|S:LINE::HOME::-3.5",
+      "fixture": "NBA|20261225|Los Angeles Lakers|Philadelphia 76ers",
+      "market": "S:LINE::HOME::-3.5",
+      "label": "Los Angeles Lakers -3.5 (line)",
+      "group": "NBA",
+      "home": "Los Angeles Lakers",
+      "away": "Philadelphia 76ers",
+      "league": "NBA",
+      "kickoff": "2026-12-25T22:00:00Z",
+      "kickoff_local": "Sat 11:00am",
+      "p": 0.5518065034122842,
+      "p_model": 0.6732548884631313,
+      "p_betcha": 0.5018065034122842,
+      "price_from": "US bookies",
+      "fair_odds": 1.81,
+      "price": 1.88,
+      "edge": 0.037396226415094214,
+      "kelly": 0.04249571183533434,
+      "why": [
+        "Chance 55%: model says 67%, US bookies' price says 50%",
+        "Ratings: Los Angeles Lakers 1707 v Philadelphia 76ers 1454 (home edge counted)",
+        "ESPN's model gives Los Angeles Lakers 72% to win",
+        "Expected score Los Angeles Lakers 115 - 110 Philadelphia 76ers",
+        "Price is Draft Kings's (US) - check Betcha's before betting"
+      ],
+      "risk": "Medium",
+      "confidence": "Medium",
+      "estimated": false
+    },
+    {
+      "rank": 22,
+      "day": "Saturday",
+      "id": "NBA|20261226|Golden State Warriors|Denver Nuggets|S:TOT::UNDER::235.5",
+      "fixture": "NBA|20261226|Golden State Warriors|Denver Nuggets",
+      "market": "S:TOT::UNDER::235.5",
+      "label": "Under 235.5 points",
+      "group": "NBA",
+      "home": "Golden State Warriors",
+      "away": "Denver Nuggets",
+      "league": "NBA",
+      "kickoff": "2026-12-26T03:30:00Z",
+      "kickoff_local": "Sat 4:30pm",
+      "p": 0.549151442547669,
+      "p_model": 0.6600135096508616,
+      "p_betcha": 0.499151442547669,
+      "price_from": "US bookies",
+      "fair_odds": 1.82,
+      "price": 1.89,
+      "edge": 0.03789622641509438,
+      "kelly": 0.04258002967988133,
+      "why": [
+        "Chance 55%: model says 66%, US bookies' price says 50%",
+        "Ratings: Golden State Warriors 1466 v Denver Nuggets 1526 (home edge counted)",
+        "ESPN's model gives Golden State Warriors 45% to win",
+        "Expected score Golden State Warriors 113 - 115 Denver Nuggets",
+        "Price is Draft Kings's (US) - check Betcha's before betting"
+      ],
+      "risk": "Medium",
+      "confidence": "Medium",
+      "estimated": false
+    },
+    {
+      "rank": 23,
       "day": "Saturday",
       "id": "NFL|20261225|Denver Broncos|Buffalo Bills|S:TOT::UNDER::52.5",
       "fixture": "NFL|20261225|Denver Broncos|Buffalo Bills",
@@ -658,46 +723,45 @@
         "Ratings: Denver Broncos 1600 v Buffalo Bills 1714 (home edge counted)",
         "ESPN's model gives Denver Broncos 40% to win",
         "Expected score Denver Broncos 22 - 25 Buffalo Bills",
-        "Price is DraftKings's (US) - check Betcha's before betting"
+        "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
       "confidence": "Medium",
       "estimated": false
     },
     {
-      "rank": 22,
+      "rank": 24,
       "day": "Sunday",
-      "id": "NFL|20261227|Minnesota Vikings|Washington Commanders|S:TOT::UNDER::42.5",
-      "fixture": "NFL|20261227|Minnesota Vikings|Washington Commanders",
-      "market": "S:TOT::UNDER::42.5",
-      "label": "Under 42.5 points",
-      "group": "NFL",
-      "home": "Minnesota Vikings",
-      "away": "Washington Commanders",
-      "league": "NFL",
-      "kickoff": "2026-12-27T01:00:00Z",
-      "kickoff_local": "Sun 2:00pm",
-      "p": 0.5465243296921549,
-      "p_model": 0.6448408258731576,
-      "p_betcha": 0.4965243296921549,
+      "id": "NHL|20261227|Nashville Predators|Detroit Red Wings|S:TOT::OVER::5.5",
+      "fixture": "NHL|20261227|Nashville Predators|Detroit Red Wings",
+      "market": "S:TOT::OVER::5.5",
+      "label": "Over 5.5 goals",
+      "group": "NHL",
+      "home": "Nashville Predators",
+      "away": "Detroit Red Wings",
+      "league": "NHL",
+      "kickoff": "2026-12-27T00:00:00Z",
+      "kickoff_local": "Sun 1:00pm",
+      "p": 0.5454160099643023,
+      "p_model": 0.5684887658870116,
+      "p_betcha": 0.5329922183136127,
       "price_from": "US bookies",
       "fair_odds": 1.83,
-      "price": 1.9,
-      "edge": 0.038396226415094326,
-      "kelly": 0.04266247379454925,
+      "price": 1.77,
+      "edge": -0.03461366236318497,
+      "kelly": -0.044952808263876584,
       "why": [
-        "Chance 55%: model says 64%, US bookies' price says 50%",
-        "Ratings: Minnesota Vikings 1589 v Washington Commanders 1437 (home edge counted)",
-        "ESPN's model gives Minnesota Vikings 72% to win",
-        "Expected score Minnesota Vikings 21 - 18 Washington Commanders",
-        "Price is DraftKings's (US) - check Betcha's before betting"
+        "Chance 55%: model says 57%, US bookies' price says 53%",
+        "Ratings: Nashville Predators 1503 v Detroit Red Wings 1475 (home edge counted)",
+        "Expected goals 3.4 v 2.7",
+        "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
       "confidence": "Medium",
       "estimated": false
     },
     {
-      "rank": 23,
+      "rank": 25,
       "day": "Sunday",
       "id": "NHL|20261227|Boston Bruins|New York Islanders|S:H2H::HOME",
       "fixture": "NHL|20261227|Boston Bruins|New York Islanders",
@@ -721,14 +785,14 @@
         "Chance 54%: model says 57%, US bookies' price says 52%",
         "Ratings: Boston Bruins 1503 v New York Islanders 1488 (home edge counted)",
         "Expected goals 2.9 v 3.4",
-        "Price is DraftKings's (US) - check Betcha's before betting"
+        "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
       "confidence": "Medium",
       "estimated": false
     },
     {
-      "rank": 24,
+      "rank": 26,
       "day": "Sunday",
       "id": "NHL|20261227|Buffalo Sabres|New Jersey Devils|S:H2H::AWAY",
       "fixture": "NHL|20261227|Buffalo Sabres|New Jersey Devils",
@@ -752,14 +816,14 @@
         "Chance 53%: model says 49%, US bookies' price says 55%",
         "Ratings: Buffalo Sabres 1525 v New Jersey Devils 1546 (home edge counted)",
         "Expected goals 3.2 v 3.6",
-        "Price is DraftKings's (US) - check Betcha's before betting"
+        "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
       "confidence": "Medium",
       "estimated": false
     },
     {
-      "rank": 25,
+      "rank": 27,
       "day": "Sunday",
       "id": "NHL|20261226|Florida Panthers|Tampa Bay Lightning|S:TOT::OVER::5.5",
       "fixture": "NHL|20261226|Florida Panthers|Tampa Bay Lightning",
@@ -783,14 +847,14 @@
         "Chance 53%: model says 54%, US bookies' price says 52%",
         "Ratings: Florida Panthers 1514 v Tampa Bay Lightning 1523 (home edge counted)",
         "Expected goals 3.3 v 2.7",
-        "Price is DraftKings's (US) - check Betcha's before betting"
+        "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
       "confidence": "Medium",
       "estimated": false
     },
     {
-      "rank": 26,
+      "rank": 28,
       "day": "Sunday",
       "id": "NHL|20261226|Florida Panthers|Tampa Bay Lightning|S:H2H::HOME",
       "fixture": "NHL|20261226|Florida Panthers|Tampa Bay Lightning",
@@ -814,14 +878,14 @@
         "Chance 53%: model says 53%, US bookies' price says 52%",
         "Ratings: Florida Panthers 1514 v Tampa Bay Lightning 1523 (home edge counted)",
         "Expected goals 3.3 v 2.7",
-        "Price is DraftKings's (US) - check Betcha's before betting"
+        "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
       "confidence": "Medium",
       "estimated": false
     },
     {
-      "rank": 27,
+      "rank": 29,
       "day": "Sunday",
       "id": "NHL|20261227|Boston Bruins|New York Islanders|S:TOT::UNDER::6.5",
       "fixture": "NHL|20261227|Boston Bruins|New York Islanders",
@@ -845,71 +909,7 @@
         "Chance 52%: model says 51%, US bookies' price says 53%",
         "Ratings: Boston Bruins 1503 v New York Islanders 1488 (home edge counted)",
         "Expected goals 2.9 v 3.4",
-        "Price is DraftKings's (US) - check Betcha's before betting"
-      ],
-      "risk": "Medium",
-      "confidence": "Medium",
-      "estimated": false
-    },
-    {
-      "rank": 28,
-      "day": "Saturday",
-      "id": "NBA|20261225|New York Knicks|San Antonio Spurs|S:TOT::OVER::214.5",
-      "fixture": "NBA|20261225|New York Knicks|San Antonio Spurs",
-      "market": "S:TOT::OVER::214.5",
-      "label": "Over 214.5 points",
-      "group": "NBA",
-      "home": "New York Knicks",
-      "away": "San Antonio Spurs",
-      "league": "NBA",
-      "kickoff": "2026-12-25T17:00:00Z",
-      "kickoff_local": "Sat 6:00am",
-      "p": 0.5220572456920074,
-      "p_model": 0.5546822036275669,
-      "p_betcha": 0.504489960649783,
-      "price_from": "US bookies",
-      "fair_odds": 1.92,
-      "price": 1.87,
-      "edge": -0.023752950555946062,
-      "kelly": -0.027302242018328805,
-      "why": [
-        "Chance 52%: model says 55%, US bookies' price says 50%",
-        "Ratings: New York Knicks 1417 v San Antonio Spurs 1711 (home edge counted)",
-        "ESPN's model gives New York Knicks 41% to win",
-        "Expected score New York Knicks 106 - 110 San Antonio Spurs",
-        "Price is DraftKings's (US) - check Betcha's before betting"
-      ],
-      "risk": "Medium",
-      "confidence": "Medium",
-      "estimated": false
-    },
-    {
-      "rank": 29,
-      "day": "Saturday",
-      "id": "NBA|20261226|Golden State Warriors|Denver Nuggets|S:LINE::HOME::1.5",
-      "fixture": "NBA|20261226|Golden State Warriors|Denver Nuggets",
-      "market": "S:LINE::HOME::1.5",
-      "label": "Golden State Warriors +1.5 (line)",
-      "group": "NBA",
-      "home": "Golden State Warriors",
-      "away": "Denver Nuggets",
-      "league": "NBA",
-      "kickoff": "2026-12-26T03:30:00Z",
-      "kickoff_local": "Sat 4:30pm",
-      "p": 0.5218330712617839,
-      "p_model": 0.5490045551107632,
-      "p_betcha": 0.5072022722661796,
-      "price_from": "US bookies",
-      "fair_odds": 1.92,
-      "price": 1.86,
-      "edge": -0.029390487453081926,
-      "kelly": -0.034174985410560375,
-      "why": [
-        "Chance 52%: model says 55%, US bookies' price says 51%",
-        "Ratings: Golden State Warriors 1466 v Denver Nuggets 1526 (home edge counted)",
-        "ESPN's model gives Golden State Warriors 45% to win",
-        "Expected score Golden State Warriors 113 - 115 Denver Nuggets",
-        "Price is DraftKings's (US) - check Betcha's before betting"
+        "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
       "confidence": "Medium",
@@ -917,6 +917,38 @@
     },
     {
       "rank": 30,
+      "day": "Saturday",
+      "id": "NBA|20261226|Golden State Warriors|Denver Nuggets|S:H2H::AWAY",
+      "fixture": "NBA|20261226|Golden State Warriors|Denver Nuggets",
+      "market": "S:H2H::AWAY",
+      "label": "Denver Nuggets to win",
+      "group": "NBA",
+      "home": "Golden State Warriors",
+      "away": "Denver Nuggets",
+      "league": "NBA",
+      "kickoff": "2026-12-26T03:30:00Z",
+      "kickoff_local": "Sat 4:30pm",
+      "p": 0.52435576916977,
+      "p_model": 0.5193763442044329,
+      "p_betcha": 0.5270369979972593,
+      "price_from": "US bookies",
+      "fair_odds": 1.91,
+      "price": 1.79,
+      "edge": -0.06140317318611166,
+      "kelly": -0.07772553567862235,
+      "why": [
+        "Chance 52%: model says 52%, US bookies' price says 53%",
+        "Ratings: Golden State Warriors 1466 v Denver Nuggets 1526 (home edge counted)",
+        "ESPN's model gives Golden State Warriors 45% to win",
+        "Expected score Golden State Warriors 113 - 115 Denver Nuggets",
+        "Price is Draft Kings's (US) - check Betcha's before betting"
+      ],
+      "risk": "Medium",
+      "confidence": "Medium",
+      "estimated": false
+    },
+    {
+      "rank": 31,
       "day": "Sunday",
       "id": "NHL|20261227|Los Angeles Kings|Utah Mammoth|S:TOT::UNDER::6.5",
       "fixture": "NHL|20261227|Los Angeles Kings|Utah Mammoth",
@@ -940,14 +972,14 @@
         "Chance 52%: model says 52%, US bookies' price says 52%",
         "Ratings: Los Angeles Kings 1474 v Utah Mammoth 1499 (home edge counted)",
         "Expected goals 3.3 v 3.0",
-        "Price is DraftKings's (US) - check Betcha's before betting"
+        "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
       "confidence": "Medium",
       "estimated": false
     },
     {
-      "rank": 31,
+      "rank": 32,
       "day": "Saturday",
       "id": "NFL|20261225|Chicago Bears|Green Bay Packers|S:TOT::UNDER::48.5",
       "fixture": "NFL|20261225|Chicago Bears|Green Bay Packers",
@@ -972,39 +1004,7 @@
         "Ratings: Chicago Bears 1665 v Green Bay Packers 1541 (home edge counted)",
         "ESPN's model gives Chicago Bears 61% to win",
         "Expected score Chicago Bears 25 - 22 Green Bay Packers",
-        "Price is DraftKings's (US) - check Betcha's before betting"
-      ],
-      "risk": "Medium",
-      "confidence": "Medium",
-      "estimated": false
-    },
-    {
-      "rank": 32,
-      "day": "Saturday",
-      "id": "NBA|20261225|Los Angeles Lakers|Philadelphia 76ers|S:LINE::HOME::-7.5",
-      "fixture": "NBA|20261225|Los Angeles Lakers|Philadelphia 76ers",
-      "market": "S:LINE::HOME::-7.5",
-      "label": "Los Angeles Lakers -7.5 (line)",
-      "group": "NBA",
-      "home": "Los Angeles Lakers",
-      "away": "Philadelphia 76ers",
-      "league": "NBA",
-      "kickoff": "2026-12-25T22:00:00Z",
-      "kickoff_local": "Sat 11:00am",
-      "p": 0.519125396643279,
-      "p_model": 0.5512890555008407,
-      "p_betcha": 0.5018065034122842,
-      "price_from": "US bookies",
-      "fair_odds": 1.93,
-      "price": 1.88,
-      "edge": -0.024044254310635615,
-      "kelly": -0.02732301626208593,
-      "why": [
-        "Chance 52%: model says 55%, US bookies' price says 50%",
-        "Ratings: Los Angeles Lakers 1707 v Philadelphia 76ers 1454 (home edge counted)",
-        "ESPN's model gives Los Angeles Lakers 72% to win",
-        "Expected score Los Angeles Lakers 115 - 110 Philadelphia 76ers",
-        "Price is DraftKings's (US) - check Betcha's before betting"
+        "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
       "confidence": "Medium",
@@ -1012,6 +1012,38 @@
     },
     {
       "rank": 33,
+      "day": "Saturday",
+      "id": "NBA|20261225|New York Knicks|San Antonio Spurs|S:LINE::AWAY::-3.5",
+      "fixture": "NBA|20261225|New York Knicks|San Antonio Spurs",
+      "market": "S:LINE::AWAY::-3.5",
+      "label": "San Antonio Spurs -3.5 (line)",
+      "group": "NBA",
+      "home": "New York Knicks",
+      "away": "San Antonio Spurs",
+      "league": "NBA",
+      "kickoff": "2026-12-25T17:00:00Z",
+      "kickoff_local": "Sat 6:00am",
+      "p": 0.5187138597384514,
+      "p_model": 0.5599229869672878,
+      "p_betcha": 0.4965243296921549,
+      "price_from": "US bookies",
+      "fair_odds": 1.93,
+      "price": 1.9,
+      "edge": -0.014443666496942398,
+      "kelly": -0.016048518329936,
+      "why": [
+        "Chance 52%: model says 56%, US bookies' price says 50%",
+        "Ratings: New York Knicks 1417 v San Antonio Spurs 1711 (home edge counted)",
+        "ESPN's model gives New York Knicks 41% to win",
+        "Expected score New York Knicks 106 - 110 San Antonio Spurs",
+        "Price is Draft Kings's (US) - check Betcha's before betting"
+      ],
+      "risk": "Medium",
+      "confidence": "Medium",
+      "estimated": false
+    },
+    {
+      "rank": 34,
       "day": "Sunday",
       "id": "NHL|20261227|Calgary Flames|Vancouver Canucks|S:TOT::UNDER::6.5",
       "fixture": "NHL|20261227|Calgary Flames|Vancouver Canucks",
@@ -1035,14 +1067,14 @@
         "Chance 51%: model says 52%, US bookies' price says 50%",
         "Ratings: Calgary Flames 1443 v Vancouver Canucks 1385 (home edge counted)",
         "Expected goals 3.2 v 3.0",
-        "Price is DraftKings's (US) - check Betcha's before betting"
+        "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
       "confidence": "Medium",
       "estimated": false
     },
     {
-      "rank": 34,
+      "rank": 35,
       "day": "Sunday",
       "id": "NHL|20261227|Carolina Hurricanes|Pittsburgh Penguins|S:LINE::HOME::-1.5",
       "fixture": "NHL|20261227|Carolina Hurricanes|Pittsburgh Penguins",
@@ -1066,14 +1098,14 @@
         "Chance 51%: model says 47%, US bookies' price says 53%",
         "Ratings: Carolina Hurricanes 1604 v Pittsburgh Penguins 1483 (home edge counted)",
         "Expected goals 3.8 v 2.4",
-        "Price is DraftKings's (US) - check Betcha's before betting"
+        "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
       "confidence": "Medium",
       "estimated": false
     },
     {
-      "rank": 35,
+      "rank": 36,
       "day": "Sunday",
       "id": "NHL|20261227|Minnesota Wild|Winnipeg Jets|S:TOT::UNDER::6.5",
       "fixture": "NHL|20261227|Minnesota Wild|Winnipeg Jets",
@@ -1097,39 +1129,7 @@
         "Chance 51%: model says 47%, US bookies' price says 53%",
         "Ratings: Minnesota Wild 1542 v Winnipeg Jets 1483 (home edge counted)",
         "Expected goals 3.3 v 3.2",
-        "Price is DraftKings's (US) - check Betcha's before betting"
-      ],
-      "risk": "Medium",
-      "confidence": "Medium",
-      "estimated": false
-    },
-    {
-      "rank": 36,
-      "day": "Saturday",
-      "id": "NBA|20261226|Minnesota Timberwolves|Oklahoma City Thunder|S:LINE::HOME::-3.5",
-      "fixture": "NBA|20261226|Minnesota Timberwolves|Oklahoma City Thunder",
-      "market": "S:LINE::HOME::-3.5",
-      "label": "Minnesota Timberwolves -3.5 (line)",
-      "group": "NBA",
-      "home": "Minnesota Timberwolves",
-      "away": "Oklahoma City Thunder",
-      "league": "NBA",
-      "kickoff": "2026-12-26T01:00:00Z",
-      "kickoff_local": "Sat 2:00pm",
-      "p": 0.5097218309602822,
-      "p_model": 0.5194381615369237,
-      "p_betcha": 0.504489960649783,
-      "price_from": "US bookies",
-      "fair_odds": 1.96,
-      "price": 1.87,
-      "edge": -0.04682017610427214,
-      "kelly": -0.053816294372726586,
-      "why": [
-        "Chance 51%: model says 52%, US bookies' price says 50%",
-        "Ratings: Minnesota Timberwolves 1582 v Oklahoma City Thunder 1515 (home edge counted)",
-        "ESPN's model gives Minnesota Timberwolves 67% to win",
-        "Expected score Minnesota Timberwolves 114 - 112 Oklahoma City Thunder",
-        "Price is DraftKings's (US) - check Betcha's before betting"
+        "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
       "confidence": "Medium",
@@ -1137,38 +1137,6 @@
     },
     {
       "rank": 37,
-      "day": "Saturday",
-      "id": "NBA|20261226|Golden State Warriors|Denver Nuggets|S:H2H::AWAY",
-      "fixture": "NBA|20261226|Golden State Warriors|Denver Nuggets",
-      "market": "S:H2H::AWAY",
-      "label": "Denver Nuggets to win",
-      "group": "NBA",
-      "home": "Golden State Warriors",
-      "away": "Denver Nuggets",
-      "league": "NBA",
-      "kickoff": "2026-12-26T03:30:00Z",
-      "kickoff_local": "Sat 4:30pm",
-      "p": 0.5097001948939105,
-      "p_model": 0.5193763442044329,
-      "p_betcha": 0.504489960649783,
-      "price_from": "US bookies",
-      "fair_odds": 1.96,
-      "price": 1.87,
-      "edge": -0.046860635548387264,
-      "kelly": -0.053862799480904895,
-      "why": [
-        "Chance 51%: model says 52%, US bookies' price says 50%",
-        "Ratings: Golden State Warriors 1466 v Denver Nuggets 1526 (home edge counted)",
-        "ESPN's model gives Golden State Warriors 45% to win",
-        "Expected score Golden State Warriors 113 - 115 Denver Nuggets",
-        "Price is DraftKings's (US) - check Betcha's before betting"
-      ],
-      "risk": "Medium",
-      "confidence": "Medium",
-      "estimated": false
-    },
-    {
-      "rank": 38,
       "day": "Saturday",
       "id": "NBA|20261225|Boston Celtics|Miami Heat|S:LINE::HOME::-6.5",
       "fixture": "NBA|20261225|Boston Celtics|Miami Heat",
@@ -1193,7 +1161,39 @@
         "Ratings: Boston Celtics 1769 v Miami Heat 1524 (home edge counted)",
         "ESPN's model gives Boston Celtics 72% to win",
         "Expected score Boston Celtics 114 - 112 Miami Heat",
-        "Price is DraftKings's (US) - check Betcha's before betting"
+        "Price is Draft Kings's (US) - check Betcha's before betting"
+      ],
+      "risk": "Medium",
+      "confidence": "Medium",
+      "estimated": false
+    },
+    {
+      "rank": 38,
+      "day": "Saturday",
+      "id": "NBA|20261226|Minnesota Timberwolves|Oklahoma City Thunder|S:LINE::AWAY::4.5",
+      "fixture": "NBA|20261226|Minnesota Timberwolves|Oklahoma City Thunder",
+      "market": "S:LINE::AWAY::4.5",
+      "label": "Oklahoma City Thunder +4.5 (line)",
+      "group": "NBA",
+      "home": "Minnesota Timberwolves",
+      "away": "Oklahoma City Thunder",
+      "league": "NBA",
+      "kickoff": "2026-12-26T01:00:00Z",
+      "kickoff_local": "Sat 2:00pm",
+      "p": 0.5079308259399622,
+      "p_model": 0.5193045677770783,
+      "p_betcha": 0.5018065034122842,
+      "price_from": "US bookies",
+      "fair_odds": 1.97,
+      "price": 1.88,
+      "edge": -0.04509004723287113,
+      "kelly": -0.05123869003735357,
+      "why": [
+        "Chance 51%: model says 52%, US bookies' price says 50%",
+        "Ratings: Minnesota Timberwolves 1597 v Oklahoma City Thunder 1515 (home edge counted)",
+        "ESPN's model gives Minnesota Timberwolves 67% to win",
+        "Expected score Minnesota Timberwolves 113 - 112 Oklahoma City Thunder",
+        "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
       "confidence": "Medium",
@@ -1201,6 +1201,38 @@
     },
     {
       "rank": 39,
+      "day": "Sunday",
+      "id": "NFL|20261226|Indianapolis Colts|Cincinnati Bengals|S:LINE::HOME::7.5",
+      "fixture": "NFL|20261226|Indianapolis Colts|Cincinnati Bengals",
+      "market": "S:LINE::HOME::7.5",
+      "label": "Indianapolis Colts +7.5 (line)",
+      "group": "NFL",
+      "home": "Indianapolis Colts",
+      "away": "Cincinnati Bengals",
+      "league": "NFL",
+      "kickoff": "2026-12-26T21:30:00Z",
+      "kickoff_local": "Sun 10:30am",
+      "p": 0.5069759877251014,
+      "p_model": 0.5165764585917619,
+      "p_betcha": 0.5018065034122842,
+      "price_from": "US bookies",
+      "fair_odds": 1.97,
+      "price": 1.88,
+      "edge": -0.046885143076809355,
+      "kelly": -0.05327857167819246,
+      "why": [
+        "Chance 51%: model says 52%, US bookies' price says 50%",
+        "Ratings: Indianapolis Colts 1354 v Cincinnati Bengals 1583 (home edge counted)",
+        "ESPN's model gives Indianapolis Colts 32% to win",
+        "Expected score Indianapolis Colts 20 - 27 Cincinnati Bengals",
+        "Price is Draft Kings's (US) - check Betcha's before betting"
+      ],
+      "risk": "Medium",
+      "confidence": "Medium",
+      "estimated": false
+    },
+    {
+      "rank": 40,
       "day": "Sunday",
       "id": "NHL|20261227|Washington Capitals|Columbus Blue Jackets|S:TOT::UNDER::6.5",
       "fixture": "NHL|20261227|Washington Capitals|Columbus Blue Jackets",
@@ -1224,39 +1256,7 @@
         "Chance 50%: model says 47%, US bookies' price says 52%",
         "Ratings: Washington Capitals 1523 v Columbus Blue Jackets 1495 (home edge counted)",
         "Expected goals 3.6 v 3.0",
-        "Price is DraftKings's (US) - check Betcha's before betting"
-      ],
-      "risk": "Medium",
-      "confidence": "Medium",
-      "estimated": false
-    },
-    {
-      "rank": 40,
-      "day": "Sunday",
-      "id": "NFL|20261226|Indianapolis Colts|Cincinnati Bengals|S:LINE::AWAY::-7",
-      "fixture": "NFL|20261226|Indianapolis Colts|Cincinnati Bengals",
-      "market": "S:LINE::AWAY::-7",
-      "label": "Cincinnati Bengals -7 (line)",
-      "group": "NFL",
-      "home": "Indianapolis Colts",
-      "away": "Cincinnati Bengals",
-      "league": "NFL",
-      "kickoff": "2026-12-26T21:30:00Z",
-      "kickoff_local": "Sun 10:30am",
-      "p": 0.5005422724197834,
-      "p_model": 0.4981944148622822,
-      "p_betcha": 0.5018065034122842,
-      "price_from": "US bookies",
-      "fair_odds": 2,
-      "price": 1.88,
-      "edge": -0.05898052785080721,
-      "kelly": -0.06702332710319002,
-      "why": [
-        "Chance 50%: model says 50%, US bookies' price says 50%",
-        "Ratings: Indianapolis Colts 1354 v Cincinnati Bengals 1583 (home edge counted)",
-        "ESPN's model gives Indianapolis Colts 32% to win",
-        "Expected score Indianapolis Colts 20 - 27 Cincinnati Bengals",
-        "Price is DraftKings's (US) - check Betcha's before betting"
+        "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
       "confidence": "Medium",
@@ -1287,7 +1287,7 @@
         "Chance 50%: model says 49%, US bookies' price says 50%",
         "Ratings: Los Angeles Kings 1474 v Utah Mammoth 1499 (home edge counted)",
         "Expected goals 3.3 v 3.0",
-        "Price is DraftKings's (US) - check Betcha's before betting"
+        "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
       "confidence": "Medium",
@@ -1318,7 +1318,7 @@
         "Chance 50%: model says 47%, US bookies' price says 51%",
         "Ratings: Carolina Hurricanes 1604 v Pittsburgh Penguins 1483 (home edge counted)",
         "Expected goals 3.8 v 2.4",
-        "Price is DraftKings's (US) - check Betcha's before betting"
+        "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
       "confidence": "Medium",
@@ -1350,7 +1350,7 @@
         "Ratings: Seattle Seahawks 1632 v Los Angeles Rams 1599 (home edge counted)",
         "ESPN's model gives Seattle Seahawks 55% to win",
         "Expected score Seattle Seahawks 21 - 20 Los Angeles Rams",
-        "Price is DraftKings's (US) - check Betcha's before betting"
+        "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
       "confidence": "Medium",
@@ -1360,5 +1360,5 @@
   "checked": 0,
   "message": "Prices are the bookies' average (or worked out from it) - Betcha's can be a few cents different. No corners or cards picks without Betcha prices.",
   "notified": true,
-  "stamp": "2026-12-24T03:30:35.119712255Z"
+  "stamp": "2026-12-24T05:29:42.6027444Z"
 }
