@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "for_day": "next 24 hours (to Fri 3pm)",
-  "made": "24 Dec 15:20",
+  "made": "24 Dec 15:28",
   "picks": [
     {
       "rank": 2,
@@ -265,38 +265,6 @@
     {
       "rank": 10,
       "day": "Next 24h",
-      "id": "NBA|20261224|Los Angeles Lakers|Denver Nuggets|S:TOT::OVER::232.5",
-      "fixture": "NBA|20261224|Los Angeles Lakers|Denver Nuggets",
-      "market": "S:TOT::OVER::232.5",
-      "label": "Over 232.5 points",
-      "group": "NBA",
-      "home": "Los Angeles Lakers",
-      "away": "Denver Nuggets",
-      "league": "NBA",
-      "kickoff": "2026-12-24T03:00:00Z",
-      "kickoff_local": "Thu 4:00pm",
-      "p": 0.4715757939982626,
-      "p_model": 0.4104494845025818,
-      "p_betcha": 0.504489960649783,
-      "price_from": "US bookies",
-      "fair_odds": 2.12,
-      "price": 1.87,
-      "edge": -0.11815326522324887,
-      "kelly": -0.13580835083132053,
-      "why": [
-        "Chance 47%: model says 41%, US bookies' price says 50%",
-        "Ratings: Los Angeles Lakers 1707 v Denver Nuggets 1526 (home edge counted)",
-        "ESPN's model gives Los Angeles Lakers 64% to win",
-        "Expected score Los Angeles Lakers 115 - 113 Denver Nuggets",
-        "Price is Draft Kings's (US) - check Betcha's before betting"
-      ],
-      "risk": "Medium",
-      "confidence": "Medium",
-      "estimated": false
-    },
-    {
-      "rank": 11,
-      "day": "Next 24h",
       "id": "NFL|20261225|Philadelphia Eagles|Houston Texans|S:LINE::AWAY::-7",
       "fixture": "NFL|20261225|Philadelphia Eagles|Houston Texans",
       "market": "S:LINE::AWAY::-7",
@@ -330,6 +298,6 @@
   "checked": 0,
   "message": "Prices are the bookies' average (or worked out from it) - Betcha's can be a few cents different. No corners or cards picks without Betcha prices.",
   "notified": true,
-  "stamp": "2026-12-24T02:20:06.4586831Z",
+  "stamp": "2026-12-24T02:28:13.2577311Z",
   "no_top": true
 }
