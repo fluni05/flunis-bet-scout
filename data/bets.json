@@ -1151,6 +1151,9 @@
     "stake": 23,
     "p": 0.6491551135219299,
     "placed": "25/12/26 08:00",
+    "result": "WON",
+    "score": "91-93",
+    "profit": 11.73,
     "paper": true,
     "market": "S:H2H::AWAY",
     "label": "San Antonio Spurs to win",
@@ -1160,7 +1163,7 @@
     "started": true,
     "close": 1.54,
     "auto": true,
-    "updated": "2026-12-25T17:10:52Z"
+    "updated": "2026-12-25T19:50:38.994901854Z"
   },
   {
     "id": "NFL|20261225|Chicago Bears|Green Bay Packers|S:H2H::HOME",
