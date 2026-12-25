@@ -1189,6 +1189,9 @@
     "stake": 23,
     "p": 0.5544899606497831,
     "placed": "25/12/26 08:00",
+    "result": "LOST",
+    "score": "13-17",
+    "profit": -23,
     "paper": true,
     "market": "S:TOT::OVER::35.5",
     "label": "Over 35.5 points",
@@ -1198,6 +1201,6 @@
     "started": true,
     "close": 1.94,
     "auto": true,
-    "updated": "2026-12-25T01:16:47Z"
+    "updated": "2026-12-25T04:20:34.476486667Z"
   }
 ]
