@@ -1177,8 +1177,9 @@
     "group": "Other sports",
     "units": 1,
     "rank": 2,
+    "close": 1.55,
     "auto": true,
-    "updated": "2026-12-24T19:00:56.42132307Z"
+    "updated": "2026-12-25T17:01:00Z"
   },
   {
     "id": "NFL|20261225|Philadelphia Eagles|Houston Texans|S:TOT::OVER::35.5",
