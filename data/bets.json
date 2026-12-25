@@ -1157,9 +1157,10 @@
     "group": "Other sports",
     "units": 1,
     "rank": 1,
+    "started": true,
     "close": 1.54,
     "auto": true,
-    "updated": "2026-12-25T16:01:00Z"
+    "updated": "2026-12-25T17:10:52Z"
   },
   {
     "id": "NFL|20261225|Chicago Bears|Green Bay Packers|S:H2H::HOME",
