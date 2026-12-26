@@ -1223,6 +1223,9 @@
     "stake": 22,
     "p": 0.5829957962439442,
     "placed": "26/12/26 08:00",
+    "result": "WON",
+    "score": "2-2",
+    "profit": 15.18,
     "paper": true,
     "market": "G:Over/Under HOME Total Goals 2.5::Under 2.5",
     "label": "Over/Under Club Brugge Total Goals 2.5: Under 2.5",
@@ -1231,7 +1234,7 @@
     "rank": 1,
     "started": true,
     "auto": true,
-    "updated": "2026-12-26T12:33:21Z"
+    "updated": "2026-12-26T14:26:21.391428077Z"
   },
   {
     "id": "E3|20261226|Rotherham|Rochdale|O25",
