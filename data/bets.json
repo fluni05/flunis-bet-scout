@@ -1246,6 +1246,9 @@
     "stake": 22,
     "p": 0.5827166916604613,
     "placed": "26/12/26 08:00",
+    "result": "WON",
+    "score": "1-2 · decided live 64'",
+    "profit": 15.18,
     "paper": true,
     "market": "O25",
     "label": "Over 2.5 goals",
@@ -1254,7 +1257,7 @@
     "rank": 2,
     "started": true,
     "auto": true,
-    "updated": "2026-12-26T15:02:03Z"
+    "updated": "2026-12-26T16:58:14.140345359Z"
   },
   {
     "id": "EC|20261226|Scunthorpe|Altrincham|G:Match Handicap HOME +1.0 Goal (+1)::HOME (+1)",
@@ -1266,6 +1269,9 @@
     "stake": 22,
     "p": 0.6513483204804968,
     "placed": "26/12/26 08:00",
+    "result": "LOST",
+    "score": "0-3",
+    "profit": -22,
     "paper": true,
     "market": "G:Match Handicap HOME +1.0 Goal (+1)::HOME (+1)",
     "label": "Match Handicap Scunthorpe +1.0 Goal (+1): Scunthorpe (+1)",
@@ -1274,6 +1280,6 @@
     "rank": 3,
     "started": true,
     "auto": true,
-    "updated": "2026-12-26T15:03:16Z"
+    "updated": "2026-12-26T16:58:14.194459477Z"
   }
 ]
