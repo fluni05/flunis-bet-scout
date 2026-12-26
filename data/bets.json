@@ -1229,8 +1229,9 @@
     "group": "Goals",
     "units": 1,
     "rank": 1,
+    "started": true,
     "auto": true,
-    "updated": "2026-12-25T19:00:59.222832995Z"
+    "updated": "2026-12-26T12:33:21Z"
   },
   {
     "id": "E3|20261226|Rotherham|Rochdale|O25",
