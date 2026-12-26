@@ -1252,8 +1252,9 @@
     "group": "Goals",
     "units": 1,
     "rank": 2,
+    "started": true,
     "auto": true,
-    "updated": "2026-12-25T19:00:59.222842258Z"
+    "updated": "2026-12-26T15:02:03Z"
   },
   {
     "id": "EC|20261226|Scunthorpe|Altrincham|G:Match Handicap HOME +1.0 Goal (+1)::HOME (+1)",
