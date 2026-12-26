@@ -1272,7 +1272,8 @@
     "group": "Result",
     "units": 1,
     "rank": 3,
+    "started": true,
     "auto": true,
-    "updated": "2026-12-25T19:00:59.222851171Z"
+    "updated": "2026-12-26T15:03:16Z"
   }
 ]
