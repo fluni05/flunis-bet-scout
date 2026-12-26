@@ -1317,8 +1317,9 @@
     "group": "Other sports",
     "units": 1,
     "rank": 2,
+    "close": 1.78,
     "auto": true,
-    "updated": "2026-12-26T19:00:52.743880793Z"
+    "updated": "2026-12-26T22:00:57Z"
   },
   {
     "id": "NHL|20261227|Minnesota Wild|Winnipeg Jets|S:LINE::AWAY::1.5",
