@@ -1311,6 +1311,9 @@
     "stake": 24,
     "p": 0.5921817393190197,
     "placed": "27/12/26 08:00",
+    "result": "WON",
+    "score": "113-110",
+    "profit": 17.76,
     "paper": true,
     "market": "S:H2H::HOME",
     "label": "Brooklyn Nets to win",
@@ -1320,7 +1323,7 @@
     "started": true,
     "close": 1.71,
     "auto": true,
-    "updated": "2026-12-26T23:10:59Z"
+    "updated": "2026-12-27T01:40:37.786316717Z"
   },
   {
     "id": "NHL|20261227|Minnesota Wild|Winnipeg Jets|S:LINE::AWAY::1.5",
