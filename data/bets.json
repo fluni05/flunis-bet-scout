@@ -1336,6 +1336,9 @@
     "stake": 24,
     "p": 0.6049389567147614,
     "placed": "27/12/26 08:00",
+    "result": "WON",
+    "score": "2-3",
+    "profit": 16.8,
     "paper": true,
     "market": "S:LINE::AWAY::1.5",
     "label": "Winnipeg Jets +1.5 (line)",
@@ -1345,6 +1348,6 @@
     "started": true,
     "close": 1.74,
     "auto": true,
-    "updated": "2026-12-27T00:16:20Z"
+    "updated": "2026-12-27T02:50:34.762378223Z"
   }
 ]
