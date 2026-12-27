@@ -1298,8 +1298,9 @@
     "group": "Other sports",
     "units": 1,
     "rank": 1,
+    "close": 1.62,
     "auto": true,
-    "updated": "2026-12-26T19:00:52.743872259Z"
+    "updated": "2026-12-27T02:00:52Z"
   },
   {
     "id": "NBA|20261226|Brooklyn Nets|New Orleans Pelicans|S:H2H::HOME",
