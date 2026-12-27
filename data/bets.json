@@ -1370,8 +1370,9 @@
     "group": "Other sports",
     "units": 1,
     "rank": 1,
+    "close": 1.6,
     "auto": true,
-    "updated": "2026-12-27T19:01:00.971275614Z"
+    "updated": "2026-12-27T23:01:06Z"
   },
   {
     "id": "NFL|20261227|Kansas City Chiefs|San Francisco 49ers|S:H2H::AWAY",
