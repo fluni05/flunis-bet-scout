@@ -1292,6 +1292,9 @@
     "stake": 24,
     "p": 0.6209636332837067,
     "placed": "27/12/26 08:00",
+    "result": "WON",
+    "score": "2-1",
+    "profit": 14.88,
     "paper": true,
     "market": "S:LINE::AWAY::1.5",
     "label": "Vancouver Canucks +1.5 (line)",
@@ -1301,7 +1304,7 @@
     "started": true,
     "close": 1.62,
     "auto": true,
-    "updated": "2026-12-27T03:11:58Z"
+    "updated": "2026-12-27T05:40:37.709653261Z"
   },
   {
     "id": "NBA|20261226|Brooklyn Nets|New Orleans Pelicans|S:H2H::HOME",
