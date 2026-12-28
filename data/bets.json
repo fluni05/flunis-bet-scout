@@ -1364,6 +1364,9 @@
     "stake": 26,
     "p": 0.6661153239888523,
     "placed": "28/12/26 08:01",
+    "result": "WON",
+    "score": "132-96",
+    "profit": 13.52,
     "paper": true,
     "market": "S:H2H::HOME",
     "label": "San Antonio Spurs to win",
@@ -1373,7 +1376,7 @@
     "started": true,
     "close": 1.52,
     "auto": true,
-    "updated": "2026-12-28T00:12:06Z"
+    "updated": "2026-12-28T02:20:38.309823919Z"
   },
   {
     "id": "NFL|20261227|Kansas City Chiefs|San Francisco 49ers|S:H2H::AWAY",
