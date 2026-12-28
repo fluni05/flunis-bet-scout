@@ -1409,6 +1409,9 @@
     "stake": 26,
     "p": 0.5826005286160786,
     "placed": "28/12/26 08:01",
+    "result": "WON",
+    "score": "117-122",
+    "profit": 18.2,
     "paper": true,
     "market": "S:H2H::AWAY",
     "label": "Utah Jazz to win",
@@ -1418,6 +1421,6 @@
     "started": true,
     "close": 1.65,
     "auto": true,
-    "updated": "2026-12-27T23:10:47Z"
+    "updated": "2026-12-28T01:40:34.107416504Z"
   }
 ]
