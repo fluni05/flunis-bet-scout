@@ -1385,6 +1385,9 @@
     "stake": 26,
     "p": 0.5893888694235225,
     "placed": "28/12/26 08:01",
+    "result": "LOST",
+    "score": "20-9",
+    "profit": -26,
     "paper": true,
     "market": "S:H2H::AWAY",
     "label": "San Francisco 49ers to win",
@@ -1394,7 +1397,7 @@
     "started": true,
     "close": 1.84,
     "auto": true,
-    "updated": "2026-12-27T21:26:21Z"
+    "updated": "2026-12-28T00:20:35.737307845Z"
   },
   {
     "id": "NBA|20261227|Sacramento Kings|Utah Jazz|S:H2H::AWAY",
