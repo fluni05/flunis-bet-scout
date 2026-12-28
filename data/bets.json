@@ -1461,8 +1461,9 @@
     "group": "Goals",
     "units": 1,
     "rank": 2,
+    "started": true,
     "auto": true,
-    "updated": "2026-12-28T19:00:54.00973024Z"
+    "updated": "2026-12-28T20:50:39Z"
   },
   {
     "id": "NBA|20261229|Toronto Raptors|New Orleans Pelicans|S:H2H::HOME",
