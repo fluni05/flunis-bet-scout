@@ -1485,7 +1485,8 @@
     "group": "Other sports",
     "units": 1,
     "rank": 3,
+    "close": 1.56,
     "auto": true,
-    "updated": "2026-12-28T19:00:54.009737174Z"
+    "updated": "2026-12-28T23:30:54Z"
   }
 ]
