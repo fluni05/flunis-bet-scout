@@ -1,6 +1,6 @@
 # Fluni's Bet Scout - My bets
 
-_Updated Mon 28 Dec 2:41pm NZ_
+_Updated Mon 28 Dec 3:21pm NZ_
 
 ## Real bets
 
@@ -12,13 +12,13 @@ _No bets yet._
 
 ## Paper bets
 
-**Record** 14–8 · **Strike** 64% · **Profit** +$15.32 · **ROI** 3%
+**Record** 15–8 · **Strike** 65% · **Profit** +$28.84 · **ROI** 5%
 
-**Fund** $515 · **Available** $489 · **Pending** $26 · **1u** $26
+**Fund** $529 · **Available** $529 · **Pending** $0 · **1u** $26
 
 | # | Bet | Match | Odds | Stake | Result |
 |---|---|---|---|---|---|
-| #1 | San Antonio Spurs to win | San Antonio Spurs v Atlanta Hawks<br>Mon 28 Dec 1:00pm | 1.52 | $26 | ⏳ Pending |
+| #1 | San Antonio Spurs to win | San Antonio Spurs v Atlanta Hawks<br>Mon 28 Dec 1:00pm | 1.52 | $26 | ✅ WON 132-96 (+$13.52) |
 | #2 | Columbus Blue Jackets +1.5 (line) | Columbus Blue Jackets v Montreal Canadiens<br>Wed 23 Dec 1:00pm | 1.54 | $24 | ✅ WON 4-3 (+$12.96) |
 | #3 | Match Handicap Scunthorpe +1.0 Goal (+1): Scunthorpe (+1) | Scunthorpe v Altrincham<br>Sun 27 Dec 4:00am | 1.50 | $22 | ❌ LOST 0-3 (-$22.00) |
 | #4 | San Antonio Spurs to win | New York Knicks v San Antonio Spurs<br>Sat 26 Dec 6:00am | 1.51 | $23 | ✅ WON 91-93 (+$11.73) |
