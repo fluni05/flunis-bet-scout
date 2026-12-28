@@ -1455,6 +1455,9 @@
     "stake": 26,
     "p": 0.6424567278706412,
     "placed": "29/12/26 08:00",
+    "result": "LOST",
+    "score": "2-1 · decided live 34'",
+    "profit": -26,
     "paper": true,
     "market": "G:Over/Under First Half HOME Total Goals 1.5::Under 1.5",
     "label": "Over/Under First Half Porto Total Goals 1.5: Under 1.5",
@@ -1463,7 +1466,7 @@
     "rank": 2,
     "started": true,
     "auto": true,
-    "updated": "2026-12-28T20:50:39Z"
+    "updated": "2026-12-28T21:21:57.241618796Z"
   },
   {
     "id": "NBA|20261229|Toronto Raptors|New Orleans Pelicans|S:H2H::HOME",
