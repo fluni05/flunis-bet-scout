@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
-  "for_day": "next 24 hours (to Tue 12pm)",
-  "made": "28 Dec 12:58",
+  "for_day": "next 24 hours (to Tue 1pm)",
+  "made": "28 Dec 13:06",
   "picks": [
     {
       "rank": 2,
@@ -76,6 +76,37 @@
     {
       "rank": 4,
       "day": "Next 24h",
+      "id": "NHL|20261229|Washington Capitals|Edmonton Oilers|S:LINE::AWAY::1.5",
+      "fixture": "NHL|20261229|Washington Capitals|Edmonton Oilers",
+      "market": "S:LINE::AWAY::1.5",
+      "label": "Edmonton Oilers +1.5 (line)",
+      "group": "NHL",
+      "home": "Washington Capitals",
+      "away": "Edmonton Oilers",
+      "league": "NHL",
+      "kickoff": "2026-12-29T00:00:00Z",
+      "kickoff_local": "Tue 1:00pm",
+      "p": 0.6562088860187534,
+      "p_model": 0.7222367661253641,
+      "p_betcha": 0.6206554121151937,
+      "price_from": "US bookies",
+      "fair_odds": 1.52,
+      "price": 1.52,
+      "edge": -0.002562493251494824,
+      "kelly": -0.004927871637490046,
+      "why": [
+        "Chance 66%: model says 72%, US bookies' price says 62%",
+        "Ratings: Washington Capitals 1527 v Edmonton Oilers 1551 (home edge counted)",
+        "Expected goals 3.2 v 3.1",
+        "Price is Draft Kings's (US) - check Betcha's before betting"
+      ],
+      "risk": "Medium",
+      "confidence": "Medium",
+      "estimated": false
+    },
+    {
+      "rank": 5,
+      "day": "Next 24h",
       "id": "EC|20261228|Hornchurch|Boreham Wood|G:Over/Under Total Goals 3.5::Under 3.5",
       "fixture": "EC|20261228|Hornchurch|Boreham Wood",
       "market": "G:Over/Under Total Goals 3.5::Under 3.5",
@@ -108,7 +139,7 @@
       "estimated": false
     },
     {
-      "rank": 5,
+      "rank": 6,
       "day": "Next 24h",
       "id": "EC|20261228|Worthing|Aldershot|G:Over/Under HOME Total Goals 2.5::Under 2.5",
       "fixture": "EC|20261228|Worthing|Aldershot",
@@ -142,7 +173,7 @@
       "estimated": false
     },
     {
-      "rank": 6,
+      "rank": 7,
       "day": "Next 24h",
       "id": "P1|20261228|Porto|Nacional|G:Over/Under First Half HOME Total Goals 1.5::Under 1.5",
       "fixture": "P1|20261228|Porto|Nacional",
@@ -176,7 +207,7 @@
       "estimated": false
     },
     {
-      "rank": 7,
+      "rank": 8,
       "day": "Next 24h",
       "id": "EC|20261228|Hornchurch|Boreham Wood|G:AWAY to Score in Both Halves::No",
       "fixture": "EC|20261228|Hornchurch|Boreham Wood",
@@ -204,40 +235,6 @@
         "Table: Hornchurch 18th v Boreham Wood 1st · form WLLDL v WWDLD",
         "Hornchurch scored in 80% of recent home games",
         "Boreham Wood scored in 90% of recent away games"
-      ],
-      "risk": "",
-      "confidence": "High",
-      "estimated": false
-    },
-    {
-      "rank": 8,
-      "day": "Next 24h",
-      "id": "EC|20261228|Carlisle|Hartlepool|G:Over/Under AWAY Total Goals 0.5::Over 0.5",
-      "fixture": "EC|20261228|Carlisle|Hartlepool",
-      "market": "G:Over/Under AWAY Total Goals 0.5::Over 0.5",
-      "label": "Over/Under Hartlepool Total Goals 0.5: Over 0.5",
-      "group": "Goals",
-      "home": "Carlisle",
-      "away": "Hartlepool",
-      "league": "England National League",
-      "kickoff": "2026-12-28T15:00:00Z",
-      "kickoff_local": "Tue 4:00am",
-      "p": 0.6410651792217013,
-      "p_model": 0.6865026648728134,
-      "p_betcha": 0.6165988407941793,
-      "price_from": "bookies est",
-      "fair_odds": 1.56,
-      "price": 1.53,
-      "edge": -0.01917027579079711,
-      "kelly": -0.03617033168074926,
-      "why": [
-        "Chance 64%: model says 69%, bookies est price says 62%",
-        "64% chance this wins",
-        "Expected goals 2.23 v 1.16 (stats blended with bookies' average)",
-        "Win chances: Carlisle 62% · draw 20% · Hartlepool 19%",
-        "Table: Carlisle 3rd v Hartlepool 14th · form LWWWW v LWDDW",
-        "Carlisle scored in 90% of recent home games",
-        "Hartlepool scored in 80% of recent away games"
       ],
       "risk": "",
       "confidence": "High",
@@ -280,6 +277,40 @@
     {
       "rank": 10,
       "day": "Next 24h",
+      "id": "EC|20261228|Carlisle|Hartlepool|G:Over/Under AWAY Total Goals 0.5::Over 0.5",
+      "fixture": "EC|20261228|Carlisle|Hartlepool",
+      "market": "G:Over/Under AWAY Total Goals 0.5::Over 0.5",
+      "label": "Over/Under Hartlepool Total Goals 0.5: Over 0.5",
+      "group": "Goals",
+      "home": "Carlisle",
+      "away": "Hartlepool",
+      "league": "England National League",
+      "kickoff": "2026-12-28T15:00:00Z",
+      "kickoff_local": "Tue 4:00am",
+      "p": 0.6410651792217013,
+      "p_model": 0.6865026648728134,
+      "p_betcha": 0.6165988407941793,
+      "price_from": "bookies est",
+      "fair_odds": 1.56,
+      "price": 1.53,
+      "edge": -0.01917027579079711,
+      "kelly": -0.03617033168074926,
+      "why": [
+        "Chance 64%: model says 69%, bookies est price says 62%",
+        "64% chance this wins",
+        "Expected goals 2.23 v 1.16 (stats blended with bookies' average)",
+        "Win chances: Carlisle 62% · draw 20% · Hartlepool 19%",
+        "Table: Carlisle 3rd v Hartlepool 14th · form LWWWW v LWDDW",
+        "Carlisle scored in 90% of recent home games",
+        "Hartlepool scored in 80% of recent away games"
+      ],
+      "risk": "",
+      "confidence": "High",
+      "estimated": false
+    },
+    {
+      "rank": 11,
+      "day": "Next 24h",
       "id": "EC|20261228|Worthing|Aldershot|G:Over/Under AWAY Total Goals 1.5::Under 1.5",
       "fixture": "EC|20261228|Worthing|Aldershot",
       "market": "G:Over/Under AWAY Total Goals 1.5::Under 1.5",
@@ -312,7 +343,7 @@
       "estimated": false
     },
     {
-      "rank": 11,
+      "rank": 12,
       "day": "Next 24h",
       "id": "EC|20261228|Hornchurch|Boreham Wood|G:Over/Under Total Goals First Half 1.5::Under 1.5",
       "fixture": "EC|20261228|Hornchurch|Boreham Wood",
@@ -346,7 +377,7 @@
       "estimated": false
     },
     {
-      "rank": 12,
+      "rank": 13,
       "day": "Next 24h",
       "id": "EC|20261228|Worthing|Aldershot|G:Both Teams to Score in Second Half::No",
       "fixture": "EC|20261228|Worthing|Aldershot",
@@ -380,7 +411,38 @@
       "estimated": false
     },
     {
-      "rank": 13,
+      "rank": 14,
+      "day": "Next 24h",
+      "id": "NHL|20261229|Carolina Hurricanes|Tampa Bay Lightning|S:H2H::HOME",
+      "fixture": "NHL|20261229|Carolina Hurricanes|Tampa Bay Lightning",
+      "market": "S:H2H::HOME",
+      "label": "Carolina Hurricanes to win",
+      "group": "NHL",
+      "home": "Carolina Hurricanes",
+      "away": "Tampa Bay Lightning",
+      "league": "NHL",
+      "kickoff": "2026-12-29T00:00:00Z",
+      "kickoff_local": "Tue 1:00pm",
+      "p": 0.6357854253129421,
+      "p_model": 0.6638840212516177,
+      "p_betcha": 0.6206554121151937,
+      "price_from": "US bookies",
+      "fair_odds": 1.57,
+      "price": 1.52,
+      "edge": -0.03360615352432794,
+      "kelly": -0.06462721831601527,
+      "why": [
+        "Chance 64%: model says 66%, US bookies' price says 62%",
+        "Ratings: Carolina Hurricanes 1606 v Tampa Bay Lightning 1518 (home edge counted)",
+        "Expected goals 3.8 v 2.0",
+        "Price is Draft Kings's (US) - check Betcha's before betting"
+      ],
+      "risk": "Medium",
+      "confidence": "Medium",
+      "estimated": false
+    },
+    {
+      "rank": 15,
       "day": "Next 24h",
       "id": "EC|20261228|Carlisle|Hartlepool|G:Goal to be Scored in Both Halves::Yes",
       "fixture": "EC|20261228|Carlisle|Hartlepool",
@@ -414,7 +476,7 @@
       "estimated": false
     },
     {
-      "rank": 14,
+      "rank": 16,
       "day": "Next 24h",
       "id": "EC|20261228|Halifax|Scunthorpe|G:Over/Under HOME Total Goals 1.5::Over 1.5",
       "fixture": "EC|20261228|Halifax|Scunthorpe",
@@ -448,7 +510,7 @@
       "estimated": false
     },
     {
-      "rank": 15,
+      "rank": 17,
       "day": "Next 24h",
       "id": "EC|20261228|Sutton|Southend|G:Half Time Draw No Bet::AWAY",
       "fixture": "EC|20261228|Sutton|Southend",
@@ -483,7 +545,7 @@
       "estimated": false
     },
     {
-      "rank": 16,
+      "rank": 18,
       "day": "Next 24h",
       "id": "EC|20261228|Carlisle|Hartlepool|O25",
       "fixture": "EC|20261228|Carlisle|Hartlepool",
@@ -495,14 +557,14 @@
       "league": "England National League",
       "kickoff": "2026-12-28T15:00:00Z",
       "kickoff_local": "Tue 4:00am",
-      "p": 0.6341244051504004,
-      "p_model": 0.6591382493586414,
+      "p": 0.6341243460008932,
+      "p_model": 0.6591380803600493,
       "p_betcha": 0.6206554121151937,
       "price_from": "bookies",
       "fair_odds": 1.58,
       "price": 1.52,
-      "edge": -0.03613090417139142,
-      "kelly": -0.06948250802190657,
+      "edge": -0.0361309940786424,
+      "kelly": -0.06948268092046615,
       "why": [
         "Chance 63%: model says 66%, bookies price says 62%",
         "66% chance of over 2.5 goals (model 70%, recent form 69%, bookies 61%)",
@@ -515,7 +577,7 @@
       "estimated": false
     },
     {
-      "rank": 17,
+      "rank": 19,
       "day": "Next 24h",
       "id": "EC|20261228|Woking|Yeovil|G:Goal to be Scored in Both Halves::Yes",
       "fixture": "EC|20261228|Woking|Yeovil",
@@ -549,7 +611,7 @@
       "estimated": false
     },
     {
-      "rank": 18,
+      "rank": 20,
       "day": "Next 24h",
       "id": "P1|20261228|Gil Vicente|Arouca|G:Second Half Double Chance::AWAY or Draw",
       "fixture": "P1|20261228|Gil Vicente|Arouca",
@@ -583,7 +645,7 @@
       "estimated": false
     },
     {
-      "rank": 19,
+      "rank": 21,
       "day": "Next 24h",
       "id": "P1|20261228|Gil Vicente|Arouca|G:Draw No Bet::HOME",
       "fixture": "P1|20261228|Gil Vicente|Arouca",
@@ -617,31 +679,30 @@
       "estimated": false
     },
     {
-      "rank": 20,
+      "rank": 22,
       "day": "Next 24h",
-      "id": "NFL|20261228|Dallas Cowboys|Jacksonville Jaguars|S:H2H::AWAY",
-      "fixture": "NFL|20261228|Dallas Cowboys|Jacksonville Jaguars",
-      "market": "S:H2H::AWAY",
-      "label": "Jacksonville Jaguars to win",
-      "group": "NFL",
-      "home": "Dallas Cowboys",
-      "away": "Jacksonville Jaguars",
-      "league": "NFL",
-      "kickoff": "2026-12-28T01:20:00Z",
-      "kickoff_local": "Mon 2:20pm",
-      "p": 0.6232466039489113,
-      "p_model": 0.6718301755324931,
-      "p_betcha": 0.5970862192500597,
+      "id": "NHL|20261229|Florida Panthers|Nashville Predators|S:LINE::AWAY::1.5",
+      "fixture": "NHL|20261229|Florida Panthers|Nashville Predators",
+      "market": "S:LINE::AWAY::1.5",
+      "label": "Nashville Predators +1.5 (line)",
+      "group": "NHL",
+      "home": "Florida Panthers",
+      "away": "Nashville Predators",
+      "league": "NHL",
+      "kickoff": "2026-12-29T00:00:00Z",
+      "kickoff_local": "Tue 1:00pm",
+      "p": 0.6242611747442585,
+      "p_model": 0.6676660549202447,
+      "p_betcha": 0.6008893161879582,
       "price_from": "US bookies",
       "fair_odds": 1.6,
-      "price": 1.58,
-      "edge": -0.015270365760720161,
-      "kelly": -0.026328216828827862,
+      "price": 1.57,
+      "edge": -0.01990995565151421,
+      "kelly": -0.03492974675704247,
       "why": [
         "Chance 62%: model says 67%, US bookies' price says 60%",
-        "Ratings: Dallas Cowboys 1446 v Jacksonville Jaguars 1644 (home edge counted)",
-        "ESPN's model gives Dallas Cowboys 37% to win",
-        "Expected score Dallas Cowboys 22 - 27 Jacksonville Jaguars",
+        "Ratings: Florida Panthers 1518 v Nashville Predators 1506 (home edge counted)",
+        "Expected goals 3.4 v 3.0",
         "Price is Draft Kings's (US) - check Betcha's before betting"
       ],
       "risk": "Medium",
@@ -649,7 +710,7 @@
       "estimated": false
     },
     {
-      "rank": 21,
+      "rank": 23,
       "day": "Next 24h",
       "id": "EC|20261228|Hornchurch|Boreham Wood|G:Over/Under First Half HOME Total Goals 0.5::Under 0.5",
       "fixture": "EC|20261228|Hornchurch|Boreham Wood",
@@ -683,7 +744,39 @@
       "estimated": false
     },
     {
-      "rank": 22,
+      "rank": 24,
+      "day": "Next 24h",
+      "id": "NFL|20261228|Dallas Cowboys|Jacksonville Jaguars|S:H2H::AWAY",
+      "fixture": "NFL|20261228|Dallas Cowboys|Jacksonville Jaguars",
+      "market": "S:H2H::AWAY",
+      "label": "Jacksonville Jaguars to win",
+      "group": "NFL",
+      "home": "Dallas Cowboys",
+      "away": "Jacksonville Jaguars",
+      "league": "NFL",
+      "kickoff": "2026-12-28T01:20:00Z",
+      "kickoff_local": "Mon 2:20pm",
+      "p": 0.6230648017064462,
+      "p_model": 0.6713107405540211,
+      "p_betcha": 0.5970862192500597,
+      "price_from": "US bookies",
+      "fair_odds": 1.6,
+      "price": 1.58,
+      "edge": -0.015557613303814999,
+      "kelly": -0.026823471213474132,
+      "why": [
+        "Chance 62%: model says 67%, US bookies' price says 60%",
+        "Ratings: Dallas Cowboys 1447 v Jacksonville Jaguars 1644 (home edge counted)",
+        "ESPN's model gives Dallas Cowboys 37% to win",
+        "Expected score Dallas Cowboys 22 - 27 Jacksonville Jaguars",
+        "Price is Draft Kings's (US) - check Betcha's before betting"
+      ],
+      "risk": "Medium",
+      "confidence": "Medium",
+      "estimated": false
+    },
+    {
+      "rank": 25,
       "day": "Next 24h",
       "id": "EC|20261228|Altrincham|Barrow|G:Match Handicap HOME +1.0 Goal (+1)::HOME (+1)",
       "fixture": "EC|20261228|Altrincham|Barrow",
@@ -717,7 +810,7 @@
       "estimated": false
     },
     {
-      "rank": 23,
+      "rank": 26,
       "day": "Next 24h",
       "id": "EC|20261228|Altrincham|Barrow|G:Double Chance::HOME or Draw",
       "fixture": "EC|20261228|Altrincham|Barrow",
@@ -751,7 +844,7 @@
       "estimated": false
     },
     {
-      "rank": 24,
+      "rank": 27,
       "day": "Next 24h",
       "id": "EC|20261228|Tamworth|Kidderminster|G:Over/Under AWAY Total Goals 1.5::Under 1.5",
       "fixture": "EC|20261228|Tamworth|Kidderminster",
@@ -785,7 +878,7 @@
       "estimated": false
     },
     {
-      "rank": 25,
+      "rank": 28,
       "day": "Next 24h",
       "id": "P1|20261228|Gil Vicente|Arouca|G:Second Half Double Chance::HOME or AWAY",
       "fixture": "P1|20261228|Gil Vicente|Arouca",
@@ -819,7 +912,7 @@
       "estimated": false
     },
     {
-      "rank": 26,
+      "rank": 29,
       "day": "Next 24h",
       "id": "EC|20261228|Carlisle|Hartlepool|G:Over/Under First Half HOME Total Goals 0.5::Over 0.5",
       "fixture": "EC|20261228|Carlisle|Hartlepool",
@@ -853,7 +946,7 @@
       "estimated": false
     },
     {
-      "rank": 27,
+      "rank": 30,
       "day": "Next 24h",
       "id": "EC|20261228|Carlisle|Hartlepool|G:Over/Under HOME Total Goals 2.5::Under 2.5",
       "fixture": "EC|20261228|Carlisle|Hartlepool",
@@ -887,41 +980,7 @@
       "estimated": false
     },
     {
-      "rank": 28,
-      "day": "Next 24h",
-      "id": "EC|20261228|Tamworth|Kidderminster|G:Match Handicap HOME -0.5 Goal::AWAY (+0.5)",
-      "fixture": "EC|20261228|Tamworth|Kidderminster",
-      "market": "G:Match Handicap HOME -0.5 Goal::AWAY (+0.5)",
-      "label": "Match Handicap Tamworth -0.5 Goal: Kidderminster (+0.5)",
-      "group": "Result",
-      "home": "Tamworth",
-      "away": "Kidderminster",
-      "league": "England National League",
-      "kickoff": "2026-12-28T15:00:00Z",
-      "kickoff_local": "Tue 4:00am",
-      "p": 0.6126593824115854,
-      "p_model": 0.6127790384861413,
-      "p_betcha": 0.6125949522175936,
-      "price_from": "bookies est",
-      "fair_odds": 1.63,
-      "price": 1.54,
-      "edge": -0.05650455108615848,
-      "kelly": -0.10463805756696015,
-      "why": [
-        "Chance 61%: model says 61%, bookies est price says 61%",
-        "61% chance this wins",
-        "Expected goals 1.39 v 1.30 (stats blended with bookies' average)",
-        "Win chances: Tamworth 39% · draw 27% · Kidderminster 35%",
-        "Table: Tamworth 21st v Kidderminster 16th · form LDLDL v LWLWL",
-        "Tamworth scored in 90% of recent home games",
-        "Tamworth rarely keep home clean sheets (10%)"
-      ],
-      "risk": "",
-      "confidence": "High",
-      "estimated": false
-    },
-    {
-      "rank": 29,
+      "rank": 31,
       "day": "Next 24h",
       "id": "EC|20261228|Tamworth|Kidderminster|G:Match Handicap HOME -1.0 Goal::AWAY (+1)",
       "fixture": "EC|20261228|Tamworth|Kidderminster",
@@ -955,7 +1014,7 @@
       "estimated": false
     },
     {
-      "rank": 30,
+      "rank": 32,
       "day": "Next 24h",
       "id": "EC|20261228|Tamworth|Kidderminster|G:Double Chance::AWAY or Draw",
       "fixture": "EC|20261228|Tamworth|Kidderminster",
@@ -989,7 +1048,41 @@
       "estimated": false
     },
     {
-      "rank": 31,
+      "rank": 33,
+      "day": "Next 24h",
+      "id": "EC|20261228|Tamworth|Kidderminster|G:Match Handicap HOME -0.5 Goal::AWAY (+0.5)",
+      "fixture": "EC|20261228|Tamworth|Kidderminster",
+      "market": "G:Match Handicap HOME -0.5 Goal::AWAY (+0.5)",
+      "label": "Match Handicap Tamworth -0.5 Goal: Kidderminster (+0.5)",
+      "group": "Result",
+      "home": "Tamworth",
+      "away": "Kidderminster",
+      "league": "England National League",
+      "kickoff": "2026-12-28T15:00:00Z",
+      "kickoff_local": "Tue 4:00am",
+      "p": 0.6126593824115854,
+      "p_model": 0.6127790384861413,
+      "p_betcha": 0.6125949522175936,
+      "price_from": "bookies est",
+      "fair_odds": 1.63,
+      "price": 1.54,
+      "edge": -0.05650455108615848,
+      "kelly": -0.10463805756696015,
+      "why": [
+        "Chance 61%: model says 61%, bookies est price says 61%",
+        "61% chance this wins",
+        "Expected goals 1.39 v 1.30 (stats blended with bookies' average)",
+        "Win chances: Tamworth 39% · draw 27% · Kidderminster 35%",
+        "Table: Tamworth 21st v Kidderminster 16th · form LDLDL v LWLWL",
+        "Tamworth scored in 90% of recent home games",
+        "Tamworth rarely keep home clean sheets (10%)"
+      ],
+      "risk": "",
+      "confidence": "High",
+      "estimated": false
+    },
+    {
+      "rank": 34,
       "day": "Next 24h",
       "id": "EC|20261228|Woking|Yeovil|G:First Half Double Chance::HOME or AWAY",
       "fixture": "EC|20261228|Woking|Yeovil",
@@ -1023,7 +1116,7 @@
       "estimated": false
     },
     {
-      "rank": 32,
+      "rank": 35,
       "day": "Next 24h",
       "id": "EC|20261228|Hornchurch|Boreham Wood|G:Both Teams to Score and Either Team to Win::No",
       "fixture": "EC|20261228|Hornchurch|Boreham Wood",
@@ -1057,7 +1150,7 @@
       "estimated": false
     },
     {
-      "rank": 33,
+      "rank": 36,
       "day": "Next 24h",
       "id": "EC|20261228|Altrincham|Barrow|G:Both Teams to Score and Either Team to Win::No",
       "fixture": "EC|20261228|Altrincham|Barrow",
@@ -1091,7 +1184,7 @@
       "estimated": false
     },
     {
-      "rank": 34,
+      "rank": 37,
       "day": "Next 24h",
       "id": "NHL|20261228|Anaheim Ducks|Colorado Avalanche|S:LINE::HOME::1.5",
       "fixture": "NHL|20261228|Anaheim Ducks|Colorado Avalanche",
@@ -1104,7 +1197,7 @@
       "kickoff": "2026-12-28T01:00:00Z",
       "kickoff_local": "Mon 2:00pm",
       "p": 0.6110492527181525,
-      "p_model": 0.6643602155795341,
+      "p_model": 0.664360215579534,
       "p_betcha": 0.5823433496389471,
       "price_from": "US bookies",
       "fair_odds": 1.64,
@@ -1122,7 +1215,7 @@
       "estimated": false
     },
     {
-      "rank": 35,
+      "rank": 38,
       "day": "Next 24h",
       "id": "EC|20261228|Sutton|Southend|G:Both Teams to Score and Either Team to Win::No",
       "fixture": "EC|20261228|Sutton|Southend",
@@ -1156,41 +1249,7 @@
       "estimated": false
     },
     {
-      "rank": 36,
-      "day": "Next 24h",
-      "id": "EC|20261228|Woking|Yeovil|G:Match Handicap HOME -1.0 Goal::AWAY (+1)",
-      "fixture": "EC|20261228|Woking|Yeovil",
-      "market": "G:Match Handicap HOME -1.0 Goal::AWAY (+1)",
-      "label": "Match Handicap Woking -1.0 Goal: Yeovil (+1)",
-      "group": "Result",
-      "home": "Woking",
-      "away": "Yeovil",
-      "league": "England National League",
-      "kickoff": "2026-12-28T15:00:00Z",
-      "kickoff_local": "Tue 4:00am",
-      "p": 0.6068592048171901,
-      "p_model": 0.645671291190532,
-      "p_betcha": 0.5859603890776983,
-      "price_from": "bookies est",
-      "fair_odds": 1.65,
-      "price": 1.61,
-      "edge": -0.022956680244323846,
-      "kelly": -0.03763390203987515,
-      "why": [
-        "Chance 61%: model says 65%, bookies est price says 59%",
-        "61% chance this wins",
-        "Expected goals 1.60 v 1.72 (stats blended with bookies' average)",
-        "Win chances: Woking 35% · draw 24% · Yeovil 41%",
-        "Table: Woking 11th v Yeovil 4th · form LLWWW v WLDWW",
-        "Woking scored in 80% of recent home games",
-        "Yeovil scored in 90% of recent away games"
-      ],
-      "risk": "",
-      "confidence": "High",
-      "estimated": false
-    },
-    {
-      "rank": 37,
+      "rank": 39,
       "day": "Next 24h",
       "id": "EC|20261228|Woking|Yeovil|G:Double Chance::AWAY or Draw",
       "fixture": "EC|20261228|Woking|Yeovil",
@@ -1224,7 +1283,41 @@
       "estimated": false
     },
     {
-      "rank": 38,
+      "rank": 40,
+      "day": "Next 24h",
+      "id": "EC|20261228|Woking|Yeovil|G:Match Handicap HOME -1.0 Goal::AWAY (+1)",
+      "fixture": "EC|20261228|Woking|Yeovil",
+      "market": "G:Match Handicap HOME -1.0 Goal::AWAY (+1)",
+      "label": "Match Handicap Woking -1.0 Goal: Yeovil (+1)",
+      "group": "Result",
+      "home": "Woking",
+      "away": "Yeovil",
+      "league": "England National League",
+      "kickoff": "2026-12-28T15:00:00Z",
+      "kickoff_local": "Tue 4:00am",
+      "p": 0.6068592048171901,
+      "p_model": 0.645671291190532,
+      "p_betcha": 0.5859603890776983,
+      "price_from": "bookies est",
+      "fair_odds": 1.65,
+      "price": 1.61,
+      "edge": -0.022956680244323846,
+      "kelly": -0.03763390203987515,
+      "why": [
+        "Chance 61%: model says 65%, bookies est price says 59%",
+        "61% chance this wins",
+        "Expected goals 1.60 v 1.72 (stats blended with bookies' average)",
+        "Win chances: Woking 35% · draw 24% · Yeovil 41%",
+        "Table: Woking 11th v Yeovil 4th · form LLWWW v WLDWW",
+        "Woking scored in 80% of recent home games",
+        "Yeovil scored in 90% of recent away games"
+      ],
+      "risk": "",
+      "confidence": "High",
+      "estimated": false
+    },
+    {
+      "rank": 41,
       "day": "Next 24h",
       "id": "EC|20261228|Woking|Yeovil|G:Match Handicap HOME -0.5 Goal::AWAY (+0.5)",
       "fixture": "EC|20261228|Woking|Yeovil",
@@ -1258,7 +1351,7 @@
       "estimated": false
     },
     {
-      "rank": 39,
+      "rank": 42,
       "day": "Next 24h",
       "id": "EC|20261228|Halifax|Scunthorpe|G:Over/Under First Half HOME Total Goals 0.5::Over 0.5",
       "fixture": "EC|20261228|Halifax|Scunthorpe",
@@ -1292,41 +1385,7 @@
       "estimated": false
     },
     {
-      "rank": 40,
-      "day": "Next 24h",
-      "id": "P1|20261228|Maritimo|Sp Braga|G:Over/Under HOME Total Goals 0.5::Over 0.5",
-      "fixture": "P1|20261228|Maritimo|Sp Braga",
-      "market": "G:Over/Under HOME Total Goals 0.5::Over 0.5",
-      "label": "Over/Under Maritimo Total Goals 0.5: Over 0.5",
-      "group": "Goals",
-      "home": "Maritimo",
-      "away": "Sp Braga",
-      "league": "Portugal Liga",
-      "kickoff": "2026-12-28T18:00:00Z",
-      "kickoff_local": "Tue 7:00am",
-      "p": 0.6037510349301314,
-      "p_model": 0.6161285497645503,
-      "p_betcha": 0.5970862192500597,
-      "price_from": "bookies est",
-      "fair_odds": 1.66,
-      "price": 1.58,
-      "edge": -0.04607336481039237,
-      "kelly": -0.07943683587998683,
-      "why": [
-        "Chance 60%: model says 62%, bookies est price says 60%",
-        "60% chance this wins",
-        "Expected goals 0.96 v 1.64 (stats blended with bookies' average)",
-        "Win chances: Maritimo 22% · draw 25% · Sp Braga 53%",
-        "Table: Maritimo 17th v Sp Braga 5th · form LLLLD v WDWLW",
-        "Sp Braga scored in 80% of recent away games",
-        "Maritimo rarely keep home clean sheets (14%)"
-      ],
-      "risk": "",
-      "confidence": "Medium",
-      "estimated": false
-    },
-    {
-      "rank": 41,
+      "rank": 43,
       "day": "Next 24h",
       "id": "P1|20261228|Maritimo|Sp Braga|G:HOME to Score::Yes",
       "fixture": "P1|20261228|Maritimo|Sp Braga",
@@ -1358,79 +1417,11 @@
       "risk": "",
       "confidence": "Medium",
       "estimated": false
-    },
-    {
-      "rank": 42,
-      "day": "Next 24h",
-      "id": "EC|20261228|Halifax|Scunthorpe|G:Match Result::HOME",
-      "fixture": "EC|20261228|Halifax|Scunthorpe",
-      "market": "G:Match Result::HOME",
-      "label": "Halifax",
-      "group": "Result",
-      "home": "Halifax",
-      "away": "Scunthorpe",
-      "league": "England National League",
-      "kickoff": "2026-12-28T15:00:00Z",
-      "kickoff_local": "Tue 4:00am",
-      "p": 0.6023841432874909,
-      "p_model": 0.6122231450712918,
-      "p_betcha": 0.5970862192500597,
-      "price_from": "bookies",
-      "fair_odds": 1.66,
-      "price": 1.58,
-      "edge": -0.04823305360576435,
-      "kelly": -0.08316043725131785,
-      "why": [
-        "Chance 60%: model says 61%, bookies price says 60%",
-        "60% chance this wins",
-        "Expected goals 2.22 v 1.12 (stats blended with bookies' average)",
-        "Win chances: Halifax 61% · draw 21% · Scunthorpe 18%",
-        "Table: Halifax 9th v Scunthorpe 23rd · form WLDWW v LWLDL",
-        "Halifax scored in 100% of recent home games",
-        "Scunthorpe rarely keep away clean sheets (10%)"
-      ],
-      "risk": "",
-      "confidence": "High",
-      "estimated": false
-    },
-    {
-      "rank": 43,
-      "day": "Next 24h",
-      "id": "P1|20261228|Maritimo|Sp Braga|G:First Half Double Chance::HOME or Draw",
-      "fixture": "P1|20261228|Maritimo|Sp Braga",
-      "market": "G:First Half Double Chance::HOME or Draw",
-      "label": "First Half Double Chance: Maritimo or Draw",
-      "group": "Halves",
-      "home": "Maritimo",
-      "away": "Sp Braga",
-      "league": "Portugal Liga",
-      "kickoff": "2026-12-28T18:00:00Z",
-      "kickoff_local": "Tue 7:00am",
-      "p": 0.6014531004072492,
-      "p_model": 0.6165370754316531,
-      "p_betcha": 0.5933309600094933,
-      "price_from": "bookies est",
-      "fair_odds": 1.66,
-      "price": 1.59,
-      "edge": -0.04368957035247378,
-      "kelly": -0.07405011924148097,
-      "why": [
-        "Chance 60%: model says 62%, bookies est price says 59%",
-        "60% chance this wins",
-        "Expected goals 0.96 v 1.64 (stats blended with bookies' average)",
-        "Win chances: Maritimo 22% · draw 25% · Sp Braga 53%",
-        "Table: Maritimo 17th v Sp Braga 5th · form LLLLD v WDWLW",
-        "44% of goals in this league come in the first half",
-        "Sp Braga scored in 80% of recent away games"
-      ],
-      "risk": "",
-      "confidence": "Medium",
-      "estimated": false
     }
   ],
   "checked": 0,
   "message": "Prices are the bookies' average (or worked out from it) - Betcha's can be a few cents different. No corners or cards picks without Betcha prices.",
   "notified": true,
-  "stamp": "2026-12-27T23:58:56.9152006Z",
+  "stamp": "2026-12-28T00:06:38.4563757Z",
   "no_top": true
 }
