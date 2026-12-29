@@ -1436,6 +1436,9 @@
     "stake": 26,
     "p": 0.6547991488772715,
     "placed": "29/12/26 08:00",
+    "result": "LOST",
+    "score": "4-2",
+    "profit": -26,
     "paper": true,
     "market": "S:LINE::AWAY::1.5",
     "label": "Edmonton Oilers +1.5 (line)",
@@ -1445,7 +1448,7 @@
     "started": true,
     "close": 1.52,
     "auto": true,
-    "updated": "2026-12-29T00:08:20Z"
+    "updated": "2026-12-29T02:50:39.71520017Z"
   },
   {
     "id": "P1|20261228|Porto|Nacional|G:Over/Under First Half HOME Total Goals 1.5::Under 1.5",
