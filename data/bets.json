@@ -1442,9 +1442,10 @@
     "group": "Other sports",
     "units": 1,
     "rank": 1,
+    "started": true,
     "close": 1.52,
     "auto": true,
-    "updated": "2026-12-28T23:01:10Z"
+    "updated": "2026-12-29T00:08:20Z"
   },
   {
     "id": "P1|20261228|Porto|Nacional|G:Over/Under First Half HOME Total Goals 1.5::Under 1.5",
