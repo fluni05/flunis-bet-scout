@@ -1526,6 +1526,9 @@
     "stake": 25,
     "p": 0.602649897438615,
     "placed": "30/12/26 08:01",
+    "result": "LOST",
+    "score": "0-5 (HT 0-3)",
+    "profit": -25,
     "paper": true,
     "market": "G:Second Half Double Chance::HOME or Draw",
     "label": "Second Half Double Chance: Hull or Draw",
@@ -1534,7 +1537,7 @@
     "rank": 2,
     "started": true,
     "auto": true,
-    "updated": "2026-12-29T19:32:09Z"
+    "updated": "2026-12-29T21:24:07.9700049Z"
   },
   {
     "id": "NHL|20261230|Colorado Avalanche|St. Louis Blues|S:LINE::AWAY::1.5",
