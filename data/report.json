@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
-  "for_day": "next 24 hours (to Wed 6pm)",
-  "made": "29 Dec 18:47",
+  "for_day": "next 24 hours (to Wed 7pm)",
+  "made": "29 Dec 19:07",
   "picks": [
     {
       "rank": 1,
@@ -378,14 +378,14 @@
       "league": "England National League",
       "kickoff": "2026-12-29T19:45:00Z",
       "kickoff_local": "Wed 8:45am",
-      "p": 0.6035604171145386,
-      "p_model": 0.6225579803096226,
+      "p": 0.6035603521734211,
+      "p_model": 0.6225577947635728,
       "p_betcha": 0.5933309600094933,
       "price_from": "bookies",
       "fair_odds": 1.66,
       "price": 1.59,
-      "edge": -0.040338936787883695,
-      "kelly": -0.06837107930149777,
+      "edge": -0.04033904004426048,
+      "kelly": -0.06837125431230588,
       "why": [
         "Chance 60%: model says 62%, bookies price says 59%",
         "62% chance of over 2.5 goals (model 65%, recent form 65%, bookies 58%)",
@@ -1244,14 +1244,14 @@
       "league": "England National League",
       "kickoff": "2026-12-29T19:45:00Z",
       "kickoff_local": "Wed 8:45am",
-      "p": 0.5487784081493051,
-      "p_model": 0.5373373893848864,
+      "p": 0.5487786796140242,
+      "p_model": 0.5373381649983692,
       "p_betcha": 0.5549389567147613,
       "price_from": "bookies",
       "fair_odds": 1.82,
       "price": 1.7,
-      "edge": -0.06707670614618133,
-      "kelly": -0.09582386592311619,
+      "edge": -0.06707624465615891,
+      "kelly": -0.0958232066516556,
       "why": [
         "Chance 55%: model says 54%, bookies price says 55%",
         "54% chance of over 2.5 goals (model 48%, recent form 61%, bookies 54%)",
@@ -1429,5 +1429,5 @@
   "checked": 0,
   "message": "Prices are the bookies' average (or worked out from it) - Betcha's can be a few cents different. No corners or cards picks without Betcha prices.",
   "notified": true,
-  "stamp": "2026-12-29T05:47:10.5240199Z"
+  "stamp": "2026-12-29T06:07:56.1077822Z"
 }
