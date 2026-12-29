@@ -1,6 +1,6 @@
 # Fluni's Bet Scout - My bets
 
-_Updated Tue 29 Dec 9:15am NZ_
+_Updated Tue 29 Dec 6:45pm NZ_
 
 ## Real bets
 
@@ -12,23 +12,23 @@ _No bets yet._
 
 ## Paper bets
 
-**Record** 15–8 · **Strike** 65% · **Profit** +$28.84 · **ROI** 5%
+**Record** 16–10 · **Strike** 62% · **Profit** -$8.08 · **ROI** -1%
 
-**Fund** $529 · **Available** $451 · **Pending** $78 · **1u** $26
+**Fund** $492 · **Available** $492 · **Pending** $0 · **1u** $25
 
 | # | Bet | Match | Odds | Stake | Result |
 |---|---|---|---|---|---|
-| #1 | Edmonton Oilers +1.5 (line) | Washington Capitals v Edmonton Oilers<br>Tue 29 Dec 1:00pm | 1.52 | $26 | ⏳ Pending |
-| #2 | Over/Under First Half Porto Total Goals 1.5: Under 1.5 | Porto v Nacional<br>Tue 29 Dec 9:45am | 1.53 | $26 | ⏳ Pending |
-| #3 | Toronto Raptors to win | Toronto Raptors v New Orleans Pelicans<br>Tue 29 Dec 1:30pm | 1.58 | $26 | ⏳ Pending |
-| #4 | San Antonio Spurs to win | San Antonio Spurs v Atlanta Hawks<br>Mon 28 Dec 1:00pm | 1.52 | $26 | ✅ WON 132-96 (+$13.52) |
-| #5 | Columbus Blue Jackets +1.5 (line) | Columbus Blue Jackets v Montreal Canadiens<br>Wed 23 Dec 1:00pm | 1.54 | $24 | ✅ WON 4-3 (+$12.96) |
-| #6 | Match Handicap Scunthorpe +1.0 Goal (+1): Scunthorpe (+1) | Scunthorpe v Altrincham<br>Sun 27 Dec 4:00am | 1.50 | $22 | ❌ LOST 0-3 (-$22.00) |
-| #7 | San Antonio Spurs to win | New York Knicks v San Antonio Spurs<br>Sat 26 Dec 6:00am | 1.51 | $23 | ✅ WON 91-93 (+$11.73) |
-| #8 | To Win Both Halves: Neither | La Coruna v Real Madrid<br>Mon 21 Dec 9:00am | 1.52 | $23 | ❌ LOST 0-3 (-$23.00) |
-| #9 | Los Angeles Lakers to win | Los Angeles Lakers v Denver Nuggets<br>Thu 24 Dec 4:00pm | 1.60 | $27 | ❌ LOST 110-132 (-$27.00) |
-| #10 | Memphis Grizzlies to win | New Orleans Pelicans v Memphis Grizzlies<br>Tue 22 Dec 2:00pm | 1.52 | $23 | ✅ WON 90-102 (+$11.96) |
-| #11 | Over/Under Eldense Total Goals 1.5: Under 1.5 | Celta B v Eldense<br>Tue 22 Dec 8:30am | 1.54 | $23 | ❌ LOST 1-2 · decided live 42' (-$23.00) |
+| #1 | San Antonio Spurs to win | San Antonio Spurs v Atlanta Hawks<br>Mon 28 Dec 1:00pm | 1.52 | $26 | ✅ WON 132-96 (+$13.52) |
+| #2 | Columbus Blue Jackets +1.5 (line) | Columbus Blue Jackets v Montreal Canadiens<br>Wed 23 Dec 1:00pm | 1.54 | $24 | ✅ WON 4-3 (+$12.96) |
+| #3 | Edmonton Oilers +1.5 (line) | Washington Capitals v Edmonton Oilers<br>Tue 29 Dec 1:00pm | 1.52 | $26 | ❌ LOST 4-2 (-$26.00) |
+| #4 | Match Handicap Scunthorpe +1.0 Goal (+1): Scunthorpe (+1) | Scunthorpe v Altrincham<br>Sun 27 Dec 4:00am | 1.50 | $22 | ❌ LOST 0-3 (-$22.00) |
+| #5 | San Antonio Spurs to win | New York Knicks v San Antonio Spurs<br>Sat 26 Dec 6:00am | 1.51 | $23 | ✅ WON 91-93 (+$11.73) |
+| #6 | To Win Both Halves: Neither | La Coruna v Real Madrid<br>Mon 21 Dec 9:00am | 1.52 | $23 | ❌ LOST 0-3 (-$23.00) |
+| #7 | Over/Under First Half Porto Total Goals 1.5: Under 1.5 | Porto v Nacional<br>Tue 29 Dec 9:45am | 1.53 | $26 | ❌ LOST 2-1 · decided live 34' (-$26.00) |
+| #8 | Los Angeles Lakers to win | Los Angeles Lakers v Denver Nuggets<br>Thu 24 Dec 4:00pm | 1.60 | $27 | ❌ LOST 110-132 (-$27.00) |
+| #9 | Memphis Grizzlies to win | New Orleans Pelicans v Memphis Grizzlies<br>Tue 22 Dec 2:00pm | 1.52 | $23 | ✅ WON 90-102 (+$11.96) |
+| #10 | Over/Under Eldense Total Goals 1.5: Under 1.5 | Celta B v Eldense<br>Tue 22 Dec 8:30am | 1.54 | $23 | ❌ LOST 1-2 · decided live 42' (-$23.00) |
+| #11 | Toronto Raptors to win | Toronto Raptors v New Orleans Pelicans<br>Tue 29 Dec 1:30pm | 1.58 | $26 | ✅ WON 108-95 (+$15.08) |
 | #12 | Orlando Magic to win | Orlando Magic v Charlotte Hornets<br>Thu 24 Dec 1:00pm | 1.60 | $27 | ❌ LOST 114-129 (-$27.00) |
 | #13 | Vancouver Canucks +1.5 (line) | Calgary Flames v Vancouver Canucks<br>Sun 27 Dec 4:00pm | 1.62 | $24 | ✅ WON 2-1 (+$14.88) |
 | #14 | Chicago Bears to win | Chicago Bears v Green Bay Packers<br>Sat 26 Dec 7:00am | 1.58 | $23 | ✅ WON 21-19 (+$13.34) |
