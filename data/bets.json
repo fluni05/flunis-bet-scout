@@ -1483,6 +1483,9 @@
     "stake": 26,
     "p": 0.6307636219664733,
     "placed": "29/12/26 08:00",
+    "result": "WON",
+    "score": "108-95",
+    "profit": 15.08,
     "paper": true,
     "market": "S:H2H::HOME",
     "label": "Toronto Raptors to win",
@@ -1492,6 +1495,6 @@
     "started": true,
     "close": 1.56,
     "auto": true,
-    "updated": "2026-12-29T00:42:54Z"
+    "updated": "2026-12-29T03:10:35.26237635Z"
   }
 ]
