@@ -1,6 +1,6 @@
 # Fluni's Bet Scout - My bets
 
-_Updated Wed 30 Dec 4:01pm NZ_
+_Updated Thu 31 Dec 10:49am NZ_
 
 ## Real bets
 
@@ -12,13 +12,13 @@ _No bets yet._
 
 ## Paper bets
 
-**Record** 17–11 · **Strike** 61% · **Profit** -$20.33 · **ROI** -3%
+**Record** 18–13 · **Strike** 58% · **Profit** -$56.60 · **ROI** -8%
 
-**Fund** $480 · **Available** $455 · **Pending** $25 · **1u** $24
+**Fund** $443 · **Available** $420 · **Pending** $23 · **1u** $22
 
 | # | Bet | Match | Odds | Stake | Result |
 |---|---|---|---|---|---|
-| #1 | St. Louis Blues +1.5 (line) | Colorado Avalanche v St. Louis Blues<br>Wed 30 Dec 3:00pm | 1.70 | $25 | ⏳ Pending |
+| #1 | Buffalo Sabres +1.5 (line) | Florida Panthers v Buffalo Sabres<br>Thu 31 Dec 1:00pm | 1.57 | $23 | ⏳ Pending |
 | #2 | Detroit Red Wings +1.5 (line) | New York Rangers v Detroit Red Wings<br>Wed 30 Dec 1:00pm | 1.51 | $25 | ✅ WON 5-4 (+$12.75) |
 | #3 | San Antonio Spurs to win | San Antonio Spurs v Atlanta Hawks<br>Mon 28 Dec 1:00pm | 1.52 | $26 | ✅ WON 132-96 (+$13.52) |
 | #4 | Columbus Blue Jackets +1.5 (line) | Columbus Blue Jackets v Montreal Canadiens<br>Wed 23 Dec 1:00pm | 1.54 | $24 | ✅ WON 4-3 (+$12.96) |
@@ -29,22 +29,25 @@ _No bets yet._
 | #9 | Over/Under First Half Porto Total Goals 1.5: Under 1.5 | Porto v Nacional<br>Tue 29 Dec 9:45am | 1.53 | $26 | ❌ LOST 2-1 · decided live 34' (-$26.00) |
 | #10 | Los Angeles Lakers to win | Los Angeles Lakers v Denver Nuggets<br>Thu 24 Dec 4:00pm | 1.60 | $27 | ❌ LOST 110-132 (-$27.00) |
 | #11 | Memphis Grizzlies to win | New Orleans Pelicans v Memphis Grizzlies<br>Tue 22 Dec 2:00pm | 1.52 | $23 | ✅ WON 90-102 (+$11.96) |
-| #12 | Over/Under Eldense Total Goals 1.5: Under 1.5 | Celta B v Eldense<br>Tue 22 Dec 8:30am | 1.54 | $23 | ❌ LOST 1-2 · decided live 42' (-$23.00) |
-| #13 | Toronto Raptors to win | Toronto Raptors v New Orleans Pelicans<br>Tue 29 Dec 1:30pm | 1.58 | $26 | ✅ WON 108-95 (+$15.08) |
-| #14 | Orlando Magic to win | Orlando Magic v Charlotte Hornets<br>Thu 24 Dec 1:00pm | 1.60 | $27 | ❌ LOST 114-129 (-$27.00) |
-| #15 | Vancouver Canucks +1.5 (line) | Calgary Flames v Vancouver Canucks<br>Sun 27 Dec 4:00pm | 1.62 | $24 | ✅ WON 2-1 (+$14.88) |
-| #16 | Chicago Bears to win | Chicago Bears v Green Bay Packers<br>Sat 26 Dec 7:00am | 1.58 | $23 | ✅ WON 21-19 (+$13.34) |
-| #17 | Winnipeg Jets +1.5 (line) | Minnesota Wild v Winnipeg Jets<br>Sun 27 Dec 1:00pm | 1.70 | $24 | ✅ WON 2-3 (+$16.80) |
-| #18 | Second Half Double Chance: Hull or Draw | Hull v Leeds<br>Wed 30 Dec 8:30am | 1.65 | $25 | ❌ LOST 0-5 (HT 0-3) (-$25.00) |
-| #19 | Golden State Warriors to win | Milwaukee Bucks v Golden State Warriors<br>Mon 21 Dec 2:00pm | 1.65 | $23 | ✅ WON 101-116 (+$14.95) |
-| #20 | St. Louis Blues +1.5 (line) | Tampa Bay Lightning v St. Louis Blues<br>Wed 23 Dec 1:00pm | 1.74 | $24 | ✅ WON 1-2 (+$17.76) |
-| #21 | Brooklyn Nets to win | Brooklyn Nets v New Orleans Pelicans<br>Sun 27 Dec 12:00pm | 1.74 | $24 | ✅ WON 113-110 (+$17.76) |
-| #22 | Los Angeles Kings +1.5 (line) | Minnesota Wild v Los Angeles Kings<br>Wed 23 Dec 2:00pm | 1.65 | $24 | ✅ WON 3-9 (+$15.60) |
-| #23 | San Francisco 49ers to win | Kansas City Chiefs v San Francisco 49ers<br>Mon 28 Dec 10:25am | 1.70 | $26 | ❌ LOST 20-9 (-$26.00) |
-| #24 | St. Louis Blues +1.5 (line) | Florida Panthers v St. Louis Blues<br>Tue 22 Dec 1:00pm | 1.74 | $23 | ✅ WON 5-7 (+$17.02) |
-| #25 | Over/Under Club Brugge Total Goals 2.5: Under 2.5 | Club Brugge v Charleroi<br>Sun 27 Dec 1:30am | 1.69 | $22 | ✅ WON 2-2 (+$15.18) |
-| #26 | Over 2.5 goals | Rotherham v Rochdale<br>Sun 27 Dec 4:00am | 1.69 | $22 | ✅ WON 1-2 · decided live 64' (+$15.18) |
-| #27 | Utah Jazz to win | Sacramento Kings v Utah Jazz<br>Mon 28 Dec 12:00pm | 1.70 | $26 | ✅ WON 117-122 (+$18.20) |
-| #28 | Goal to be Scored in Both Halves: Yes | Arbroath v Inverness C<br>Thu 24 Dec 8:30am | 1.70 | $27 | ❌ LOST 0-0 · decided at half-time (-$27.00) |
-| #29 | Over 35.5 points | Philadelphia Eagles v Houston Texans<br>Fri 25 Dec 2:15pm | 1.87 | $23 | ❌ LOST 13-17 (-$23.00) |
+| #12 | Second Half Double Chance: Nott'm Forest or Draw | Newcastle v Nott'm Forest<br>Thu 31 Dec 8:30am | 1.51 | $23 | ✅ WON 2-2 (HT 2-0) (+$11.73) |
+| #13 | Over/Under Eldense Total Goals 1.5: Under 1.5 | Celta B v Eldense<br>Tue 22 Dec 8:30am | 1.54 | $23 | ❌ LOST 1-2 · decided live 42' (-$23.00) |
+| #14 | Toronto Raptors to win | Toronto Raptors v New Orleans Pelicans<br>Tue 29 Dec 1:30pm | 1.58 | $26 | ✅ WON 108-95 (+$15.08) |
+| #15 | Orlando Magic to win | Orlando Magic v Charlotte Hornets<br>Thu 24 Dec 1:00pm | 1.60 | $27 | ❌ LOST 114-129 (-$27.00) |
+| #16 | Vancouver Canucks +1.5 (line) | Calgary Flames v Vancouver Canucks<br>Sun 27 Dec 4:00pm | 1.62 | $24 | ✅ WON 2-1 (+$14.88) |
+| #17 | Chicago Bears to win | Chicago Bears v Green Bay Packers<br>Sat 26 Dec 7:00am | 1.58 | $23 | ✅ WON 21-19 (+$13.34) |
+| #18 | Winnipeg Jets +1.5 (line) | Minnesota Wild v Winnipeg Jets<br>Sun 27 Dec 1:00pm | 1.70 | $24 | ✅ WON 2-3 (+$16.80) |
+| #19 | Second Half Double Chance: Hull or Draw | Hull v Leeds<br>Wed 30 Dec 8:30am | 1.65 | $25 | ❌ LOST 0-5 (HT 0-3) (-$25.00) |
+| #20 | Golden State Warriors to win | Milwaukee Bucks v Golden State Warriors<br>Mon 21 Dec 2:00pm | 1.65 | $23 | ✅ WON 101-116 (+$14.95) |
+| #21 | St. Louis Blues +1.5 (line) | Tampa Bay Lightning v St. Louis Blues<br>Wed 23 Dec 1:00pm | 1.74 | $24 | ✅ WON 1-2 (+$17.76) |
+| #22 | Brooklyn Nets to win | Brooklyn Nets v New Orleans Pelicans<br>Sun 27 Dec 12:00pm | 1.74 | $24 | ✅ WON 113-110 (+$17.76) |
+| #23 | Los Angeles Kings +1.5 (line) | Minnesota Wild v Los Angeles Kings<br>Wed 23 Dec 2:00pm | 1.65 | $24 | ✅ WON 3-9 (+$15.60) |
+| #24 | San Francisco 49ers to win | Kansas City Chiefs v San Francisco 49ers<br>Mon 28 Dec 10:25am | 1.70 | $26 | ❌ LOST 20-9 (-$26.00) |
+| #25 | St. Louis Blues +1.5 (line) | Florida Panthers v St. Louis Blues<br>Tue 22 Dec 1:00pm | 1.74 | $23 | ✅ WON 5-7 (+$17.02) |
+| #26 | First Half Double Chance: Ipswich or Draw | Ipswich v Chelsea<br>Thu 31 Dec 9:15am | 1.66 | $23 | ❌ LOST 0-1 (HT 0-1) · decided at half-time (-$23.00) |
+| #27 | St. Louis Blues +1.5 (line) | Colorado Avalanche v St. Louis Blues<br>Wed 30 Dec 3:00pm | 1.70 | $25 | ❌ LOST 5-3 (-$25.00) |
+| #28 | Over/Under Club Brugge Total Goals 2.5: Under 2.5 | Club Brugge v Charleroi<br>Sun 27 Dec 1:30am | 1.69 | $22 | ✅ WON 2-2 (+$15.18) |
+| #29 | Over 2.5 goals | Rotherham v Rochdale<br>Sun 27 Dec 4:00am | 1.69 | $22 | ✅ WON 1-2 · decided live 64' (+$15.18) |
+| #30 | Utah Jazz to win | Sacramento Kings v Utah Jazz<br>Mon 28 Dec 12:00pm | 1.70 | $26 | ✅ WON 117-122 (+$18.20) |
+| #31 | Goal to be Scored in Both Halves: Yes | Arbroath v Inverness C<br>Thu 24 Dec 8:30am | 1.70 | $27 | ❌ LOST 0-0 · decided at half-time (-$27.00) |
+| #32 | Over 35.5 points | Philadelphia Eagles v Houston Texans<br>Fri 25 Dec 2:15pm | 1.87 | $23 | ❌ LOST 13-17 (-$23.00) |
 
