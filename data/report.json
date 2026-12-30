@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
   "for_day": "next 24 hours (to Fri 10am)",
-  "made": "31 Dec 10:51",
+  "made": "31 Dec 10:59",
   "picks": [
     {
       "rank": 2,
@@ -983,6 +983,6 @@
   "checked": 0,
   "message": "Prices are the bookies' average (or worked out from it) - Betcha's can be a few cents different. No corners or cards picks without Betcha prices.",
   "notified": true,
-  "stamp": "2026-12-30T21:51:50.1454611Z",
+  "stamp": "2026-12-30T21:59:31.2167658Z",
   "no_top": true
 }
