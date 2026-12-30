@@ -1513,9 +1513,10 @@
     "group": "Other sports",
     "units": 1,
     "rank": 1,
+    "started": true,
     "close": 1.51,
     "auto": true,
-    "updated": "2026-12-29T23:00:48Z"
+    "updated": "2026-12-30T00:07:20Z"
   },
   {
     "id": "E0|20261229|Hull|Leeds|G:Second Half Double Chance::HOME or Draw",
