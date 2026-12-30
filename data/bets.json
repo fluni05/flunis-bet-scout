@@ -1554,6 +1554,9 @@
     "stake": 25,
     "p": 0.5830020036335939,
     "placed": "30/12/26 08:01",
+    "result": "LOST",
+    "score": "5-3",
+    "profit": -25,
     "paper": true,
     "market": "S:LINE::AWAY::1.5",
     "label": "St. Louis Blues +1.5 (line)",
@@ -1563,6 +1566,6 @@
     "started": true,
     "close": 1.7,
     "auto": true,
-    "updated": "2026-12-30T02:08:41Z"
+    "updated": "2026-12-30T04:50:36.240512957Z"
   }
 ]
