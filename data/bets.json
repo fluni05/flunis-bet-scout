@@ -1507,6 +1507,9 @@
     "stake": 25,
     "p": 0.6708347700464621,
     "placed": "30/12/26 08:01",
+    "result": "WON",
+    "score": "5-4",
+    "profit": 12.75,
     "paper": true,
     "market": "S:LINE::AWAY::1.5",
     "label": "Detroit Red Wings +1.5 (line)",
@@ -1516,7 +1519,7 @@
     "started": true,
     "close": 1.51,
     "auto": true,
-    "updated": "2026-12-30T00:07:20Z"
+    "updated": "2026-12-30T03:00:41.005587045Z"
   },
   {
     "id": "E0|20261229|Hull|Leeds|G:Second Half Double Chance::HOME or Draw",
