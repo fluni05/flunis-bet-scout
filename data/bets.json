@@ -1584,8 +1584,9 @@
     "group": "Halves",
     "units": 1,
     "rank": 1,
+    "started": true,
     "auto": true,
-    "updated": "2026-12-30T19:00:57.779510143Z"
+    "updated": "2026-12-30T20:16:33Z"
   },
   {
     "id": "E0|20261230|Newcastle|Nott'm Forest|G:Second Half Double Chance::AWAY or Draw",
