@@ -1,10 +1,10 @@
 {
   "date": "2026-12-31",
-  "for_day": "next 24 hours (to Fri 10am)",
-  "made": "31 Dec 10:59",
+  "for_day": "next 24 hours (to Fri 11am)",
+  "made": "31 Dec 11:10",
   "picks": [
     {
-      "rank": 2,
+      "rank": 1,
       "day": "Next 24h",
       "id": "NHL|20261231|Florida Panthers|Buffalo Sabres|S:LINE::AWAY::1.5",
       "fixture": "NHL|20261231|Florida Panthers|Buffalo Sabres",
@@ -16,17 +16,16 @@
       "league": "NHL",
       "kickoff": "2026-12-31T00:00:00Z",
       "kickoff_local": "Thu 1:00pm",
-      "p": 0.6145398755503227,
+      "p": 0.6214221151369648,
       "p_model": 0.6939969653475693,
-      "p_betcha": 0.5717552887364208,
-      "value": true,
+      "p_betcha": 0.5823433496389471,
       "price_from": "US bookies",
-      "fair_odds": 1.63,
-      "price": 1.65,
-      "edge": 0.013990794658032435,
-      "kelly": 0.021524299473896058,
+      "fair_odds": 1.61,
+      "price": 1.62,
+      "edge": 0.006703826521883061,
+      "kelly": 0.010812623422392031,
       "why": [
-        "Chance 61%: model says 69%, US bookies' price says 57%",
+        "Chance 62%: model says 69%, US bookies' price says 58%",
         "Ratings: Florida Panthers 1520 v Buffalo Sabres 1523 (home edge counted)",
         "Expected goals 3.4 v 3.1",
         "Price is Draft Kings's (US) - check Betcha's before betting"
@@ -36,7 +35,7 @@
       "estimated": false
     },
     {
-      "rank": 3,
+      "rank": 2,
       "day": "Next 24h",
       "id": "NBA|20261231|Golden State Warriors|Houston Rockets|S:H2H::AWAY",
       "fixture": "NBA|20261231|Golden State Warriors|Houston Rockets",
@@ -66,11 +65,9 @@
       "risk": "Medium",
       "confidence": "Medium",
       "estimated": false
-    }
-  ],
-  "more": [
+    },
     {
-      "rank": 4,
+      "rank": 3,
       "day": "Next 24h",
       "id": "NHL|20261231|Vegas Golden Knights|St. Louis Blues|S:LINE::AWAY::1.5",
       "fixture": "NHL|20261231|Vegas Golden Knights|St. Louis Blues",
@@ -99,9 +96,11 @@
       "risk": "Medium",
       "confidence": "Medium",
       "estimated": false
-    },
+    }
+  ],
+  "more": [
     {
-      "rank": 5,
+      "rank": 4,
       "day": "Next 24h",
       "id": "NHL|20261231|Los Angeles Kings|Toronto Maple Leafs|S:LINE::AWAY::1.5",
       "fixture": "NHL|20261231|Los Angeles Kings|Toronto Maple Leafs",
@@ -132,7 +131,7 @@
       "estimated": false
     },
     {
-      "rank": 6,
+      "rank": 5,
       "day": "Next 24h",
       "id": "NHL|20261231|Florida Panthers|Buffalo Sabres|S:H2H::HOME",
       "fixture": "NHL|20261231|Florida Panthers|Buffalo Sabres",
@@ -163,7 +162,7 @@
       "estimated": false
     },
     {
-      "rank": 7,
+      "rank": 6,
       "day": "Next 24h",
       "id": "NHL|20261231|Vegas Golden Knights|St. Louis Blues|S:H2H::HOME",
       "fixture": "NHL|20261231|Vegas Golden Knights|St. Louis Blues",
@@ -194,7 +193,7 @@
       "estimated": false
     },
     {
-      "rank": 8,
+      "rank": 7,
       "day": "Next 24h",
       "id": "NHL|20261231|Los Angeles Kings|Toronto Maple Leafs|S:H2H::HOME",
       "fixture": "NHL|20261231|Los Angeles Kings|Toronto Maple Leafs",
@@ -225,7 +224,7 @@
       "estimated": false
     },
     {
-      "rank": 9,
+      "rank": 8,
       "day": "Next 24h",
       "id": "NHL|20261231|Ottawa Senators|Pittsburgh Penguins|S:LINE::AWAY::1.5",
       "fixture": "NHL|20261231|Ottawa Senators|Pittsburgh Penguins",
@@ -256,7 +255,7 @@
       "estimated": false
     },
     {
-      "rank": 10,
+      "rank": 9,
       "day": "Next 24h",
       "id": "NBA|20261231|Utah Jazz|New York Knicks|S:LINE::HOME::5.5",
       "fixture": "NBA|20261231|Utah Jazz|New York Knicks",
@@ -288,7 +287,7 @@
       "estimated": false
     },
     {
-      "rank": 11,
+      "rank": 10,
       "day": "Next 24h",
       "id": "NBA|20261231|Phoenix Suns|Philadelphia 76ers|S:H2H::HOME",
       "fixture": "NBA|20261231|Phoenix Suns|Philadelphia 76ers",
@@ -320,7 +319,7 @@
       "estimated": false
     },
     {
-      "rank": 12,
+      "rank": 11,
       "day": "Next 24h",
       "id": "NBA|20261231|Phoenix Suns|Philadelphia 76ers|S:LINE::AWAY::4.5",
       "fixture": "NBA|20261231|Phoenix Suns|Philadelphia 76ers",
@@ -352,7 +351,7 @@
       "estimated": false
     },
     {
-      "rank": 13,
+      "rank": 12,
       "day": "Next 24h",
       "id": "NHL|20261231|Vancouver Canucks|Seattle Kraken|S:H2H::AWAY",
       "fixture": "NHL|20261231|Vancouver Canucks|Seattle Kraken",
@@ -383,7 +382,7 @@
       "estimated": false
     },
     {
-      "rank": 14,
+      "rank": 13,
       "day": "Next 24h",
       "id": "NHL|20261231|Boston Bruins|Edmonton Oilers|S:H2H::AWAY",
       "fixture": "NHL|20261231|Boston Bruins|Edmonton Oilers",
@@ -414,7 +413,7 @@
       "estimated": false
     },
     {
-      "rank": 15,
+      "rank": 14,
       "day": "Next 24h",
       "id": "NHL|20261231|Los Angeles Kings|Toronto Maple Leafs|S:TOT::UNDER::6.5",
       "fixture": "NHL|20261231|Los Angeles Kings|Toronto Maple Leafs",
@@ -445,39 +444,7 @@
       "estimated": false
     },
     {
-      "rank": 16,
-      "day": "Next 24h",
-      "id": "NBA|20261231|Toronto Raptors|Washington Wizards|S:TOT::OVER::217.5",
-      "fixture": "NBA|20261231|Toronto Raptors|Washington Wizards",
-      "market": "S:TOT::OVER::217.5",
-      "label": "Over 217.5 points",
-      "group": "NBA",
-      "home": "Toronto Raptors",
-      "away": "Washington Wizards",
-      "league": "NBA",
-      "kickoff": "2026-12-31T00:30:00Z",
-      "kickoff_local": "Thu 1:30pm",
-      "p": 0.5295178937731249,
-      "p_model": 0.5759983410021884,
-      "p_betcha": 0.504489960649783,
-      "price_from": "US bookies",
-      "fair_odds": 1.89,
-      "price": 1.87,
-      "edge": -0.00980153864425648,
-      "kelly": -0.011266136372708596,
-      "why": [
-        "Chance 53%: model says 58%, US bookies' price says 50%",
-        "Ratings: Toronto Raptors 1414 v Washington Wizards 1362 (home edge counted)",
-        "ESPN's model gives Toronto Raptors 62% to win",
-        "Expected score Toronto Raptors 111 - 110 Washington Wizards",
-        "Price is Draft Kings's (US) - check Betcha's before betting"
-      ],
-      "risk": "Medium",
-      "confidence": "Medium",
-      "estimated": false
-    },
-    {
-      "rank": 17,
+      "rank": 15,
       "day": "Next 24h",
       "id": "NHL|20261231|Columbus Blue Jackets|Washington Capitals|S:TOT::OVER::6.5",
       "fixture": "NHL|20261231|Columbus Blue Jackets|Washington Capitals",
@@ -508,7 +475,7 @@
       "estimated": false
     },
     {
-      "rank": 18,
+      "rank": 16,
       "day": "Next 24h",
       "id": "NHL|20261231|Detroit Red Wings|Carolina Hurricanes|S:LINE::HOME::1.5",
       "fixture": "NHL|20261231|Detroit Red Wings|Carolina Hurricanes",
@@ -539,7 +506,7 @@
       "estimated": false
     },
     {
-      "rank": 19,
+      "rank": 17,
       "day": "Next 24h",
       "id": "NHL|20261231|Boston Bruins|Edmonton Oilers|S:TOT::UNDER::6.5",
       "fixture": "NHL|20261231|Boston Bruins|Edmonton Oilers",
@@ -570,7 +537,7 @@
       "estimated": false
     },
     {
-      "rank": 20,
+      "rank": 18,
       "day": "Next 24h",
       "id": "NHL|20261231|Tampa Bay Lightning|Montreal Canadiens|S:H2H::HOME",
       "fixture": "NHL|20261231|Tampa Bay Lightning|Montreal Canadiens",
@@ -601,7 +568,7 @@
       "estimated": false
     },
     {
-      "rank": 21,
+      "rank": 19,
       "day": "Next 24h",
       "id": "NHL|20261231|Detroit Red Wings|Carolina Hurricanes|S:TOT::UNDER::6.5",
       "fixture": "NHL|20261231|Detroit Red Wings|Carolina Hurricanes",
@@ -632,7 +599,7 @@
       "estimated": false
     },
     {
-      "rank": 22,
+      "rank": 20,
       "day": "Next 24h",
       "id": "NHL|20261231|Ottawa Senators|Pittsburgh Penguins|S:TOT::UNDER::6.5",
       "fixture": "NHL|20261231|Ottawa Senators|Pittsburgh Penguins",
@@ -663,7 +630,7 @@
       "estimated": false
     },
     {
-      "rank": 23,
+      "rank": 21,
       "day": "Next 24h",
       "id": "NBA|20261231|Golden State Warriors|Houston Rockets|S:LINE::HOME::4.5",
       "fixture": "NBA|20261231|Golden State Warriors|Houston Rockets",
@@ -695,7 +662,7 @@
       "estimated": false
     },
     {
-      "rank": 24,
+      "rank": 22,
       "day": "Next 24h",
       "id": "NHL|20261231|Vancouver Canucks|Seattle Kraken|S:TOT::OVER::6.5",
       "fixture": "NHL|20261231|Vancouver Canucks|Seattle Kraken",
@@ -726,7 +693,7 @@
       "estimated": false
     },
     {
-      "rank": 25,
+      "rank": 23,
       "day": "Next 24h",
       "id": "NBA|20261231|Detroit Pistons|New Orleans Pelicans|S:TOT::OVER::217.5",
       "fixture": "NBA|20261231|Detroit Pistons|New Orleans Pelicans",
@@ -758,7 +725,7 @@
       "estimated": false
     },
     {
-      "rank": 26,
+      "rank": 24,
       "day": "Next 24h",
       "id": "NHL|20261231|Columbus Blue Jackets|Washington Capitals|S:H2H::AWAY",
       "fixture": "NHL|20261231|Columbus Blue Jackets|Washington Capitals",
@@ -789,7 +756,7 @@
       "estimated": false
     },
     {
-      "rank": 27,
+      "rank": 25,
       "day": "Next 24h",
       "id": "NBA|20261231|Detroit Pistons|New Orleans Pelicans|S:LINE::HOME::-9.5",
       "fixture": "NBA|20261231|Detroit Pistons|New Orleans Pelicans",
@@ -821,7 +788,7 @@
       "estimated": false
     },
     {
-      "rank": 28,
+      "rank": 26,
       "day": "Next 24h",
       "id": "NBA|20261231|Utah Jazz|New York Knicks|S:TOT::OVER::224.5",
       "fixture": "NBA|20261231|Utah Jazz|New York Knicks",
@@ -853,7 +820,7 @@
       "estimated": false
     },
     {
-      "rank": 29,
+      "rank": 27,
       "day": "Next 24h",
       "id": "NBA|20261231|Phoenix Suns|Philadelphia 76ers|S:TOT::UNDER::221.5",
       "fixture": "NBA|20261231|Phoenix Suns|Philadelphia 76ers",
@@ -885,7 +852,39 @@
       "estimated": false
     },
     {
-      "rank": 30,
+      "rank": 28,
+      "day": "Next 24h",
+      "id": "NBA|20261231|Toronto Raptors|Washington Wizards|S:TOT::UNDER::218.5",
+      "fixture": "NBA|20261231|Toronto Raptors|Washington Wizards",
+      "market": "S:TOT::UNDER::218.5",
+      "label": "Under 218.5 points",
+      "group": "NBA",
+      "home": "Toronto Raptors",
+      "away": "Washington Wizards",
+      "league": "NBA",
+      "kickoff": "2026-12-31T00:30:00Z",
+      "kickoff_local": "Thu 1:30pm",
+      "p": 0.4822275798969362,
+      "p_model": 0.4458667219398613,
+      "p_betcha": 0.5018065034122842,
+      "price_from": "US bookies",
+      "fair_odds": 2.07,
+      "price": 1.88,
+      "edge": -0.09341214979376,
+      "kelly": -0.10615017022018183,
+      "why": [
+        "Chance 48%: model says 45%, US bookies' price says 50%",
+        "Ratings: Toronto Raptors 1414 v Washington Wizards 1362 (home edge counted)",
+        "ESPN's model gives Toronto Raptors 62% to win",
+        "Expected score Toronto Raptors 111 - 110 Washington Wizards",
+        "Price is Draft Kings's (US) - check Betcha's before betting"
+      ],
+      "risk": "Medium",
+      "confidence": "Medium",
+      "estimated": false
+    },
+    {
+      "rank": 29,
       "day": "Next 24h",
       "id": "NHL|20261231|Vegas Golden Knights|St. Louis Blues|S:TOT::UNDER::6.5",
       "fixture": "NHL|20261231|Vegas Golden Knights|St. Louis Blues",
@@ -916,7 +915,7 @@
       "estimated": false
     },
     {
-      "rank": 31,
+      "rank": 30,
       "day": "Next 24h",
       "id": "NBA|20261231|Golden State Warriors|Houston Rockets|S:TOT::UNDER::219.5",
       "fixture": "NBA|20261231|Golden State Warriors|Houston Rockets",
@@ -948,7 +947,7 @@
       "estimated": false
     },
     {
-      "rank": 32,
+      "rank": 31,
       "day": "Next 24h",
       "id": "NBA|20261231|Chicago Bulls|Boston Celtics|S:LINE::AWAY::-12.5",
       "fixture": "NBA|20261231|Chicago Bulls|Boston Celtics",
@@ -983,6 +982,5 @@
   "checked": 0,
   "message": "Prices are the bookies' average (or worked out from it) - Betcha's can be a few cents different. No corners or cards picks without Betcha prices.",
   "notified": true,
-  "stamp": "2026-12-30T21:59:31.2167658Z",
-  "no_top": true
+  "stamp": "2026-12-30T22:10:49.005073911Z"
 }
