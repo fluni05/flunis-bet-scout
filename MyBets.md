@@ -1,6 +1,6 @@
 # Fluni's Bet Scout - My bets
 
-_Updated Wed 30 Dec 10:49am NZ_
+_Updated Wed 30 Dec 4:01pm NZ_
 
 ## Real bets
 
@@ -12,14 +12,14 @@ _No bets yet._
 
 ## Paper bets
 
-**Record** 16–11 · **Strike** 59% · **Profit** -$33.08 · **ROI** -5%
+**Record** 17–11 · **Strike** 61% · **Profit** -$20.33 · **ROI** -3%
 
-**Fund** $467 · **Available** $417 · **Pending** $50 · **1u** $23
+**Fund** $480 · **Available** $455 · **Pending** $25 · **1u** $24
 
 | # | Bet | Match | Odds | Stake | Result |
 |---|---|---|---|---|---|
-| #1 | Detroit Red Wings +1.5 (line) | New York Rangers v Detroit Red Wings<br>Wed 30 Dec 1:00pm | 1.51 | $25 | ⏳ Pending |
-| #2 | St. Louis Blues +1.5 (line) | Colorado Avalanche v St. Louis Blues<br>Wed 30 Dec 3:00pm | 1.70 | $25 | ⏳ Pending |
+| #1 | St. Louis Blues +1.5 (line) | Colorado Avalanche v St. Louis Blues<br>Wed 30 Dec 3:00pm | 1.70 | $25 | ⏳ Pending |
+| #2 | Detroit Red Wings +1.5 (line) | New York Rangers v Detroit Red Wings<br>Wed 30 Dec 1:00pm | 1.51 | $25 | ✅ WON 5-4 (+$12.75) |
 | #3 | San Antonio Spurs to win | San Antonio Spurs v Atlanta Hawks<br>Mon 28 Dec 1:00pm | 1.52 | $26 | ✅ WON 132-96 (+$13.52) |
 | #4 | Columbus Blue Jackets +1.5 (line) | Columbus Blue Jackets v Montreal Canadiens<br>Wed 23 Dec 1:00pm | 1.54 | $24 | ✅ WON 4-3 (+$12.96) |
 | #5 | Edmonton Oilers +1.5 (line) | Washington Capitals v Edmonton Oilers<br>Tue 29 Dec 1:00pm | 1.52 | $26 | ❌ LOST 4-2 (-$26.00) |
