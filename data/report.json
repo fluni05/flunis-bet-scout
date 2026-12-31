@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
   "for_day": "next 24 hours (to Sat 11am)",
-  "made": "01 Jan 11:23",
+  "made": "01 Jan 11:42",
   "picks": [
     {
       "rank": 1,
@@ -547,10 +547,10 @@
     {
       "rank": 17,
       "day": "Next 24h",
-      "id": "E1|20270101|Birmingham|Portsmouth|G:Over/Under AWAY Total Goals 0.5::Over 0.5",
+      "id": "E1|20270101|Birmingham|Portsmouth|G:AWAY to Score::Yes",
       "fixture": "E1|20270101|Birmingham|Portsmouth",
-      "market": "G:Over/Under AWAY Total Goals 0.5::Over 0.5",
-      "label": "Over/Under Portsmouth Total Goals 0.5: Over 0.5",
+      "market": "G:AWAY to Score::Yes",
+      "label": "Portsmouth to Score: Yes",
       "group": "Goals",
       "home": "Birmingham",
       "away": "Portsmouth",
@@ -581,10 +581,10 @@
     {
       "rank": 18,
       "day": "Next 24h",
-      "id": "E1|20270101|Birmingham|Portsmouth|G:AWAY to Score::Yes",
+      "id": "E1|20270101|Birmingham|Portsmouth|G:Over/Under AWAY Total Goals 0.5::Over 0.5",
       "fixture": "E1|20270101|Birmingham|Portsmouth",
-      "market": "G:AWAY to Score::Yes",
-      "label": "Portsmouth to Score: Yes",
+      "market": "G:Over/Under AWAY Total Goals 0.5::Over 0.5",
+      "label": "Over/Under Portsmouth Total Goals 0.5: Over 0.5",
       "group": "Goals",
       "home": "Birmingham",
       "away": "Portsmouth",
@@ -1362,10 +1362,10 @@
     {
       "rank": 41,
       "day": "Next 24h",
-      "id": "E2|20270101|Leyton Orient|Oxford|G:Match Handicap HOME +1.0 Goal (+1)::HOME (+1)",
+      "id": "E2|20270101|Leyton Orient|Oxford|G:Double Chance::HOME or Draw",
       "fixture": "E2|20270101|Leyton Orient|Oxford",
-      "market": "G:Match Handicap HOME +1.0 Goal (+1)::HOME (+1)",
-      "label": "Match Handicap Leyton Orient +1.0 Goal (+1): Leyton Orient (+1)",
+      "market": "G:Double Chance::HOME or Draw",
+      "label": "Double Chance: Leyton Orient or Draw",
       "group": "Result",
       "home": "Leyton Orient",
       "away": "Oxford",
@@ -1396,10 +1396,10 @@
     {
       "rank": 42,
       "day": "Next 24h",
-      "id": "E2|20270101|Leyton Orient|Oxford|G:Double Chance::HOME or Draw",
+      "id": "E2|20270101|Leyton Orient|Oxford|G:Match Handicap HOME +1.0 Goal (+1)::HOME (+1)",
       "fixture": "E2|20270101|Leyton Orient|Oxford",
-      "market": "G:Double Chance::HOME or Draw",
-      "label": "Double Chance: Leyton Orient or Draw",
+      "market": "G:Match Handicap HOME +1.0 Goal (+1)::HOME (+1)",
+      "label": "Match Handicap Leyton Orient +1.0 Goal (+1): Leyton Orient (+1)",
       "group": "Result",
       "home": "Leyton Orient",
       "away": "Oxford",
@@ -1465,5 +1465,5 @@
   "checked": 0,
   "message": "Prices are the bookies' average (or worked out from it) - Betcha's can be a few cents different. No corners or cards picks without Betcha prices.",
   "notified": true,
-  "stamp": "2026-12-31T22:23:37.040559Z"
+  "stamp": "2026-12-31T22:42:30.7735914Z"
 }
