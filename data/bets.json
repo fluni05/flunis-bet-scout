@@ -1667,6 +1667,9 @@
     "stake": 23,
     "p": 0.6492692570176584,
     "placed": "01/01/27 08:00",
+    "result": "WON",
+    "score": "2-4",
+    "profit": 11.73,
     "paper": true,
     "market": "S:LINE::AWAY::1.5",
     "label": "St. Louis Blues +1.5 (line)",
@@ -1676,7 +1679,7 @@
     "started": true,
     "close": 1.54,
     "auto": true,
-    "updated": "2026-12-31T20:07:23Z"
+    "updated": "2026-12-31T22:50:30.879489436Z"
   },
   {
     "id": "NBA|20261231|Sacramento Kings|Brooklyn Nets|S:H2H::AWAY",
