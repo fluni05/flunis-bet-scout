@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
   "for_day": "next 24 hours (to Fri 8pm)",
-  "made": "31 Dec 20:18",
+  "made": "31 Dec 20:25",
   "picks": [
     {
       "rank": 2,
@@ -114,16 +114,16 @@
       "league": "NBA",
       "kickoff": "2026-12-31T23:00:00Z",
       "kickoff_local": "Fri 12:00pm",
-      "p": 0.6262228850063177,
+      "p": 0.6392388373575194,
       "p_model": 0.6661174971429384,
-      "p_betcha": 0.6047411707789065,
+      "p_betcha": 0.6247657128576783,
       "price_from": "US bookies",
-      "fair_odds": 1.6,
-      "price": 1.56,
-      "edge": -0.023092299390144344,
-      "kelly": -0.04123624891097204,
+      "fair_odds": 1.56,
+      "price": 1.51,
+      "edge": -0.03474935559014569,
+      "kelly": -0.06813599135322684,
       "why": [
-        "Chance 63%: model says 67%, US bookies' price says 60%",
+        "Chance 64%: model says 67%, US bookies' price says 62%",
         "Ratings: Sacramento Kings 1206 v Brooklyn Nets 1415 (home edge counted)",
         "ESPN's model gives Sacramento Kings 36% to win",
         "Expected score Sacramento Kings 109 - 114 Brooklyn Nets",
@@ -700,6 +700,38 @@
     {
       "rank": 24,
       "day": "Next 24h",
+      "id": "NBA|20261231|Sacramento Kings|Brooklyn Nets|S:TOT::UNDER::225.5",
+      "fixture": "NBA|20261231|Sacramento Kings|Brooklyn Nets",
+      "market": "S:TOT::UNDER::225.5",
+      "label": "Under 225.5 points",
+      "group": "NBA",
+      "home": "Sacramento Kings",
+      "away": "Brooklyn Nets",
+      "league": "NBA",
+      "kickoff": "2026-12-31T23:00:00Z",
+      "kickoff_local": "Fri 12:00pm",
+      "p": 0.5247429637771749,
+      "p_model": 0.5623556838709025,
+      "p_betcha": 0.504489960649783,
+      "price_from": "US bookies",
+      "fair_odds": 1.91,
+      "price": 1.87,
+      "edge": -0.01873065773668292,
+      "kelly": -0.021529491651359676,
+      "why": [
+        "Chance 52%: model says 56%, US bookies' price says 50%",
+        "Ratings: Sacramento Kings 1206 v Brooklyn Nets 1415 (home edge counted)",
+        "ESPN's model gives Sacramento Kings 36% to win",
+        "Expected score Sacramento Kings 109 - 114 Brooklyn Nets",
+        "Price is Draft Kings's (US) - check Betcha's before betting"
+      ],
+      "risk": "Medium",
+      "confidence": "Medium",
+      "estimated": false
+    },
+    {
+      "rank": 25,
+      "day": "Next 24h",
       "id": "NHL|20261231|Columbus Blue Jackets|Washington Capitals|S:TOT::OVER::6.5",
       "fixture": "NHL|20261231|Columbus Blue Jackets|Washington Capitals",
       "market": "S:TOT::OVER::6.5",
@@ -729,7 +761,7 @@
       "estimated": false
     },
     {
-      "rank": 25,
+      "rank": 26,
       "day": "Next 24h",
       "id": "NBA|20261231|Cleveland Cavaliers|LA Clippers|S:TOT::UNDER::229.5",
       "fixture": "NBA|20261231|Cleveland Cavaliers|LA Clippers",
@@ -761,7 +793,7 @@
       "estimated": false
     },
     {
-      "rank": 26,
+      "rank": 27,
       "day": "Next 24h",
       "id": "NHL|20261231|Tampa Bay Lightning|Montreal Canadiens|S:H2H::HOME",
       "fixture": "NHL|20261231|Tampa Bay Lightning|Montreal Canadiens",
@@ -792,7 +824,7 @@
       "estimated": false
     },
     {
-      "rank": 27,
+      "rank": 28,
       "day": "Next 24h",
       "id": "NHL|20261231|Columbus Blue Jackets|Washington Capitals|S:H2H::AWAY",
       "fixture": "NHL|20261231|Columbus Blue Jackets|Washington Capitals",
@@ -823,7 +855,7 @@
       "estimated": false
     },
     {
-      "rank": 28,
+      "rank": 29,
       "day": "Next 24h",
       "id": "NBA|20270101|Phoenix Suns|New York Knicks|S:H2H::AWAY",
       "fixture": "NBA|20270101|Phoenix Suns|New York Knicks",
@@ -855,7 +887,7 @@
       "estimated": false
     },
     {
-      "rank": 29,
+      "rank": 30,
       "day": "Next 24h",
       "id": "NBA|20261231|Atlanta Hawks|Milwaukee Bucks|S:LINE::AWAY::10.5",
       "fixture": "NBA|20261231|Atlanta Hawks|Milwaukee Bucks",
@@ -887,7 +919,7 @@
       "estimated": false
     },
     {
-      "rank": 30,
+      "rank": 31,
       "day": "Next 24h",
       "id": "NHL|20261231|Tampa Bay Lightning|Montreal Canadiens|S:TOT::UNDER::5.5",
       "fixture": "NHL|20261231|Tampa Bay Lightning|Montreal Canadiens",
@@ -918,7 +950,39 @@
       "estimated": false
     },
     {
-      "rank": 31,
+      "rank": 32,
+      "day": "Next 24h",
+      "id": "NBA|20261231|Sacramento Kings|Brooklyn Nets|S:LINE::AWAY::-4.5",
+      "fixture": "NBA|20261231|Sacramento Kings|Brooklyn Nets",
+      "market": "S:LINE::AWAY::-4.5",
+      "label": "Brooklyn Nets -4.5 (line)",
+      "group": "NBA",
+      "home": "Sacramento Kings",
+      "away": "Brooklyn Nets",
+      "league": "NBA",
+      "kickoff": "2026-12-31T23:00:00Z",
+      "kickoff_local": "Fri 12:00pm",
+      "p": 0.5054497960552721,
+      "p_model": 0.49195664219237467,
+      "p_betcha": 0.5127153404429861,
+      "price_from": "US bookies",
+      "fair_odds": 1.98,
+      "price": 1.84,
+      "edge": -0.06997237525829936,
+      "kelly": -0.08330044673607065,
+      "why": [
+        "Chance 51%: model says 49%, US bookies' price says 51%",
+        "Ratings: Sacramento Kings 1206 v Brooklyn Nets 1415 (home edge counted)",
+        "ESPN's model gives Sacramento Kings 36% to win",
+        "Expected score Sacramento Kings 109 - 114 Brooklyn Nets",
+        "Price is Draft Kings's (US) - check Betcha's before betting"
+      ],
+      "risk": "Medium",
+      "confidence": "Medium",
+      "estimated": false
+    },
+    {
+      "rank": 33,
       "day": "Next 24h",
       "id": "NBA|20261231|Indiana Pacers|Orlando Magic|S:LINE::HOME::-2.5",
       "fixture": "NBA|20261231|Indiana Pacers|Orlando Magic",
@@ -950,39 +1014,7 @@
       "estimated": false
     },
     {
-      "rank": 32,
-      "day": "Next 24h",
-      "id": "NBA|20261231|Sacramento Kings|Brooklyn Nets|S:TOT::OVER::224.5",
-      "fixture": "NBA|20261231|Sacramento Kings|Brooklyn Nets",
-      "market": "S:TOT::OVER::224.5",
-      "label": "Over 224.5 points",
-      "group": "NBA",
-      "home": "Sacramento Kings",
-      "away": "Brooklyn Nets",
-      "league": "NBA",
-      "kickoff": "2026-12-31T23:00:00Z",
-      "kickoff_local": "Fri 12:00pm",
-      "p": 0.48878578179310905,
-      "p_model": 0.45962087820214304,
-      "p_betcha": 0.504489960649783,
-      "price_from": "US bookies",
-      "fair_odds": 2.05,
-      "price": 1.87,
-      "edge": -0.08597058804688607,
-      "kelly": -0.09881676786998397,
-      "why": [
-        "Chance 49%: model says 46%, US bookies' price says 50%",
-        "Ratings: Sacramento Kings 1206 v Brooklyn Nets 1415 (home edge counted)",
-        "ESPN's model gives Sacramento Kings 36% to win",
-        "Expected score Sacramento Kings 109 - 114 Brooklyn Nets",
-        "Price is Draft Kings's (US) - check Betcha's before betting"
-      ],
-      "risk": "Medium",
-      "confidence": "Medium",
-      "estimated": false
-    },
-    {
-      "rank": 33,
+      "rank": 34,
       "day": "Next 24h",
       "id": "NBA|20261231|Minnesota Timberwolves|Denver Nuggets|S:H2H::AWAY",
       "fixture": "NBA|20261231|Minnesota Timberwolves|Denver Nuggets",
@@ -1014,7 +1046,7 @@
       "estimated": false
     },
     {
-      "rank": 34,
+      "rank": 35,
       "day": "Next 24h",
       "id": "NBA|20270101|Oklahoma City Thunder|Miami Heat|S:LINE::AWAY::2.5",
       "fixture": "NBA|20270101|Oklahoma City Thunder|Miami Heat",
@@ -1046,7 +1078,7 @@
       "estimated": false
     },
     {
-      "rank": 35,
+      "rank": 36,
       "day": "Next 24h",
       "id": "NBA|20270101|New Orleans Pelicans|Los Angeles Lakers|S:TOT::OVER::226.5",
       "fixture": "NBA|20270101|New Orleans Pelicans|Los Angeles Lakers",
@@ -1078,7 +1110,7 @@
       "estimated": false
     },
     {
-      "rank": 36,
+      "rank": 37,
       "day": "Next 24h",
       "id": "NHL|20261231|Vegas Golden Knights|St. Louis Blues|S:TOT::UNDER::6.5",
       "fixture": "NHL|20261231|Vegas Golden Knights|St. Louis Blues",
@@ -1109,7 +1141,7 @@
       "estimated": false
     },
     {
-      "rank": 37,
+      "rank": 38,
       "day": "Next 24h",
       "id": "NBA|20261231|Charlotte Hornets|San Antonio Spurs|S:LINE::AWAY::-8.5",
       "fixture": "NBA|20261231|Charlotte Hornets|San Antonio Spurs",
@@ -1141,7 +1173,7 @@
       "estimated": false
     },
     {
-      "rank": 38,
+      "rank": 39,
       "day": "Next 24h",
       "id": "NFL|20270101|Cincinnati Bengals|Baltimore Ravens|S:TOT::OVER::51.5",
       "fixture": "NFL|20270101|Cincinnati Bengals|Baltimore Ravens",
@@ -1176,6 +1208,6 @@
   "checked": 0,
   "message": "Prices are the bookies' average (or worked out from it) - Betcha's can be a few cents different. No corners or cards picks without Betcha prices.",
   "notified": true,
-  "stamp": "2026-12-31T07:18:04.0544265Z",
+  "stamp": "2026-12-31T07:25:48.4518703Z",
   "no_top": true
 }
