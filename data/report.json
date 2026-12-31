@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
   "for_day": "next 24 hours (to Sat 10am)",
-  "made": "01 Jan 10:33",
+  "made": "01 Jan 10:52",
   "picks": [
     {
       "rank": 1,
@@ -288,14 +288,14 @@
       "league": "NHL",
       "kickoff": "2027-01-01T21:00:00Z",
       "kickoff_local": "Sat 10:00am",
-      "p": 0.63993235899191,
-      "p_model": 0.675732403191526,
+      "p": 0.6399323589919099,
+      "p_model": 0.6757324031915259,
       "p_betcha": 0.6206554121151937,
       "price_from": "US bookies",
       "fair_odds": 1.56,
       "price": 1.52,
-      "edge": -0.027302814332296754,
-      "kelly": -0.05250541217749376,
+      "edge": -0.027302814332296865,
+      "kelly": -0.05250541217749397,
       "why": [
         "Chance 64%: model says 68%, US bookies' price says 62%",
         "Ratings: Anaheim Ducks 1474 v New Jersey Devils 1533 (home edge counted)",
@@ -579,10 +579,10 @@
     {
       "rank": 18,
       "day": "Next 24h",
-      "id": "E1|20270101|Birmingham|Portsmouth|G:Over/Under AWAY Total Goals 0.5::Over 0.5",
+      "id": "E1|20270101|Birmingham|Portsmouth|G:AWAY to Score::Yes",
       "fixture": "E1|20270101|Birmingham|Portsmouth",
-      "market": "G:Over/Under AWAY Total Goals 0.5::Over 0.5",
-      "label": "Over/Under Portsmouth Total Goals 0.5: Over 0.5",
+      "market": "G:AWAY to Score::Yes",
+      "label": "Portsmouth to Score: Yes",
       "group": "Goals",
       "home": "Birmingham",
       "away": "Portsmouth",
@@ -613,10 +613,10 @@
     {
       "rank": 19,
       "day": "Next 24h",
-      "id": "E1|20270101|Birmingham|Portsmouth|G:AWAY to Score::Yes",
+      "id": "E1|20270101|Birmingham|Portsmouth|G:Over/Under AWAY Total Goals 0.5::Over 0.5",
       "fixture": "E1|20270101|Birmingham|Portsmouth",
-      "market": "G:AWAY to Score::Yes",
-      "label": "Portsmouth to Score: Yes",
+      "market": "G:Over/Under AWAY Total Goals 0.5::Over 0.5",
+      "label": "Over/Under Portsmouth Total Goals 0.5: Over 0.5",
       "group": "Goals",
       "home": "Birmingham",
       "away": "Portsmouth",
@@ -1394,10 +1394,10 @@
     {
       "rank": 42,
       "day": "Next 24h",
-      "id": "E2|20270101|Leyton Orient|Oxford|G:Match Handicap HOME +1.0 Goal (+1)::HOME (+1)",
+      "id": "E2|20270101|Leyton Orient|Oxford|G:Double Chance::HOME or Draw",
       "fixture": "E2|20270101|Leyton Orient|Oxford",
-      "market": "G:Match Handicap HOME +1.0 Goal (+1)::HOME (+1)",
-      "label": "Match Handicap Leyton Orient +1.0 Goal (+1): Leyton Orient (+1)",
+      "market": "G:Double Chance::HOME or Draw",
+      "label": "Double Chance: Leyton Orient or Draw",
       "group": "Result",
       "home": "Leyton Orient",
       "away": "Oxford",
@@ -1428,10 +1428,10 @@
     {
       "rank": 43,
       "day": "Next 24h",
-      "id": "E2|20270101|Leyton Orient|Oxford|G:Double Chance::HOME or Draw",
+      "id": "E2|20270101|Leyton Orient|Oxford|G:Match Handicap HOME +1.0 Goal (+1)::HOME (+1)",
       "fixture": "E2|20270101|Leyton Orient|Oxford",
-      "market": "G:Double Chance::HOME or Draw",
-      "label": "Double Chance: Leyton Orient or Draw",
+      "market": "G:Match Handicap HOME +1.0 Goal (+1)::HOME (+1)",
+      "label": "Match Handicap Leyton Orient +1.0 Goal (+1): Leyton Orient (+1)",
       "group": "Result",
       "home": "Leyton Orient",
       "away": "Oxford",
@@ -1463,5 +1463,5 @@
   "checked": 0,
   "message": "Prices are the bookies' average (or worked out from it) - Betcha's can be a few cents different. No corners or cards picks without Betcha prices.",
   "notified": true,
-  "stamp": "2026-12-31T21:33:28.5006259Z"
+  "stamp": "2026-12-31T21:52:20.5606046Z"
 }
