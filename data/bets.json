@@ -1745,8 +1745,9 @@
     "group": "Other sports",
     "units": 1,
     "rank": 2,
+    "close": 1.77,
     "auto": true,
-    "updated": "2027-01-01T19:01:07.140845512Z"
+    "updated": "2027-01-01T22:00:55Z"
   },
   {
     "id": "SC1|20270102|Stenhousemuir|Partick|G:Over/Under Total Goals Second Half 1.5::Under 1.5",
