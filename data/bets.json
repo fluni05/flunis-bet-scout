@@ -1648,6 +1648,9 @@
     "stake": 23,
     "p": 0.582565445832243,
     "placed": "01/01/27 08:00",
+    "result": "WON",
+    "score": "114-109",
+    "profit": 17.71,
     "paper": true,
     "market": "S:H2H::HOME",
     "label": "Oklahoma City Thunder to win",
@@ -1657,7 +1660,7 @@
     "started": true,
     "close": 1.74,
     "auto": true,
-    "updated": "2027-01-01T01:12:20Z"
+    "updated": "2027-01-01T03:40:33.18190718Z"
   },
   {
     "id": "NHL|20261231|Vegas Golden Knights|St. Louis Blues|S:LINE::AWAY::1.5",
