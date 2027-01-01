@@ -1654,8 +1654,9 @@
     "group": "Other sports",
     "units": 1,
     "rank": 1,
+    "close": 1.77,
     "auto": true,
-    "updated": "2026-12-31T19:00:54.50232077Z"
+    "updated": "2027-01-01T00:00:56Z"
   },
   {
     "id": "NHL|20261231|Vegas Golden Knights|St. Louis Blues|S:LINE::AWAY::1.5",
