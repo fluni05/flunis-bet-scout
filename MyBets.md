@@ -1,6 +1,6 @@
 # Fluni's Bet Scout - My bets
 
-_Updated Fri 1 Jan 11:52am NZ_
+_Updated Fri 1 Jan 2:31pm NZ_
 
 ## Real bets
 
@@ -12,24 +12,24 @@ _No bets yet._
 
 ## Paper bets
 
-**Record** 20–13 · **Strike** 61% · **Profit** -$31.76 · **ROI** -4%
+**Record** 21–13 · **Strike** 62% · **Profit** -$20.03 · **ROI** -2%
 
-**Fund** $468 · **Available** $422 · **Pending** $46 · **1u** $23
+**Fund** $480 · **Available** $457 · **Pending** $23 · **1u** $24
 
 | # | Bet | Match | Odds | Stake | Result |
 |---|---|---|---|---|---|
-| #1 | Brooklyn Nets to win | Sacramento Kings v Brooklyn Nets<br>Fri 1 Jan 12:00pm | 1.51 | $23 | ⏳ Pending |
-| #2 | Oklahoma City Thunder to win | Oklahoma City Thunder v Miami Heat<br>Fri 1 Jan 2:00pm | 1.77 | $23 | ⏳ Pending |
-| #3 | Detroit Red Wings +1.5 (line) | New York Rangers v Detroit Red Wings<br>Wed 30 Dec 1:00pm | 1.51 | $25 | ✅ WON 5-4 (+$12.75) |
-| #4 | San Antonio Spurs to win | San Antonio Spurs v Atlanta Hawks<br>Mon 28 Dec 1:00pm | 1.52 | $26 | ✅ WON 132-96 (+$13.52) |
-| #5 | Columbus Blue Jackets +1.5 (line) | Columbus Blue Jackets v Montreal Canadiens<br>Wed 23 Dec 1:00pm | 1.54 | $24 | ✅ WON 4-3 (+$12.96) |
-| #6 | Edmonton Oilers +1.5 (line) | Washington Capitals v Edmonton Oilers<br>Tue 29 Dec 1:00pm | 1.52 | $26 | ❌ LOST 4-2 (-$26.00) |
-| #7 | Match Handicap Scunthorpe +1.0 Goal (+1): Scunthorpe (+1) | Scunthorpe v Altrincham<br>Sun 27 Dec 4:00am | 1.50 | $22 | ❌ LOST 0-3 (-$22.00) |
-| #8 | St. Louis Blues +1.5 (line) | Vegas Golden Knights v St. Louis Blues<br>Fri 1 Jan 9:00am | 1.51 | $23 | ✅ WON 2-4 (+$11.73) |
-| #9 | San Antonio Spurs to win | New York Knicks v San Antonio Spurs<br>Sat 26 Dec 6:00am | 1.51 | $23 | ✅ WON 91-93 (+$11.73) |
-| #10 | To Win Both Halves: Neither | La Coruna v Real Madrid<br>Mon 21 Dec 9:00am | 1.52 | $23 | ❌ LOST 0-3 (-$23.00) |
-| #11 | Over/Under First Half Porto Total Goals 1.5: Under 1.5 | Porto v Nacional<br>Tue 29 Dec 9:45am | 1.53 | $26 | ❌ LOST 2-1 · decided live 34' (-$26.00) |
-| #12 | Los Angeles Lakers to win | Los Angeles Lakers v Denver Nuggets<br>Thu 24 Dec 4:00pm | 1.60 | $27 | ❌ LOST 110-132 (-$27.00) |
+| #1 | Oklahoma City Thunder to win | Oklahoma City Thunder v Miami Heat<br>Fri 1 Jan 2:00pm | 1.77 | $23 | ⏳ Pending |
+| #2 | Detroit Red Wings +1.5 (line) | New York Rangers v Detroit Red Wings<br>Wed 30 Dec 1:00pm | 1.51 | $25 | ✅ WON 5-4 (+$12.75) |
+| #3 | San Antonio Spurs to win | San Antonio Spurs v Atlanta Hawks<br>Mon 28 Dec 1:00pm | 1.52 | $26 | ✅ WON 132-96 (+$13.52) |
+| #4 | Columbus Blue Jackets +1.5 (line) | Columbus Blue Jackets v Montreal Canadiens<br>Wed 23 Dec 1:00pm | 1.54 | $24 | ✅ WON 4-3 (+$12.96) |
+| #5 | Edmonton Oilers +1.5 (line) | Washington Capitals v Edmonton Oilers<br>Tue 29 Dec 1:00pm | 1.52 | $26 | ❌ LOST 4-2 (-$26.00) |
+| #6 | Match Handicap Scunthorpe +1.0 Goal (+1): Scunthorpe (+1) | Scunthorpe v Altrincham<br>Sun 27 Dec 4:00am | 1.50 | $22 | ❌ LOST 0-3 (-$22.00) |
+| #7 | St. Louis Blues +1.5 (line) | Vegas Golden Knights v St. Louis Blues<br>Fri 1 Jan 9:00am | 1.51 | $23 | ✅ WON 2-4 (+$11.73) |
+| #8 | San Antonio Spurs to win | New York Knicks v San Antonio Spurs<br>Sat 26 Dec 6:00am | 1.51 | $23 | ✅ WON 91-93 (+$11.73) |
+| #9 | To Win Both Halves: Neither | La Coruna v Real Madrid<br>Mon 21 Dec 9:00am | 1.52 | $23 | ❌ LOST 0-3 (-$23.00) |
+| #10 | Over/Under First Half Porto Total Goals 1.5: Under 1.5 | Porto v Nacional<br>Tue 29 Dec 9:45am | 1.53 | $26 | ❌ LOST 2-1 · decided live 34' (-$26.00) |
+| #11 | Los Angeles Lakers to win | Los Angeles Lakers v Denver Nuggets<br>Thu 24 Dec 4:00pm | 1.60 | $27 | ❌ LOST 110-132 (-$27.00) |
+| #12 | Brooklyn Nets to win | Sacramento Kings v Brooklyn Nets<br>Fri 1 Jan 12:00pm | 1.51 | $23 | ✅ WON 105-129 (+$11.73) |
 | #13 | Memphis Grizzlies to win | New Orleans Pelicans v Memphis Grizzlies<br>Tue 22 Dec 2:00pm | 1.52 | $23 | ✅ WON 90-102 (+$11.96) |
 | #14 | Second Half Double Chance: Nott'm Forest or Draw | Newcastle v Nott'm Forest<br>Thu 31 Dec 8:30am | 1.51 | $23 | ✅ WON 2-2 (HT 2-0) (+$11.73) |
 | #15 | Over/Under Eldense Total Goals 1.5: Under 1.5 | Celta B v Eldense<br>Tue 22 Dec 8:30am | 1.54 | $23 | ❌ LOST 1-2 · decided live 42' (-$23.00) |
