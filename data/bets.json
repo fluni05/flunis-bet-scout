@@ -1693,6 +1693,9 @@
     "stake": 23,
     "p": 0.6387138373575194,
     "placed": "01/01/27 08:00",
+    "result": "WON",
+    "score": "105-129",
+    "profit": 11.73,
     "paper": true,
     "market": "S:H2H::AWAY",
     "label": "Brooklyn Nets to win",
@@ -1702,6 +1705,6 @@
     "started": true,
     "close": 1.49,
     "auto": true,
-    "updated": "2026-12-31T23:12:15Z"
+    "updated": "2027-01-01T01:30:34.635096107Z"
   }
 ]
