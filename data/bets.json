@@ -1739,6 +1739,9 @@
     "stake": 25,
     "p": 0.5829922183136127,
     "placed": "02/01/27 08:01",
+    "result": "LOST",
+    "score": "2-5",
+    "profit": -25,
     "paper": true,
     "market": "S:LINE::HOME::1.5",
     "label": "Pittsburgh Penguins +1.5 (line)",
@@ -1748,7 +1751,7 @@
     "started": true,
     "close": 1.77,
     "auto": true,
-    "updated": "2027-01-01T23:08:12Z"
+    "updated": "2027-01-02T01:50:28.958909583Z"
   },
   {
     "id": "SC1|20270102|Stenhousemuir|Partick|G:Over/Under Total Goals Second Half 1.5::Under 1.5",
